@@ -849,7 +849,34 @@ def approach_r2m():
         save(img, name)
 
 
+def proceed_nov15():
+    """Nic's 15 Nov 10:28 proceed verdict: r8 run6 and G1 run10 game views.
+    These are restored art probes, not a combined packaged walking proof.
+    """
+    import hashlib
+    import json
+    evidence = Path('/Volumes/Agent Workspace/Chimera/evidence/round5')
+    shore = evidence / 'a2/runs/20261115-022644-r8-art-probe'
+    ground = evidence / 'g1r3-art/runs/20261114-202722-g1r3-art'
+    for run in (shore, ground):
+        receipt = json.loads((run / 'RESULT.json').read_text())
+        assert receipt['status'] == 'ART_CAPTURE_AND_RESTORE_PASS_NOT_ART_ACCEPTANCE'
+        assert receipt['exit_code'] == 0 and receipt['restore_exit_code'] == 0
+    for original, name, expected in [
+        (shore / 'evidence/views/S4-close.png', 'r8-stair-close', '878d82a03a485d9dbdb7d2016eec41b2a51830c1cf704c4d4ba3a0838915b349'),
+        (shore / 'evidence/views/S3-painting.png', 'r8-shore', '9864647b462bb1c69e67bb53fc30db1b7b862d268237187d761f6aec04962e50'),
+        (ground / 'evidence/G1/fixed/P1-open-uplands/P1-open-uplands.png', 'g1-uplands', '20fe80d377daed8ca02e0b7074129cfe4743aa28b69817c9aa322ff658d163c2'),
+    ]:
+        assert hashlib.sha256(original.read_bytes()).hexdigest() == expected
+        img = Image.open(original)
+        assert img.size == (1600, 900)
+        save(img, name)
+
+
 import sys
+if "--proceed-nov15" in sys.argv:
+    proceed_nov15()
+    sys.exit(0)
 if "--approach-r2m" in sys.argv:
     approach_r2m()
     sys.exit(0)
