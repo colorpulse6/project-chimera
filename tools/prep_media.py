@@ -873,7 +873,43 @@ def proceed_nov15():
         save(img, name)
 
 
+def r8_kept_nov17():
+    """Trial3 frames bound to the exact r8 content Nic chose to retain on 17 Nov.
+    Internal editor captures, not a new public package or finished-art claim.
+    """
+    import hashlib
+    import json
+    runs = Path('/Volumes/Agent Workspace/Chimera/evidence/round5/a2/runs')
+    trial = runs / '20261115-184818-r8-land-trial'
+    landed = json.loads((runs / '20261117-230836-r8-land-trial/RESULT.json').read_text())
+    assert landed['status'] == 'R8_LANDED_EXACT_RUN6_CONTENT'
+    assert landed['trial'] == str(trial) and landed['save_comparison_equal']
+    assert hashlib.sha256((trial / 'RESULT.json').read_bytes()).hexdigest() == landed['trial_result_sha256']
+    decision_path = FG / 'tools/diag/coordinator/round5/r8c/DECISION-r8-commit.json'
+    assert hashlib.sha256(decision_path.read_bytes()).hexdigest() == landed['manual_decision_sha256']
+    decision = json.loads(decision_path.read_text())
+    assert decision['painting_views_match_run6_content'] and decision['frame_time_acceptable']
+    assert decision['ABA']['performance_acceptable'] and decision['ABA']['offscreen_regime_comparable']
+    auto = json.loads((trial / 'TRIAL-AUTO.json').read_text())
+    assert hashlib.sha256((trial / 'TRIAL-AUTO.json').read_bytes()).hexdigest() == decision['trial_auto_sha256']
+    for relative, name, expected in [
+        ('spec-pilot-stair/S4L-stair-000.png', 'r8-kept-stair', '24dd04590569245730d6d2c2150e4a84f1899a893c08132a66595c7692b5758e'),
+        ('spec-pilot-shore/01-shore-first80-return.png', 'r8-kept-shore', 'cac3b38d152e3c28bdfc89178fcc06b2aea6c2a36a4d65590afe7e466fd7f915'),
+    ]:
+        original = trial / 'evidence' / relative
+        manifest = original.parent / 'manifest.json'
+        key = str(manifest.relative_to(trial / 'evidence'))
+        assert hashlib.sha256(manifest.read_bytes()).hexdigest() == auto['evidence'][key]
+        assert hashlib.sha256(original.read_bytes()).hexdigest() == expected
+        img = Image.open(original)
+        assert img.size == (1600, 900)
+        save(img, name)
+
+
 import sys
+if "--r8-kept-nov17" in sys.argv:
+    r8_kept_nov17()
+    sys.exit(0)
 if "--proceed-nov15" in sys.argv:
     proceed_nov15()
     sys.exit(0)

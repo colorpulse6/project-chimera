@@ -1,7 +1,7 @@
 {
-  "posted_through": "2026-11-15T11:51:00+01:00",
-  "roadmap_note": "Nic15Nov10:28 proceed verdict covers r8run6/G1run10/Krun15 previews. Exact integration trials/keep still pending through11:51. Separate r9 sky/oval, snow/water, door-motion resources not gated; roadmap only. Massif parked. No full-world/public release claim.",
-  "note": "Publish reviewed previews under Nic acceptance route: COMMON15Nov10:4x explicitly records10:28 proceed verdict. r8run6 eightviews and G1run10 sevenviews clean restored probes, not packages. Three originals inspected/SHA-pinned via --proceed-nov15; cover distinct. Krun15 stepped4fps preview approved to proceed, source/gameplay checks distinct from package barrier RED and missing packaged smoke. Fresh integration and ordinary-play/contact/cost/final painting match open. Cursor includes11:51 queued/current integration status.",
+  "posted_through": "2026-11-17T23:14:00+01:00",
+  "roadmap_note": "r8 retained at23:14 after Nic21:52 accepts performance and chooses olive-tree follow-up. G1/K integration and distant art remain gated separately; no new public release.",
+  "note": "Publication through Nic acceptance: COMMON17Nov21:52 decision +23:14 R8_LANDED_EXACT_RUN6_CONTENT. Signed trial3 manual decision be9daf4b and aba7 result71a77188 bind exact run6 content; commit2 receipt links trial3. Two originals inspected/SHA-pinned via --r8-kept-nov17. 78push shots/no falls and Rex passage are bounded review; offscreen1600x900 GPU cost accepted only for S3/S4. Original windowed timing remains noncomparable. Olive crown/trunk camera obstruction not fixed; no packaged-r8/public-demo claim.",
   "log": [
     {
       "date": "2026-10-24",
@@ -177,6 +177,11 @@
       "date": "2026-11-15",
       "slug": "2026-11-15-the-next-pass-can-begin",
       "covers": "Nic approves proceeding from r8 shore/stair, G1 ground and K movement previews; exact integration and further painting work remain open."
+    },
+    {
+      "date": "2026-11-17",
+      "slug": "2026-11-17-the-stair-can-stay",
+      "covers": "Nic accepts retaining r8 shore/stair after integration review and bounded offscreen timing; exact internal content retained, olive-tree camera correction remains."
     }
   ]
 }
