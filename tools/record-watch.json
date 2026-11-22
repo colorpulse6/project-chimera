@@ -1,7 +1,7 @@
 {
-  "posted_through": "2026-11-22T06:42:00+01:00",
-  "roadmap_note": "First 22 Nov K internal package clean launch checks posted with later checker failure/restore and successor startup crash. Movement acceptance and G1 integration open; no new public release.",
-  "note": "COMMON 22 Nov 03:17 and 06:42: first K land-r3-r8 packaged flat/door/battle CLOSED exit0, issue null, private user files equal; executable SHA6f2bc208 verified. Later interaction checker name/path false red and exact restore retained. Successor package crashed at startup and restored. Two original packaged frames inspected and SHA-pinned via --kai-package-nov22. Olive r3 trial still awaits Nic land decision; r9 and distant trials not art accepted. No ungated trial frames posted. Review these held items again when a later acceptance appears.",
+  "posted_through": "2026-11-22T22:02:00+01:00",
+  "roadmap_note": "Nic-approved olive r3 camera correction retained internally and posted. Wider High Pass art, distant studies, movement acceptance and G1 integration remain open. No public release.",
+  "note": "COMMON 22 Nov 20:45 records Nic land decision; 22:02 confirms OLIVE_LANDED_SOURCE_BOUND (90bfd90d). Signed land decision 538a7b9c accepts trial 20261122-031804 (34d7ac9d): two camera positions clear, four compositions preserved. Two original trial frames SHA-pinned via --olive-clearance-nov22. Later distant candidate 23:46 is a restored static study, NOT art acceptance or clean packaged launch; no frames posted. r9 shore trial and K retry successor remain ungated. Recheck these held items on later acceptance.",
   "log": [
     {
       "date": "2026-10-24",
@@ -187,6 +187,11 @@
       "date": "2026-11-22",
       "slug": "2026-11-22-kai-takes-another-turn",
       "covers": "First K package clean movement/door/battle launch checks, later preference checker failure and restore, successor startup crash; acceptance and public-demo limits explicit."
+    },
+    {
+      "date": "2026-11-22",
+      "slug": "2026-11-22-the-tree-lets-the-camera-pass",
+      "covers": "Nic-approved olive r3 camera correction, two cleared fixed views and internal landing; wider art, play and public-demo limits retained."
     }
   ]
 }

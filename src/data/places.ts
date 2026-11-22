@@ -1,3 +1,5 @@
+import oliveClearStair from '../assets/media/olive-nov22-clear-stair.jpg';
+import oliveClearLake from '../assets/media/olive-nov22-clear-lake.jpg';
 import kaiNov22Shop from '../assets/media/kai-nov22-shop.jpg';
 import r8KeptStair from '../assets/media/r8-kept-stair.jpg';
 import r8KeptShore from '../assets/media/r8-kept-shore.jpg';
@@ -590,11 +592,13 @@ export const places: Place[] = [
     slug: 'high-pass-refuge',
     name: 'The High Pass refuge',
     status: 'now',
-    statusText: "Shore and stair retained internally with Nic’s approval; one tree correction remains. No public route leads here.",
+    statusText: "Shore, stair and local olive-tree camera correction retained internally. No public route leads here.",
     image: hp1Terrace,
     imageAlt: 'HP-1 refuge terrace above the blue lake, with a bare tree and broad dark arch. Packaged preview, 6 November.',
     frames: [
-      { src: r8KeptStair, alt: 'Kai and Rex beside the warm stone stair, low walls and olive trees.', caption: 'r8 internal integration trial. Nic chose to retain this exact content on 17 November after the walk review and measured performance comparison. The olive-tree camera obstruction remains for a follow-up.' },
+      { src: oliveClearStair, alt: 'Kai and Rex on the warm stone stair above a lavender horizon.', caption: '22 November olive r3 trial. This checked camera position is clear of the olive crown and trunk. Nic approved the local correction, retained internally later that day; wider art acceptance remains open.' },
+      { src: oliveClearLake, alt: 'Kai and Rex beside the blue lake and dark arch, clear of the obstructing olive tree.', caption: 'The second fixed camera position in the same accepted trial. These are earlier trial captures, not a fresh walk after landing or a new public package.' },
+      { src: r8KeptStair, alt: 'Kai and Rex beside the warm stone stair, low walls and olive trees.', caption: 'r8 internal integration trial. Nic chose to retain this exact content on 17 November after the walk review and measured performance comparison. The olive-tree camera obstruction shown by that trial was corrected with Nic’s approval on 22 November.' },
       { src: r8KeptShore, alt: 'Kai and Rex on the path above lakeshore cottages and blue water.', caption: 'Same reviewed r8 trial. Content retained internally, not a new public package; the wider landscape and companion following remain unfinished.' },
       { src: r8Stair, alt: 'Warm stone treads beside a rounded wall and the dark massif.', caption: 'r8 run 6 game capture. Nic approved proceeding on 15 November. The art probe restored its starting state; this exact content was later retained on 17 November after integration review and bounded performance acceptance.' },
       { src: r8Shore, alt: 'Trees, stone cottages, carts and supplies above the blue lake.', caption: 'The same reviewed r8 shore. Eight art views completed; the darker ground rim, distant look and flat water still need work. This is not a packaged walking proof.' },
@@ -622,8 +626,9 @@ export const places: Place[] = [
     ],
     body: "A cliff path and refuge above a blue lake, with small yellow flowers among the rocks. The shore and stair are now kept in the internal project; the wider landscape remains unfinished.",
     development: {
-      status: "r8 shore and stair retained on 17 November with Nic’s approval. Walk review and two-view performance accepted; olive-tree camera clearance remains a follow-up. Internal project only; Demo 0.1.0 is unchanged.",
+      status: "r8 shore and stair retained on 17 November; Nic’s local olive-tree correction retained on 22 November. Two fixed camera positions clear; wider painting match and companion travel remain open. Internal project only; Demo 0.1.0 is unchanged.",
       notes: [
+        "22 November: Nic approves olive r3 after the trial clears both recorded camera positions and preserves four shore/stair compositions by visual review. The trial restored exactly; the same correction was later applied and retained, with native asset readback and saved progress unchanged. Frames here are from the earlier trial. No fresh packaged walk, all-angle camera guarantee or new performance measurement; wider High Pass art is not accepted.",
         "17 November: Nic chooses to keep r8 and fix the olive tree next. The signed review retains the terrace composition, matches run 6 art, records 78 side-push shots without falls, Rex passage and no stair geometry pop. Exact r8 content is retained with save unchanged. The completed 1600×900 offscreen old/r8/old comparison adds about 4.0 ms GPU at the shore and 4.8 ms at the stair; r8 median frame times are 11.4/13.0 ms. Accepted for these views, not a full-route or other-hardware guarantee. Earlier windowed trial timings remain noncomparable. Tree crown/trunk camera obstruction is identified and still present; final painting match and broader following remain open.",
         "15 November: Nic says the r8 run 6 shore/stair boards, G1 run 10 ground boards and K run 15 movement preview look much better and approves proceeding. r8 captured eight views, including the shore ground comparison, then restored exactly with save unchanged. The new integration trial is under way; earlier r2m traversal is not transferred to r8. Final painting match, ordinary companion travel, full-body contact and performance remain open; the massif stays parked.",
         "13 November r2m replaces the rejected approach: cottage cluster, winding upper route and more dressing. Clean packaged picker, 146/146 arrival-to-shore-and-back targets and art captures; original user files equal. Worst walk error XY 51/Z 17 cm, no sea/fall/catch. Editor shore 4/4, stair 54/54 and full 146/146 pass; 78 side-push captures have no sea/fall, doors clear, four distant cameras strict and fixed comparisons pass. Candidate retained, not accepted: flat angular ground, misplaced dock/dressing, spaced stones instead of the painted stair, pale rocks and unfinished backdrop. Nic art, ordinary Rex travel, full-body turn contact and cost remain open.",

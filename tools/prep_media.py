@@ -940,7 +940,52 @@ def kai_package_nov22():
         save(img, name)
 
 
+def olive_clearance_nov22():
+    """Nic-approved olive r3: original trial views, landed internally 22 Nov.
+
+    COMMON 20:45 records Nic's decision; 22:02 records the exact landing.
+    The clearance decision does not accept the wider High Pass art.
+    """
+    import hashlib
+    import json
+    runs = Path('/Volumes/Agent Workspace/Chimera/evidence/round5/a2/runs')
+    trial = runs / '20261122-031804-r8-land-trial'
+    land = runs / '20261122-215331-r8-land-trial'
+    result_path = land / 'RESULT.json'
+    assert hashlib.sha256(result_path.read_bytes()).hexdigest() == '90bfd90d852d1f10dc5d1b4dea355dab463c1eb71b9e876ebf47474663e093b2'
+    result = json.loads(result_path.read_text())
+    assert result['status'] == 'OLIVE_LANDED_SOURCE_BOUND'
+    assert result['phase_error'] is None and result['restore_error'] is None
+    receipt_path = land / 'evidence/LAND-DECISION.json'
+    assert hashlib.sha256(receipt_path.read_bytes()).hexdigest() == result['evidence']['evidence/LAND-DECISION.json']
+    decision = json.loads(receipt_path.read_text())['decision']
+    assert decision['accept_local_tree_change'] is True
+    assert decision['packet_sha256'] == result['packet']
+    assert decision['trial_case'] == str(trial)
+    assert all(decision['camera_clear'][k] for k in ('pop053', 'edge-pole'))
+    assert all(decision['painting_composition_preserved'][k] for k in ('S3-painting', 'S4-painting', 'S4-close', 'S4-winding'))
+    assert hashlib.sha256((trial / 'RESULT.json').read_bytes()).hexdigest() == decision['trial_result_sha256']
+    trial_result = json.loads((trial / 'RESULT.json').read_text())
+    assert trial_result['restored'] and trial_result['phase_error'] is None
+    assert trial_result['restore_error'] is None
+    for relative, name, expected in [
+        ('identity-edge-pole/edge-pole-exact-retained-pov.png', 'olive-nov22-clear-stair', '30db130b8475efc1869ba6b3af83f4e1aec22d24e7ca0fab1a18e4bf31e0e2a8'),
+        ('identity-pop053/pop053-exact-retained-pov.png', 'olive-nov22-clear-lake', '067d75faeca3d507e7ef5940e4f95b13dc385d25bc2c8e35abe6e6f9e4af8dc0'),
+    ]:
+        original = trial / 'evidence' / relative
+        manifest = original.parent / 'manifest.json'
+        key = str(manifest.relative_to(trial))
+        assert hashlib.sha256(manifest.read_bytes()).hexdigest() == trial_result['evidence'][key]
+        assert hashlib.sha256(original.read_bytes()).hexdigest() == expected
+        img = Image.open(original)
+        assert img.size == (1600, 900)
+        save(img, name)
+
+
 import sys
+if "--olive-clearance-nov22" in sys.argv:
+    olive_clearance_nov22()
+    sys.exit(0)
 if "--kai-package-nov22" in sys.argv:
     kai_package_nov22()
     sys.exit(0)
