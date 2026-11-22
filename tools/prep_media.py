@@ -906,7 +906,44 @@ def r8_kept_nov17():
         save(img, name)
 
 
+def kai_package_nov22():
+    """First 22 Nov K package: clean launch checks, NOT Nic acceptance/landing.
+
+    COMMON 22 Nov 03:17 records the later interaction-checker failure and restore;
+    06:42 records a startup crash in the separate successor package.
+    """
+    import hashlib
+    import json
+    run = Path('/Volumes/Agent Workspace/Chimera/evidence/round5/kai-move/runs/20261122-002115-land-r3-r8')
+    result = json.loads((run / 'RESULT.json').read_text())
+    assert result['status'] == 'PREVIEW_TECHNICAL_STEPS_PASSED_NOT_NIC_ACCEPTANCE'
+    closure = json.loads((run / 'CLOSURE.json').read_text())
+    assert all(closure[k] for k in ('restored', 'protected_scopes_equal', 'original_user_files_equal', 'owned_gone'))
+    binary = json.loads((run / 'PACKAGED-BINARY.json').read_text())
+    assert binary['sha256'] == '6f2bc208a42ec3e2dbe2466f07cb1204cda4917993172890e56deb5fe7248903'
+    executable = Path(binary['app']) / 'Contents/MacOS/ChimeraKai'
+    assert hashlib.sha256(executable.read_bytes()).hexdigest() == binary['sha256']
+    events = [json.loads(line) for line in (run / 'state.jsonl').read_text().splitlines()]
+    for step in ('packaged-flat', 'packaged-door-regression', 'battle-packaged'):
+        closed = [e for e in events if e.get('event') == 'CLOSED' and e.get('output') == str(run / 'evidence' / step)]
+        assert len(closed) == 1
+        assert closed[0]['exit_code'] == 0 and closed[0]['issue'] is None
+        assert closed[0]['original_user_files_equal'] and closed[0]['owned_gone']
+    for relative, name, expected in [
+        ('packaged-flat/02-run-start-stop.png', 'kai-nov22-courtyard', 'c45eaafc2e41546e25bb511787d94caf5fc59abee010a8f740eff52b8bbbfe31'),
+        ('packaged-door-regression/02-after-real-door-use.png', 'kai-nov22-shop', 'af93d7889db956880b31220c59ece890c47a75765260c21c3bd97cdd9bd6c117'),
+    ]:
+        original = run / 'evidence' / relative
+        assert hashlib.sha256(original.read_bytes()).hexdigest() == expected
+        img = Image.open(original)
+        assert img.size == (1600, 900)
+        save(img, name)
+
+
 import sys
+if "--kai-package-nov22" in sys.argv:
+    kai_package_nov22()
+    sys.exit(0)
 if "--r8-kept-nov17" in sys.argv:
     r8_kept_nov17()
     sys.exit(0)

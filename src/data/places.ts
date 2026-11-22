@@ -1,3 +1,4 @@
+import kaiNov22Shop from '../assets/media/kai-nov22-shop.jpg';
 import r8KeptStair from '../assets/media/r8-kept-stair.jpg';
 import r8KeptShore from '../assets/media/r8-kept-shore.jpg';
 import r8Shore from '../assets/media/r8-shore.jpg';
@@ -419,6 +420,7 @@ export const places: Place[] = [
     imageAlt: 'Kai from behind inside the shop: coral walls, a pale counter, shelves of pots, a window on the right.',
     painting: pShop,
     frames: [
+      { src: kaiNov22Shop, alt: 'Kai facing the shop counter after using the door.', caption: '22 November, first internal K package. Shop entry and return checks passed; movement acceptance remains open. Demo 0.1.0 is unchanged.' },
       { src: fShopDoor, alt: 'The shop door open under its stone arch, shelves of jars inside.', caption: 'Through the door under the awning.' },
       { src: fShopRoom, alt: 'The shop interior from the door: the counter, the bell, shelves of jars and a bottle.', caption: 'The bell on the counter has no clapper.' },
     ],
@@ -426,6 +428,7 @@ export const places: Place[] = [
     development: {
       status: "In the build since 24 October. Built and packaged; not accepted until Nic has played it.",
       notes: [
+        "22 November: the first internal K movement package passed shop entry and return checks. A later preference checker error stopped that attempt; the project was restored. The successor package crashed at launch. These checks do not establish Nic acceptance or change the public demo.",
         "Through the door under the awning. Coral walls, a pale counter with a bell, two shelves of jars and bottles, and one bright window. The second interior, built the way the chapel was.",
       ],
     },
