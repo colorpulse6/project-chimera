@@ -982,7 +982,48 @@ def olive_clearance_nov22():
         save(img, name)
 
 
+def morning_directions_nov23():
+    """Nic's 23 Nov 06:37 direction approvals, recorded in round5 COMMON.
+
+    Exact distant r3 and near r3b trials only. Both restored; approval to
+    proceed is not final painting acceptance, integration or a public release.
+    """
+    import hashlib
+    import json
+    root = Path('/Volumes/Agent Workspace/Chimera/evidence/round5')
+    distant = root / 'landscape-next/distant-r3-post-olive-r3/runs/20261123-000923-hp-distant-r3-post-olive-r3'
+    near = root / 'a2/runs/20261123-050812-r8-land-trial'
+    for case, digest in [
+        (distant, '4189637cec98628e8f5af564b9107cbca60c482f0b429f29a30744b65162858d'),
+        (near, '67d9416d42a9c6ba8115c34d9aadeae4cc42e18efee6624319ffd0296d83ac88'),
+    ]:
+        assert hashlib.sha256((case / 'RESULT.json').read_bytes()).hexdigest() == digest
+    far_result = json.loads((distant / 'RESULT.json').read_text())
+    assert far_result['exact_restored'] and far_result['phase_exit_code'] == 0
+    assert not far_result['live_keep_step']
+    near_result = json.loads((near / 'RESULT.json').read_text())
+    assert near_result['restored'] and near_result['phase_error'] is None
+    assert near_result['restore_error'] is None
+    acquisition = distant / 'evidence/candidate/painting/ACQUISITION.json'
+    assert hashlib.sha256(acquisition.read_bytes()).hexdigest() == '67efd3bdac334ae3f8391bef5d5f892b587ea2e81d095c7be5124d562954c001'
+    records = {r['name']: r for r in json.loads(acquisition.read_text())}
+    for shot, name in [('S4-painting', 'distance-nov23-stair'), ('S3-painting', 'distance-nov23-lake')]:
+        original = distant / 'evidence/candidate/painting' / f'{shot}.png'
+        assert hashlib.sha256(original.read_bytes()).hexdigest() == records[shot]['sha256']
+        img = Image.open(original)
+        assert img.size == (1600, 900)
+        save(img, name)
+    original = near / 'evidence/after-art/S3-close/S3-close.png'
+    assert hashlib.sha256(original.read_bytes()).hexdigest() == near_result['captures']['after-art']['images']['S3-close']
+    img = Image.open(original)
+    assert img.size == (1600, 900)
+    save(img, 'shore-nov23-tufts')
+
+
 import sys
+if "--morning-directions-nov23" in sys.argv:
+    morning_directions_nov23()
+    sys.exit(0)
 if "--olive-clearance-nov22" in sys.argv:
     olive_clearance_nov22()
     sys.exit(0)

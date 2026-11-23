@@ -1,7 +1,7 @@
 {
-  "posted_through": "2026-11-22T22:02:00+01:00",
-  "roadmap_note": "Nic-approved olive r3 camera correction retained internally and posted. Wider High Pass art, distant studies, movement acceptance and G1 integration remain open. No public release.",
-  "note": "COMMON 22 Nov 20:45 records Nic land decision; 22:02 confirms OLIVE_LANDED_SOURCE_BOUND (90bfd90d). Signed land decision 538a7b9c accepts trial 20261122-031804 (34d7ac9d): two camera positions clear, four compositions preserved. Two original trial frames SHA-pinned via --olive-clearance-nov22. Later distant candidate 23:46 is a restored static study, NOT art acceptance or clean packaged launch; no frames posted. r9 shore trial and K retry successor remain ungated. Recheck these held items on later acceptance.",
+  "posted_through": "2026-11-23T06:37:00+01:00",
+  "roadmap_note": "Nic-approved distant r3 and shore r3b directions posted as separate restored trials. No new retained game content or public release. Movement acceptance, G1, moving distance checks and wider art remain open.",
+  "note": "COMMON 23 Nov 06:37 relays Nic approval of distant r3 case 20261123-000923 (RESULT 4189637c) and near r3b case 20261123-050812 (RESULT 67d9416d). Three exact original frames prepared with --morning-directions-nov23. Both trials restored; direction approval only, not final painting match or integration. K case 20261123-010147 technical/package checks completed but final visual review timed out; restored at 04:04, not accepted. Later near r4/R5/B-first trials, Silas checks, distant day r2 rejection and fix1 candidate/massif gap are held from article frames; no qualifying later Nic acceptance. Recheck them, corrected K rerun and G1 on the next pass.",
   "log": [
     {
       "date": "2026-10-24",
@@ -192,6 +192,11 @@
       "date": "2026-11-22",
       "slug": "2026-11-22-the-tree-lets-the-camera-pass",
       "covers": "Nic-approved olive r3 camera correction, two cleared fixed views and internal landing; wider art, play and public-demo limits retained."
+    },
+    {
+      "date": "2026-11-23",
+      "slug": "2026-11-23-the-distance-finds-its-colour",
+      "covers": "Nic-approved distant r3 and separate shore r3b directions, three fixed-view trial frames and restored-state limits; later K package technical checks and missed final review, no movement acceptance or public release."
     }
   ]
 }
