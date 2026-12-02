@@ -1,0 +1,39 @@
+---
+import { Image } from 'astro:assets';
+import Frame from './Frame.astro';
+import type { Character } from '../data/characters';
+
+interface Props {
+  character: Character;
+  inDialog?: boolean;
+}
+const { character, inDialog = false } = Astro.props;
+const base = import.meta.env.BASE_URL;
+---
+
+<div class="person-grid">
+  <figure class="portrait"><Image src={character.drawing} alt={`Drawing of ${character.name}.`} widths={[300, 600]} sizes="(max-width: 40rem) 10rem, 12rem" loading={inDialog ? 'lazy' : 'eager'} fetchpriority={inDialog ? 'auto' : 'high'} /></figure>
+  <div>
+    {inDialog && <h2 id={`person-${character.slug}-title`}>{character.name}</h2>}
+    <p class="person-role">{character.role}. {character.place}.</p>
+    {character.body.map((para) => (para.startsWith('"') ? <p class="said">{para.replace(/^"|"$/g, '')}</p> : <p class="small">{para}</p>))}
+    {inDialog && <p class="small"><a href={`${base}characters/${character.slug}/`}>Open as a page</a></p>}
+  </div>
+</div>
+<div class="frames frames-2">
+  <Frame src={character.inGame} alt={`${character.name} in the game.`} caption="In the game." sizes="(min-width: 60rem) 28rem, 100vw" widths={[500, 900, 1400]} />
+  {character.face && <Frame src={character.face} alt={`${character.name}, close.`} caption="Close." sizes="(min-width: 60rem) 28rem, 100vw" widths={[500, 900, 1400]} />}
+</div>
+{character.extra && <div class="person-extra"><Frame src={character.extra.src} alt={character.extra.caption} caption={character.extra.caption} sizes="(min-width: 70rem) 58rem, 100vw" widths={[800, 1200, 1800]} /></div>}
+
+<style>
+  .person-grid { display: grid; grid-template-columns: 12rem minmax(0, 1fr); gap: 1.6rem; align-items: start; margin-bottom: 1.6rem; }
+  .portrait { margin: 0; }
+  .portrait img { width: 100%; background: #faf6ee; border: 1px solid var(--edge); box-shadow: var(--shadow); }
+  .person-role { color: var(--fg-soft); margin: 0 0 0.6rem; }
+  .said { font-family: var(--font-display); font-variation-settings: 'SOFT' 100, 'opsz' 20; font-size: 1.15rem; color: var(--lavender); }
+  .said::before { content: '“'; }
+  .said::after { content: '”'; }
+  .person-extra { margin-top: 1.6rem; }
+  @media (max-width: 40rem) { .person-grid { grid-template-columns: 1fr; } .portrait { max-width: 10rem; } }
+</style>

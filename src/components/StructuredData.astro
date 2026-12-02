@@ -1,0 +1,10 @@
+---
+interface Props {
+  graph: Record<string, unknown>[];
+}
+
+// JSON is raw text inside a script element. Keep content from ending that element.
+const json = JSON.stringify({ '@context': 'https://schema.org', '@graph': Astro.props.graph })
+  .replace(/</g, '\\u003c');
+---
+<script type="application/ld+json" is:inline set:html={json}></script>

@@ -1,5 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
+import CharacterRecordBody from '../components/CharacterRecordBody.astro';
+import RecordCollectionData from '../components/RecordCollectionData.astro';
 import Frame from '../components/Frame.astro';
 import { Image } from 'astro:assets';
 import { kai, townsfolk, rexCheckpoint } from '../data/characters';
@@ -17,6 +19,11 @@ const people = [kai, ...townsfolk];
 const line = (c: typeof kai) => c.body.find((s) => s.startsWith('"'))?.replace(/^"|"$/g, '');
 ---
 <Base title="The people" description="Weighted by what they mean to the story, not by what is built. Kai, who is drawn; Elara, who is missing; The System, which has no face; the companions, written and shown as ink until they are painted; and fifteen residents of Havenwood with one void each.">
+  <RecordCollectionData
+    slot="head"
+    name="The people"
+    entries={people.map((person) => ({ name: person.name, path: `${person.slug}/` }))}
+  />
   <section class="section">
     <div class="wrap">
       <div class="section-head">
@@ -25,7 +32,7 @@ const line = (c: typeof kai) => c.body.find((s) => s.startsWith('"'))?.replace(/
       </div>
 
       <div class="weight">
-        <article class="w-kai" id="kai">
+        <article class="w-kai" id="kai" data-record-dialog="person-kai">
           <figure class="w-art"><Image src={kai.inGame} alt="Kai in the Havenwood street, cape and red hair, in the game." widths={[600, 1000, 1400]} sizes="(min-width: 60rem) 36rem, 100vw" /></figure>
           <figure class="w-draw"><Image src={kai.drawing} alt="The drawing of Kai." widths={[300, 500]} sizes="12rem" /></figure>
           <div class="w-text">
@@ -33,7 +40,7 @@ const line = (c: typeof kai) => c.body.find((s) => s.startsWith('"'))?.replace(/
             <h2><span class="phase" data-text="Kai">Kai</span></h2>
             <p class="w-role">The hero. In The System’s terms an anomaly, KAI_7.34, a discrepancy in the code: he comes from nowhere and is no one. He is the one person in Havenwood who notices when the world stutters, and the one person who is drawn.</p>
             <p>{kai.body[0]}</p>
-            <p class="small"><a href="#kai" data-dialog="person-kai">The full record: movement, the jump, the sword, what is still wrong</a></p>
+            <p class="small"><a href={`${base}characters/${kai.slug}/`} data-dialog="person-kai">The full record: movement, the jump, the sword, what is still wrong</a></p>
           </div>
         </article>
 
@@ -85,7 +92,7 @@ const line = (c: typeof kai) => c.body.find((s) => s.startsWith('"'))?.replace(/
       </div>
       <div class="lineup">
         {townsfolk.map((c) => (
-          <a class="figure" id={c.slug} href={`#${c.slug}`} data-dialog={`person-${c.slug}`} data-line={line(c) ?? c.role}>
+          <a class="figure" id={c.slug} href={`${base}characters/${c.slug}/`} data-dialog={`person-${c.slug}`} data-line={line(c) ?? c.role}>
             <Image src={c.drawing} alt={`Drawing of ${c.name}.`} widths={[200, 400]} sizes="(min-width: 60rem) 7rem, 22vw" />
             <span class="figure-name">{c.name}</span>
             <span class="figure-role small muted">{c.role}</span>
@@ -99,19 +106,7 @@ const line = (c: typeof kai) => c.body.find((s) => s.startsWith('"'))?.replace(/
     <dialog class="record" id={`person-${c.slug}`} aria-labelledby={`person-${c.slug}-title`}>
       <form method="dialog" class="record-bar"><span class="record-kicker"><span class={`state state-${c.status}`}>{c.statusText}</span></span><button class="record-close" aria-label="Close">×</button></form>
       <div class="record-body person-body">
-        <div class="person-grid">
-          <figure class="portrait"><Image src={c.drawing} alt={`Drawing of ${c.name}.`} widths={[300, 600]} sizes="(min-width: 60rem) 14rem, 40vw" /></figure>
-          <div>
-            <h2 id={`person-${c.slug}-title`}>{c.name}</h2>
-            <p class="w-role">{c.role}. {c.place}.</p>
-            {c.body.map((para) => (para.startsWith('"') ? <p class="said">{para.replace(/^"|"$/g, '')}</p> : <p class="small">{para}</p>))}
-          </div>
-        </div>
-        <div class="frames frames-2">
-          <Frame src={c.inGame} alt={`${c.name} in the game.`} caption="In the game." sizes="(min-width: 60rem) 28rem, 100vw" widths={[500, 900, 1400]} />
-          {c.face && <Frame src={c.face} alt={`${c.name}, close.`} caption="Close." sizes="(min-width: 60rem) 28rem, 100vw" widths={[500, 900, 1400]} />}
-        </div>
-        {c.extra && <div class="person-extra"><Frame src={c.extra.src} alt={c.extra.caption} caption={c.extra.caption} sizes="(min-width: 70rem) 58rem, 100vw" widths={[800, 1200, 1800]} /></div>}
+        <CharacterRecordBody character={c} inDialog />
       </div>
     </dialog>
   ))}
@@ -208,6 +203,9 @@ const line = (c: typeof kai) => c.body.find((s) => s.startsWith('"'))?.replace(/
     background: repeating-conic-gradient(color-mix(in oklab, var(--bg-sunk) 70%, #000) 0 25%, color-mix(in oklab, var(--bg-raised) 85%, var(--lavender-deep)) 0 50%) 0 0 / 28px 28px; }
   .w-card .w-text a.state { text-decoration: none; color: var(--fg-soft); }
   .w-card .w-text a.state:hover { color: var(--fg); }
+  /* Record states can be full sentences. Let them wrap within their card. */
+  .weight .state { white-space: normal; align-items: flex-start; }
+  .weight .state::before { margin-top: 0.3em; }
   .weight-note { margin-top: 2rem; max-width: 70ch; }
 
   @media (max-width: 70rem) { .weight { grid-template-columns: repeat(3, minmax(0, 1fr)); } .w-kai { grid-column: span 3; grid-row: auto; } .w-elara, .w-system { grid-column: span 3; } }
@@ -223,14 +221,8 @@ const line = (c: typeof kai) => c.body.find((s) => s.startsWith('"'))?.replace(/
   .figure-role { line-height: 1.25; font-size: 0.78rem; }
   .figure::after { content: '“' attr(data-line) '”'; position: absolute; left: 0; bottom: 100%; width: max(100%, 15rem); max-width: 60vw; margin-bottom: 0.5rem; padding: 0.55rem 0.7rem; background: var(--bg-sunk); border: 1px solid var(--edge); box-shadow: 0.3rem 0.3rem 0 var(--lavender-deep); font-family: var(--font-display); font-variation-settings: 'SOFT' 100, 'opsz' 20; font-size: 0.92rem; line-height: 1.3; color: var(--fg); opacity: 0; pointer-events: none; transition: opacity 120ms steps(2, end); z-index: 3; }
   .figure:hover::after, .figure:focus-visible::after { opacity: 1; }
-
-  .person-grid { display: grid; grid-template-columns: 12rem minmax(0, 1fr); gap: 1.6rem; align-items: start; margin-bottom: 1.6rem; }
-  .portrait { margin: 0; }
-  .portrait img { width: 100%; background: #faf6ee; border: 1px solid var(--edge); box-shadow: var(--shadow); }
-  .said { font-family: var(--font-display); font-variation-settings: 'SOFT' 100, 'opsz' 20; font-size: 1.15rem; color: var(--lavender); }
-  .said::before { content: '“'; } .said::after { content: '”'; }
-  .person-extra { margin-top: 1.6rem; }
-  @media (max-width: 40rem) { .person-grid { grid-template-columns: 1fr; } .portrait { max-width: 10rem; } }
+  /* Keep resident quotations in the viewport on compact lineups. */
+  @media (max-width: 55rem) { .figure::after { right: 0; left: auto; width: min(15rem, calc(100vw - 2 * var(--gutter))); max-width: none; } }
 
   .rex { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr); gap: 2rem 3rem; align-items: start; }
   .rex h2 { font-size: clamp(1.5rem, 2.6vw, 2.1rem); }

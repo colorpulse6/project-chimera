@@ -1,0 +1,16 @@
+---
+import CharacterRecordBody from '../../components/CharacterRecordBody.astro';
+import RecordPage from '../../layouts/RecordPage.astro';
+import { kai, townsfolk } from '../../data/characters';
+
+export function getStaticPaths() {
+  return [kai, ...townsfolk].map((character) => ({ params: { slug: character.slug }, props: { character } }));
+}
+
+const { character } = Astro.props;
+const description = `${character.role}. ${character.place}.`;
+---
+
+<RecordPage title={character.name} description={description} section="The people" sectionPath="characters/" image={character.inGame} imageAlt={`${character.name} in the game.`} status={character.status} statusText={character.statusText}>
+  <CharacterRecordBody character={character} />
+</RecordPage>

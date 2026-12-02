@@ -8,12 +8,24 @@
     "prebuild": "node tools/check_update_covers.mjs",
     "build": "astro build",
     "preview": "astro preview",
-    "check": "astro check"
+    "check": "astro check",
+    "test": "node tools/test-seo.mjs && python3 tools/test-discovery.py && node tools/test-record-links.mjs && node tools/test-record-pages.mjs",
+    "test:browser": "node tools/test-seo-browser.mjs",
+    "test:update": "node tools/test-update-lifecycle.mjs"
   },
   "dependencies": {
+    "@astrojs/rss": "^4.0.19",
     "@fontsource-variable/fraunces": "^5.3.0",
     "@fontsource-variable/instrument-sans": "^5.3.0",
     "astro": "^5.18.2",
-    "sharp": "^0.34.0"
+    "sharp": "^0.34.0",
+    "unist-util-visit": "^5.1.0"
+  },
+  "devDependencies": {
+    "@astrojs/check": "^0.9.12",
+    "@types/node": "^22.20.7",
+    "parse5": "^7.3.0",
+    "playwright": "1.65.1",
+    "typescript": "~5.9.3"
   }
 }

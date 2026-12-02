@@ -21,7 +21,7 @@ export type Written = {
   href?: string;
 };
 
-export const written: Written[] = [
+const cast: Written[] = [
   { key: 'rex', name: 'Rex', epithet: 'The pragmatic scavenger', void: [68, 30, 9], state: 'now', stateText: 'Restored in a private river checkpoint; broader work parked', href: '#rex',
     text: 'Patched leather with glowing conduits, goggles made from old sensors, a pneumatic tool that fires charged bolts. Calls magic broken machinery and is usually right. Found in the ruins outside Havenwood. In the internal builds he already follows Kai, badly, and flinches at the desert’s tremors.' },
   { key: 'seraph', name: 'Seraph', epithet: 'The awakened enforcer', void: [34, 62, 8], state: 'next', stateText: 'Written, drawn in May 2025',
@@ -42,7 +42,9 @@ export const written: Written[] = [
     text: 'A Lumina by birth, married into an engineering house on Ferrus Magna. Rejects the mysticism and wants the technology.' },
   { key: 'valerius', name: 'Valerius Lumina', epithet: 'The whispering glitch', void: [48, 18, 9], state: 'next', stateText: 'Written, drawn in May 2025',
     text: 'A Glitched Scion in unstable symbiosis with a fragment of precursor AI at a Whispering Ruin. A cult has grown around him. He may not want it.' },
-].map((w) => ({ ...w, image: ill(w.key) }));
+];
+
+export const written = cast.map((w) => ({ ...w, image: ill(w.key) }));
 
 export const systemLines = [
   'order is absolute',
