@@ -1,45 +1,23 @@
 ---
 import Base from '../layouts/Base.astro';
-import StructuredData from '../components/StructuredData.astro';
 import Frame from '../components/Frame.astro';
 import roadValley from '../assets/media/world1-road-valley.jpg';
 import { demos } from '../data/demo';
 const base = import.meta.env.BASE_URL;
 const demo = demos[0];
 const mb = Math.round(demo.bytes / 1e6);
-const home = new URL(base, Astro.site);
-const canonical = new URL('download/', home);
-const description = `Chimera Demo ${demo.version}: an early demo for Macs with Apple silicon. Havenwood, the coast road and the Long Road.`;
-const dateLabel = new Date(demo.date).toLocaleDateString('en-GB', {
-  day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC',
-});
 const playable = [
   ['Havenwood', 'The hill town, on one map with no loading: the courtyard and the street, the seaside lane down to the harbour, the church square, the hill village, Dyers’ Steps, the chapel, the rooftop garden and the road to the estate gate. The chapel, the shop and the Rusted Cog can be walked into.'],
   ['The coast road', 'From the arch at the east edge of the harbour quay, a causeway runs out over the water and through a gate to the Long Road.'],
   ['The Long Road', 'The whole exploration loop: two branches, three river crossings, a cart to repair, a hidden hollow and a way back to the village.'],
 ];
 ---
-<Base title="Download" description={description}>
-  <StructuredData slot="head" graph={[{
-    '@type': 'VideoGame',
-    '@id': new URL(`#demo-${demo.version}`, canonical).href,
-    url: canonical.href,
-    name: `Chimera Demo ${demo.version}`,
-    gameEdition: 'Public demo',
-    softwareVersion: demo.version,
-    datePublished: demo.date,
-    description,
-    gamePlatform: 'Mac with Apple silicon',
-    operatingSystem: `macOS ${demo.minMacOS} or newer`,
-    processorRequirements: 'Apple silicon (M1 or later)',
-    downloadUrl: demo.url,
-    exampleOfWork: { '@id': new URL('#game', home).href },
-  }]} />
+<Base title="Download" description={`Chimera Demo ${demo.version}: an early demo for Macs with Apple silicon. Havenwood, the coast road and the Long Road.`}>
   <section class="section">
     <div class="wrap">
       <div class="section-head">
         <h1>Play the demo</h1>
-        <p>Chimera Demo {demo.version} is an early build of the game, released on <time datetime={demo.date}>{dateLabel}</time>. Everything in it is work in progress.</p>
+        <p>Chimera Demo {demo.version} is an early build of the game, released on {demo.date}. Everything in it is work in progress.</p>
       </div>
       <div class="get">
         <div>
@@ -58,7 +36,7 @@ const playable = [
             <p class="small muted">macOS {demo.minMacOS} or newer, Apple silicon (M1 or later). No build for Intel Macs, Windows, iPhone or Android yet. <a href={demo.releaseUrl}>Release page on GitHub</a>, or <a href={demo.url}>download the {mb} MB disk image anyway</a>.</p>
           </div>
           <dl class="ledger facts">
-            <div><dt>Version</dt><dd>{demo.version}, {dateLabel}</dd></div>
+            <div><dt>Version</dt><dd>{demo.version}, {demo.date}</dd></div>
             <div><dt>File</dt><dd>{demo.file}, {mb} MB disk image</dd></div>
             <div><dt>Install</dt><dd>Open the disk image and drag Chimera Demo to Applications, or run it from the disk image.</dd></div>
             <div><dt>Controls</dt><dd>WASD to move, Shift to run, E to talk or use, Esc for the menu and back. Quit from the title or pause menu, or with Cmd+Q.</dd></div>

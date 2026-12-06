@@ -1,3 +1,6 @@
+import g1Dec6Crossing from '../assets/media/g1-dec6-crossing.jpg';
+import g1Dec6Uplands from '../assets/media/g1-dec6-uplands.jpg';
+import g1Dec6Valley from '../assets/media/g1-dec6-valley.jpg';
 import distanceNov23Stair from '../assets/media/distance-nov23-stair.jpg';
 import distanceNov23Lake from '../assets/media/distance-nov23-lake.jpg';
 import shoreNov23Tufts from '../assets/media/shore-nov23-tufts.jpg';
@@ -595,10 +598,13 @@ export const places: Place[] = [
     slug: 'high-pass-refuge',
     name: 'The High Pass refuge',
     status: 'now',
-    statusText: "Shore and stair retained internally; new distance and shore directions approved as trials. No public route.",
+    statusText: "Ground route packaged internally; Nic’s playtest pending. No public route.",
     image: hp1Terrace,
     imageAlt: 'HP-1 refuge terrace above the blue lake, with a bare tree and broad dark arch. Packaged preview, 6 November.',
     frames: [
+      { src: g1Dec6Valley, alt: 'A pale path follows a blue creek between warm stone shelves and painted trees.', caption: '6 December combined internal checkpoint. Matching private-clone GPU capture; packaged app smoke ran offscreen. Built and packaged; not accepted until Nic has played it. Demo 0.1.0 unchanged.' },
+      { src: g1Dec6Crossing, alt: 'A stone crossing leads to a path climbing between trees and broken limestone terraces.', caption: 'Cove crossing in the same checkpoint. Twenty-eight separate route joins crossed without blocks or falls; a continuous companion journey remains unproved.' },
+      { src: g1Dec6Uplands, alt: 'A warm path beside a blue creek through olive trees and cypresses.', caption: 'Open uplands in the combined internal build. Settlement stops remain separate art work; no fresh performance result.' },
       { src: distanceNov23Stair, alt: 'The warm stair beneath a peach sky, with a pale arch and snowy ranges across the lake.', caption: '23 November distant r3 trial. Nic approved the direction at the morning review. Fixed camera; trial restored. Fragments, reflection, moving views and integration remain open. Demo 0.1.0 is unchanged.' },
       { src: distanceNov23Lake, alt: 'Stone cottages and carts above blue water and pale snow-capped ranges.', caption: 'The other view from the same approved distant direction. This is not the new shore dressing or a combined retained build.' },
       { src: shoreNov23Tufts, alt: 'Small flowers and grass tufts beside carts, barrels and the larger jetty.', caption: 'Separate S3 near r3b trial, also approved as a direction on 23 November. Both boats and warm ground retained; cool tuft shadows and even scatter still need work. Trial restored; the dark backdrop belongs to this separate capture.' },
@@ -632,8 +638,9 @@ export const places: Place[] = [
     ],
     body: "A cliff path and refuge above a blue lake, with small yellow flowers among the rocks. The shore and stair are now kept in the internal project; the wider landscape remains unfinished.",
     development: {
-      status: "r8 shore/stair and the local olive-tree correction remain retained internally. On 23 November Nic approves the distant r3 and shore r3b directions; both are restored trials, not combined or kept. Final painting match, moving checks, open-ground integration and companion travel remain open. Demo 0.1.0 is unchanged.",
+      status: "6 December ground route packaged internally with interim distant scenery and the near-wall camera correction. Clean offscreen packaged launch; GPU captures and 28 crossing checks in the matching private clone. Built and packaged; not accepted until Nic has played it. Companion travel, settlement stops, final distant painting match and performance remain open. Demo 0.1.0 is unchanged.",
       notes: [
+        "6 December: Havenwood-r5-g1-20261206 combines G1 r7 ground, interim massif/arch, automatic near-wall camera correction, revised Silas greeting and altar-only chapel detail. Sealed combined review accepts readiness for Nic’s playtest. Cook has zero shader failures; packaged offscreen smoke loads cleanly. Matching private-clone GPU views and 28 physical crossings pass without blocks/falls; 27 exact arrival markers fire, with the Cove crossing missing its height band while physically crossing. No continuous human walk, complete companion travel or new performance result. Minor lakeshore corner sliver and older non-G1 tree warnings remain. Movement changes remain unpromoted; public Demo 0.1.0 unchanged.",
         "23 November morning: Nic approves the distant r3 direction (pale ranges, snow peaks, warm sky, blue lake and pale arch) and the separate S3 near r3b direction (larger jetty, both boats, warm ground and tufts/flowers). Both trials restored exactly. Distant fragments and reflection still need correction; shore tuft shadows need warmer colour and the scatter needs fewer, clustered clumps. Approval to proceed does not establish final painting match, a moving-view check, a retained combined build or new performance evidence. The distance must follow G1 ground integration, moving verification and reviewed application.",
         "22 November: Nic approves olive r3 after the trial clears both recorded camera positions and preserves four shore/stair compositions by visual review. The trial restored exactly; the same correction was later applied and retained, with native asset readback and saved progress unchanged. Frames here are from the earlier trial. No fresh packaged walk, all-angle camera guarantee or new performance measurement; wider High Pass art is not accepted.",
         "17 November: Nic chooses to keep r8 and fix the olive tree next. The signed review retains the terrace composition, matches run 6 art, records 78 side-push shots without falls, Rex passage and no stair geometry pop. Exact r8 content is retained with save unchanged. The completed 1600×900 offscreen old/r8/old comparison adds about 4.0 ms GPU at the shore and 4.8 ms at the stair; r8 median frame times are 11.4/13.0 ms. Accepted for these views, not a full-route or other-hardware guarantee. Earlier windowed trial timings remain noncomparable. Tree crown/trunk camera obstruction is identified and still present; final painting match and broader following remain open.",

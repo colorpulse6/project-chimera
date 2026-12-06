@@ -21,8 +21,8 @@ and corrected itself.
 | --- | --- |
 | Home | The hero, the status ledger, the latest updates, the first recording |
 | Updates | Dated entries, one per build or decision, with frames from the rig |
-| World | The chart (`src/components/Chart.astro` from `src/data/atlas.ts`, a transcription of `fresh-game/assets/world/vista.json` pins on a log-polar scale), the three maps that exist, the depth gauge of region rules, and every Havenwood place as a tile with a direct record page and an in-page dialog (`src/scripts/records.ts`; old `#slug` anchors still open the right one) |
-| Characters | The people, weighted by meaning: Kai, Elara (a void), The System, the written companions as ink with a void (`src/data/cast.ts`, 2025 portraits), then the fifteen residents as a lineup with dialogs and direct record pages. Add a resident in `src/data/characters.ts`; it appears in the lineup |
+| World | The chart (`src/components/Chart.astro` from `src/data/atlas.ts`, a transcription of `fresh-game/assets/world/vista.json` pins on a log-polar scale), the three maps that exist, the depth gauge of region rules, and every Havenwood place as a tile whose record opens in a dialog (`src/scripts/records.ts`; old `#slug` anchors still open the right one) |
+| Characters | The people, weighted by meaning: Kai, Elara (a void), The System, the written companions as ink with a void (`src/data/cast.ts`, 2025 portraits), then the fifteen residents as a lineup with dialogs. Add a resident in `src/data/characters.ts`; it appears in the lineup |
 | Ideas | What the game is about, under the paint: the questions in two voices, the event everyone remembers differently, the six places that were only ideas. Sources are the 2025 philosophical framework and the Drive notes of 25 and 26 October 2026; no spoilers |
 | Story | Premise, Kai, Elara, the desert opening, the prologue and four acts (the 2025 outline kept folded), the endings. The chosen ending is not on the site |
 | Mechanics | Temporal anchors, the loop, combat phases, echo weaving, spells, companions |
@@ -72,24 +72,12 @@ Deployed from `main` to GitHub Pages by the workflow in `.github/workflows/`.
 ```sh
 npm install
 npm run dev       # http://localhost:4321/
-npm run check     # site source and Astro types
-npm run build     # checks update covers, then writes dist/
-npm test          # checks built metadata, crawler files, and internal links (Node and Python 3.9+)
-npm run test:browser # checks navigation in an isolated headless Google Chrome session
-npm run test:update  # adds and removes a synthetic update in a temporary copy
+npm run build     # writes dist/
 npm run preview   # serves dist/
 ```
 
 Node 22 or newer. To host at a custom domain, set `SITE_BASE=""` and
 `SITE_URL=https://example.com` when building.
-
-## Finding and sharing records
-
-People and World tiles have ordinary links to `/characters/<slug>/` and `/world/<slug>/`. Both the standalone page and the dialog render the same record. Dated updates use their cover and description when shared. The updates archive also has an RSS feed at `/updates/feed.xml`.
-
-The build generates `/robots.txt`, `/sitemap.xml`, and `/llms.txt`. Add new top-level record sections to `src/data/record-pages.ts`; updates, people, and places enter the sitemap from their source collections. The sitemap includes the visible lead image for each illustrated record and the guide links to the public rights notice. For a deployment under a path, the host controls robots.txt at the domain root.
-
-To run the full browser crawl after building, use `npm run test:browser -- --all`. Add `--reflow` to check page and heading widths at 320, 390 and 768 pixels, including the rights notice. To check one record, use `npm run test:browser -- --route /world/high-pass-refuge/`.
 
 ## Post an update
 

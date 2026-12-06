@@ -1,10 +1,7 @@
 ---
-import { latestUpdates } from '../data/updates';
-import { demos } from '../data/demo';
+import { getCollection } from 'astro:content';
 import { Image, getImage } from 'astro:assets';
 import Base from '../layouts/Base.astro';
-import StructuredData from '../components/StructuredData.astro';
-import { courtyardCard, gameDescription, recordDescription, siteName } from '../data/seo';
 import Frame from '../components/Frame.astro';
 import { kai, townsfolk } from '../data/characters';
 import { places } from '../data/places';
@@ -19,9 +16,7 @@ import streetCentre from '../assets/media/street-centre.jpg';
 import paintingCourtyard from '../assets/media/painting-courtyard.jpg';
 
 const base = import.meta.env.BASE_URL;
-const home = new URL(base, Astro.site);
-const gameId = new URL('#game', home).href;
-const updates = await latestUpdates();
+const updates = (await getCollection('updates')).sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf());
 const latest = updates.slice(0, 3);
 const fmt = (d: Date) => d.toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
 const asOf = updates[0]?.data.date;
@@ -43,28 +38,6 @@ const scope = [
 const paint = await getImage({ src: paintingCourtyard, width: 1400, format: 'webp' });
 ---
 <Base>
-  <StructuredData slot="head" graph={[
-    {
-      '@type': 'WebSite',
-      '@id': new URL('#website', home).href,
-      name: siteName,
-      url: home.href,
-      description: recordDescription,
-      inLanguage: 'en',
-      about: { '@id': gameId },
-    },
-    {
-      '@type': 'VideoGame',
-      '@id': gameId,
-      name: siteName,
-      url: home.href,
-      description: gameDescription,
-      genre: 'Role-playing game',
-      workExample: { '@id': new URL(`download/#demo-${demos[0].version}`, home).href },
-      author: { '@type': 'Person', name: 'Nichalas Barnes', url: 'https://nichalasbarnes.com/' },
-      image: new URL(courtyardCard.path, home).href,
-    },
-  ]} />
   <section class="hero">
     <div class="hero-art" data-mirror>
       <Image class="hero-img" src={hero} alt="Kai walks into the Havenwood courtyard. Five townsfolk stand around the well and the shop, each a tall figure with a round void somewhere in their clothes." widths={[800, 1200, 1800, 2400]} sizes="100vw" loading="eager" fetchpriority="high" />
@@ -116,7 +89,7 @@ const paint = await getImage({ src: paintingCourtyard, width: 1400, format: 'web
         <div><dt>The story</dt><dd>A desert prologue and four acts about what Kai comes to understand. Act I is Havenwood, and Havenwood is what is built. The ending exists and is off the record. <a href={base + 'story/'}>The story</a>, <a href={base + 'mechanics/'}>the mechanics</a>.</dd></div>
         <div><dt>The look</dt><dd>Every place is painted before it is built, and the build is checked against the painting. Where they differ, the painting is right. Ink lines, five value bands, lavender shadows, paper grain, flat colour. <a href={base + 'look/'}>How it works</a>.</dd></div>
         <div><dt>Play it</dt><dd>Chimera Demo 0.1.0 for Macs with Apple silicon, 27 October 2026, signed and notarized: Havenwood, the coast road and the whole Long Road. <a href={base + 'download/'}>Download</a>.</dd></div>
-        <div><dt>Right now</dt><dd>An internal minimap and full map now show where Kai is. Their controls pass. The map timing repeat still fails; map detail remains unfinished. The High Pass shore, stair and local tree correction remain kept internally. Nic now approves the pale distance, warm sky, blue lake and separate shore dressing as directions to follow. Both trials were restored. The latest movement package completed technical checks but missed its final review and was restored too. Movement acceptance, open-ground integration and the wider journey remain unfinished. Demo 0.1.0 is unchanged. <a href={base + 'roadmap/'}>The roadmap</a>.</dd></div>
+        <div><dt>Right now</dt><dd>The ground route from Keepers’ Cove to the High Pass lakeshore is in an internal Mac build, with interim distant scenery and the near-wall camera correction. The packaged app launches cleanly offscreen; GPU views and twenty-eight crossing checks pass in the matching private clone. Built and packaged; not accepted until Nic has played it. Companion travel, settlement stops and performance remain open. Demo 0.1.0 is unchanged. <a href={base + 'updates/2026-12-06-the-ground-reaches-the-lake/'}>The latest record</a>.</dd></div>
       </dl>
     </div>
   </section>

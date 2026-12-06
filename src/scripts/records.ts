@@ -5,18 +5,17 @@ function open(d: HTMLDialogElement, hash?: string) {
   if (d.open) return;
   d.showModal();
   document.documentElement.classList.add('record-open');
-  if (hash) try { history.replaceState(history.state, '', `#${hash}`); } catch { /* ignore */ }
+  if (hash) try { history.replaceState(null, '', `#${hash}`); } catch { /* ignore */ }
 }
 function init() {
   document.querySelectorAll<HTMLElement>('[data-dialog]').forEach((el) => {
     if (el.dataset.bound) return;
     el.dataset.bound = '1';
     el.addEventListener('click', (e) => {
-      if (e.defaultPrevented || e.button !== 0 || e.altKey || e.ctrlKey || e.metaKey || e.shiftKey) return;
       const d = document.getElementById(el.dataset.dialog!) as HTMLDialogElement | null;
-      if (!d || typeof d.showModal !== 'function') return;
+      if (!d) return;
       e.preventDefault();
-      open(d, el.id || el.closest('[data-record-dialog]')?.id);
+      open(d, el.id || undefined);
     });
   });
   document.querySelectorAll<HTMLDialogElement>('dialog.record').forEach((d) => {
@@ -33,11 +32,10 @@ function fromHash() {
   const hash = location.hash.slice(1);
   if (!hash) return;
   const el = document.getElementById(hash);
-  if (!el) return;
-  const id = el.dataset.dialog ?? el.dataset.recordDialog;
+  const id = el?.dataset.dialog;
   if (!id) return;
   const d = document.getElementById(id) as HTMLDialogElement | null;
-  if (d && typeof d.showModal === 'function') { el.scrollIntoView({ block: 'center' }); open(d); }
+  if (d) { el!.scrollIntoView({ block: 'center' }); open(d); }
 }
 document.addEventListener('astro:page-load', init);
 window.addEventListener('hashchange', fromHash);

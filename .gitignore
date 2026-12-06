@@ -6,6 +6,3 @@ npm-debug.log*
 
 # design-hook cache (the config.json is kept)
 .impeccable/hook.cache.json
-
-# Local SEO session log; do not publish.
-RESULT-2026-12-01-seo.md

@@ -1020,7 +1020,35 @@ def morning_directions_nov23():
     save(img, 'shore-nov23-tufts')
 
 
+def g1_playable_dec6():
+    """Combined packaged checkpoint, sealed review 6 December 08:08 CET.
+
+    Original GPU captures are from the identical compiled private clone;
+    the packaged app itself received an offscreen smoke check.
+    """
+    import hashlib
+    import json
+    case = Path('/Volumes/Agent Workspace/Chimera/evidence/round5/g1-playable-build-20261206/20261206-g1-build-r1')
+    receipt = Path('/Volumes/Agent Workspace/Chimera/diag/reviewer/round5/g1-playable-build-review-20261206-r1/RECEIPT.json')
+    assert hashlib.sha256(receipt.read_bytes()).hexdigest() == 'cb570fd52f628c98cd63614afbc9fca1e4c48df694247821c0caea47e703c474'
+    review = json.loads(receipt.read_text())
+    assert review['verdict'] == 'ACCEPT_COMBINED_G1_PLAYABLE_BUILD'
+    assert hashlib.sha256((case / 'RESULT.json').read_bytes()).hexdigest() == review['build']['result_json_sha256']
+    manifest = json.loads((case / 'shots/manifest.json').read_text())
+    assert manifest['complete']
+    shots = {shot['name']: Path(shot['file']) for shot in manifest['shots']}
+    for shot, name in [('Cove-water-crossing-eye', 'g1-dec6-crossing'),
+                       ('P1-open-uplands', 'g1-dec6-uplands'),
+                       ('P2-foothill-valley', 'g1-dec6-valley')]:
+        img = Image.open(shots[shot])
+        assert img.size == (1600, 900)
+        save(img, name)
+
+
 import sys
+if "--g1-playable-dec6" in sys.argv:
+    g1_playable_dec6()
+    sys.exit(0)
 if "--morning-directions-nov23" in sys.argv:
     morning_directions_nov23()
     sys.exit(0)
