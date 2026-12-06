@@ -1,6 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
-import Frame from '../components/Frame.astro';
+import PlaceRecordBody from '../components/PlaceRecordBody.astro';
+import RecordCollectionData from '../components/RecordCollectionData.astro';
 import Chart from '../components/Chart.astro';
 import { Image } from 'astro:assets';
 import { places } from '../data/places';
@@ -24,6 +25,7 @@ const groups = [
   ['now', 'Weaving', 'On the same map as the courtyard; the kit is growing to fit them.'],
   ['next', 'Unwritten, but painted', 'They exist as paintings and wait for the kit.'],
 ] as const;
+const worldRecords = groups.flatMap(([status]) => places.filter((place) => place.status === status));
 
 const continents = [
   ['Aethelgard', 'Temperate forests and plains, feudal kingdoms, a church that reads the machine’s interventions as providence. The Spine of the Ancients runs through it. Aethelburg, the Lumina capital, sits at its centre. Havenwood is here.'],
@@ -48,7 +50,12 @@ const changes = [
 ];
 ---
 <Base title="World" description="A chart of the world as the build knows it, drawn from the game’s own provisional positions; how far out it gets stranger; and every place in Havenwood, one tile each, with its full record a click away.">
-  <section class="section">
+  <RecordCollectionData
+    slot="head"
+    name="World places"
+    entries={worldRecords.map((place) => ({ name: place.name, path: `${place.slug}/` }))}
+  />
+  <section class="section" id="open-world">
     <div class="wrap">
       <div class="section-head">
         <h1>The world</h1>
@@ -111,7 +118,7 @@ const changes = [
             <h3><span class={`state state-${status}`}>{title}</span> <span class="muted tile-note">{note}</span></h3>
             <div class="tiles">
               {group.map((p) => (
-                <a class="tile" id={p.slug} href={`#${p.slug}`} data-dialog={`place-${p.slug}`}>
+                <a class="tile" id={p.slug} href={`${base}world/${p.slug}/`} data-dialog={`place-${p.slug}`}>
                   <Image src={p.image} alt={p.imageAlt} widths={[400, 700]} sizes="(min-width: 60rem) 16rem, 45vw" />
                   <span class="tile-name">{p.name}</span>
                   <span class="tile-state small muted">{p.statusText}</span>
@@ -127,18 +134,7 @@ const changes = [
   {places.map((p) => (
     <dialog class="record" id={`place-${p.slug}`} aria-labelledby={`place-${p.slug}-title`}>
       <form method="dialog" class="record-bar"><span class="record-kicker"><span class={`state state-${p.status}`}>{p.statusText}</span></span><button class="record-close" aria-label="Close">×</button></form>
-      <div class="record-body">
-        <figure class="frame"><Image src={p.image} alt={p.imageAlt} widths={[600, 1000, 1600]} sizes="(min-width: 60rem) 56rem, 100vw" /></figure>
-        <h2 id={`place-${p.slug}-title`}>{p.name}</h2>
-        <p class="record-lede">{p.body}</p>
-        <p class="small muted">{p.development.status}</p>
-        {p.development.notes.map((note) => <p class="small">{note}</p>)}
-        {p.frames && (
-          <div class="frames frames-3">
-            {p.frames.map((f) => <Frame src={f.src} alt={f.alt} caption={f.caption} sizes="(min-width: 60rem) 18rem, 100vw" widths={[400, 800]} />)}
-          </div>
-        )}
-      </div>
+      <div class="record-body"><PlaceRecordBody place={p} inDialog /></div>
     </dialog>
   ))}
 
@@ -189,7 +185,11 @@ const changes = [
   .depth-body p { max-width: 66ch; }
   .depth-body a.state { text-decoration: none; color: var(--fg-soft); }
   .depth-body a.state:hover { color: var(--fg); }
-  @media (max-width: 40rem) { .depth-row { grid-template-columns: 1fr; } }
+  @media (max-width: 40rem) {
+    .depth-row { grid-template-columns: 1fr; }
+    .depth-body { min-width: 0; }
+    .depth-body .state { max-width: 100%; white-space: normal; }
+  }
 
   .tile-group { margin-top: 2rem; }
   .tile-group h3 { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.4rem 1rem; margin-bottom: 1rem; }

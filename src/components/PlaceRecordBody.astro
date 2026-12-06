@@ -1,0 +1,25 @@
+---
+import { Image } from 'astro:assets';
+import Frame from './Frame.astro';
+import type { Place } from '../data/places';
+
+interface Props {
+  place: Place;
+  inDialog?: boolean;
+}
+
+const { place, inDialog = false } = Astro.props;
+const base = import.meta.env.BASE_URL;
+---
+
+<figure class="frame"><Image src={place.image} alt={place.imageAlt} widths={[600, 1000, 1600]} sizes="(min-width: 64rem) 62rem, 100vw" loading={inDialog ? 'lazy' : 'eager'} fetchpriority={inDialog ? 'auto' : 'high'} /></figure>
+{inDialog && <h2 id={`place-${place.slug}-title`}>{place.name}</h2>}
+{inDialog && <p class="small"><a href={`${base}world/${place.slug}/`}>Open as a page</a></p>}
+<p class="record-lede">{place.body}</p>
+<p class="small muted">{place.development.status}</p>
+{place.development.notes.map((note) => <p class="small">{note}</p>)}
+{place.frames && (
+  <div class="frames frames-3">
+    {place.frames.map((frame) => <Frame src={frame.src} alt={frame.alt} caption={frame.caption} sizes="(min-width: 60rem) 18rem, 100vw" widths={[400, 800]} />)}
+  </div>
+)}

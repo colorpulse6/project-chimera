@@ -125,6 +125,10 @@ strong { font-weight: 600; }
 /* Status words appear as a small ring: filled = built, half = in progress, empty = planned */
 .state { display: inline-flex; align-items: center; gap: 0.5rem; white-space: nowrap; }
 .state::before { content: ''; width: 0.8em; height: 0.8em; border-radius: 50%; border: 1.5px solid var(--fg); flex: none; }
+@media (max-width: 40rem) {
+  h2 > .state { display: inline; white-space: normal; }
+  h2 > .state::before { display: inline-block; margin-right: 0.5rem; }
+}
 .state-built::before { background: var(--fg); }
 .state-now::before { background: linear-gradient(90deg, var(--kai) 50%, transparent 50%); border-color: var(--kai); }
 .state-next::before { border-style: dashed; border-color: var(--fg-faint); }
@@ -150,12 +154,16 @@ strong { font-weight: 600; }
 .prose table { border-collapse: collapse; width: 100%; font-size: 0.95rem; }
 .prose th, .prose td { text-align: left; padding: 0.5rem 0.8rem 0.5rem 0; border-bottom: var(--rule); vertical-align: top; }
 .prose th { font-weight: 600; }
+@media (max-width: 30rem) {
+  .prose th, .prose td { padding-right: 0.35rem; }
+  .prose tr > :last-child { padding-right: 0; }
+}
 .prose code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.9em; background: var(--bg-raised); padding: 0.1em 0.35em; border: 1px solid var(--line); }
 .prose hr { border: 0; border-top: var(--rule); margin: 2.5rem 0; }
 
 /* Phasing: now and then, for a frame, only the outline is there. */
 .phase { position: relative; display: inline-block; }
-.phase::after { content: attr(data-text); position: absolute; inset: 0; color: transparent; -webkit-text-stroke: 1px var(--fg); background: var(--bg); opacity: 0; animation: phase 11s steps(1, end) infinite; pointer-events: none; white-space: nowrap; }
+.phase::after { content: attr(data-text); position: absolute; inset: 0; color: transparent; -webkit-text-stroke: 1px var(--fg); background: var(--bg); opacity: 0; animation: phase 11s steps(1, end) infinite; pointer-events: none; }
 .phase-once::after { animation: phase-once 700ms steps(1, end) 1; -webkit-text-stroke-color: var(--lavender); }
 @keyframes phase { 0%, 93% { opacity: 0; } 93.5%, 94.5% { opacity: 1; } 95%, 96% { opacity: 0; } 96.3%, 97% { opacity: 1; } 97.2%, 100% { opacity: 0; } }
 @keyframes phase-once { 0% { opacity: 0; } 10%, 30% { opacity: 1; } 32%, 48% { opacity: 0; } 50%, 58% { opacity: 1; } 60%, 100% { opacity: 0; } }
