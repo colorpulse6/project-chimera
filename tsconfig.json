@@ -1,0 +1,5 @@
+{
+  "extends": "astro/tsconfigs/base",
+  "compilerOptions": { "strictNullChecks": true },
+  "include": [".astro/types.d.ts", "src/**/*", "astro.config.mjs"]
+}

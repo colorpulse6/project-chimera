@@ -1,0 +1,57 @@
+---
+import type { ImageMetadata } from 'astro';
+import StructuredData from '../components/StructuredData.astro';
+import { recordBreadcrumbs } from '../data/breadcrumbs';
+import { shareCard, siteName } from '../data/seo';
+import Base from './Base.astro';
+
+interface Props {
+  title: string;
+  description: string;
+  section: string;
+  sectionPath: 'world/' | 'characters/';
+  image: ImageMetadata;
+  imageAlt: string;
+  status: 'built' | 'now' | 'next';
+  statusText: string;
+}
+const { title, description, section, sectionPath, image, imageAlt, status, statusText } = Astro.props;
+const base = import.meta.env.BASE_URL;
+const home = new URL(base, Astro.site);
+const canonical = new URL(Astro.url.pathname, Astro.site);
+const parent = new URL(sectionPath, home);
+const breadcrumbs = recordBreadcrumbs(home, { name: section, url: parent }, { name: title, url: canonical });
+const card = await shareCard(image, imageAlt);
+---
+<Base title={`${title} · ${section}`} description={description} image={card}>
+  <StructuredData slot="head" graph={[
+    {
+      '@type': 'WebPage',
+      '@id': new URL('#record', canonical).href,
+      url: canonical.href,
+      name: title,
+      description,
+      image: new URL(card.path, home).href,
+      about: { '@id': new URL('#game', home).href },
+      isPartOf: { '@id': new URL('#website', home).href },
+      breadcrumb: { '@id': breadcrumbs['@id'] },
+    },
+    breadcrumbs,
+  ]} />
+  <article class="section">
+    <div class="wrap sheet">
+      <nav class="crumbs small" aria-label="Breadcrumb">
+        <a href={base}>{siteName}</a><span aria-hidden="true"> / </span><a href={base + sectionPath}>{section}</a>
+      </nav>
+      <h1>{title}</h1>
+      <p class={`state state-${status}`}>{statusText}</p>
+      <slot />
+    </div>
+  </article>
+</Base>
+<style>
+  .sheet { max-width: 62rem; }
+  .crumbs { margin-bottom: 1.5rem; }
+  h1 { margin-bottom: 0.5rem; }
+  .sheet > .state { margin: 0 0 2rem; white-space: normal; }
+</style>

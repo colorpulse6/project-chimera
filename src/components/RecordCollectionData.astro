@@ -1,0 +1,36 @@
+---
+import StructuredData from './StructuredData.astro';
+
+interface RecordEntry {
+  name: string;
+  path: string;
+}
+
+interface Props {
+  name: string;
+  entries: RecordEntry[];
+}
+
+const { name, entries } = Astro.props;
+const home = new URL(import.meta.env.BASE_URL, Astro.site);
+const collection = new URL(Astro.url.pathname, Astro.site);
+---
+
+<StructuredData graph={[{
+  '@type': 'CollectionPage',
+  '@id': new URL('#archive', collection).href,
+  url: collection.href,
+  name,
+  isPartOf: { '@id': new URL('#website', home).href },
+  about: { '@id': new URL('#game', home).href },
+  mainEntity: {
+    '@type': 'ItemList',
+    numberOfItems: entries.length,
+    itemListElement: entries.map((entry, index) => ({
+      '@type': 'ListItem',
+      position: index + 1,
+      url: new URL(entry.path, collection).href,
+      name: entry.name,
+    })),
+  },
+}]} />
