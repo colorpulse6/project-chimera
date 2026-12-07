@@ -5,34 +5,11 @@ import Footer from '../components/Footer.astro';
 import CreatorCredit from '../components/CreatorCredit.astro';
 import Scroll from '../components/Scroll.astro';
 import { ClientRouter } from 'astro:transitions';
-import { courtyardCard, recordDescription, siteName } from '../data/seo';
-import { socialMeta } from '../data/page-meta';
-
-interface Props {
-  title?: string;
-  echo?: boolean;
-  noindex?: boolean;
-  description?: string;
-  image?: typeof courtyardCard;
-  publishedTime?: string;
-}
-
-const { title, echo = false, noindex = false, description = recordDescription, image = courtyardCard, publishedTime } = Astro.props;
+const { title, echo = false, description = 'Chimera is a role-playing game in a painted hill town, with a hero drawn in ink who does not always stay drawn. This is the record of where it stands. The record is kept in order.', ogImage } = Astro.props;
 const base = import.meta.env.BASE_URL;
-const fullTitle = title ? `${title} · ${siteName}` : `Project ${siteName} · Painted Exploration RPG Record`;
+const fullTitle = title ? `${title} · Chimera` : 'Chimera · the record';
 const canonical = new URL(Astro.url.pathname, Astro.site);
-const og = new URL(image.path, new URL(base, Astro.site));
-const socialTags = socialMeta({
-  title: fullTitle,
-  description,
-  type: publishedTime ? 'article' : 'website',
-  canonical: canonical.href,
-  image: og.href,
-  imageAlt: image.alt,
-  imageWidth: image.width,
-  imageHeight: image.height,
-  siteName,
-});
+const og = ogImage ? new URL(ogImage, Astro.site) : new URL(base + 'og.jpg', Astro.site);
 ---
 <!doctype html>
 <html lang="en" data-echo={echo ? '' : undefined}>
@@ -41,21 +18,21 @@ const socialTags = socialMeta({
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{fullTitle}</title>
     <meta name="description" content={description} />
-    {noindex && <meta name="robots" content="noindex" />}
     <link rel="canonical" href={canonical} />
-    <link rel="alternate" type="application/rss+xml" title="Chimera updates" href={new URL(base + 'updates/feed.xml', Astro.site)} />
     <link rel="icon" href={base + 'favicon.svg'} type="image/svg+xml" />
-    {publishedTime && <meta property="article:published_time" content={publishedTime} />}
-    {socialTags.map((tag) => <meta {...tag} />)}
-    <slot name="head" />
+    <meta property="og:title" content={fullTitle} />
+    <meta property="og:description" content={description} />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:image" content={og} />
+    <meta name="twitter:card" content="summary_large_image" />
     <meta name="theme-color" content="#1b1720" />
     <ClientRouter />
   </head>
   <body data-base={base}>
-    <a class="skip-link" href="#record-content">Skip to content</a>
     <Nav />
     <Scroll />
-    <main id="record-content" tabindex="-1">
+    <main>
       <slot />
     </main>
     <Footer />
@@ -75,25 +52,3 @@ const socialTags = socialMeta({
     </script>
   </body>
 </html>
-
-<style>
-  .skip-link {
-    position: fixed;
-    top: 1rem;
-    transform: translateY(calc(-100% - 2rem));
-    left: 1rem;
-    z-index: 100;
-    padding: 0.75rem 1rem;
-    color: var(--bg-sunk);
-    background: var(--fg);
-    border: 3px solid var(--bg-sunk);
-    box-shadow: 0 0 0 3px var(--fg);
-    font-weight: 700;
-    text-decoration: none;
-  }
-
-  .skip-link:focus-visible {
-    transform: none;
-    outline: none;
-  }
-</style>

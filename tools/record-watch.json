@@ -1,7 +1,7 @@
 {
-  "posted_through": "2026-12-06T08:08:00+01:00",
-  "roadmap_note": "Combined internal G1 ground build reviewed and packaged; Nic playtest pending. Interim distance, settlement stops, movement and performance remain open. Demo 0.1.0 unchanged.",
-  "note": "6 Dec 08:08 sealed review ACCEPT_COMBINED_G1_PLAYABLE_BUILD, receipt cb570fd5, packet 2c78ac0b. Clean packaged offscreen smoke; GPU boards and 28-seam checks in identical compiled private clone. Three original frames prepared with --g1-playable-dec6. Interim distance is not final painting match; K movement unpromoted. Nic interactive GPU playtest, continuous journey, companion travel, settlement vignettes and chapel polish remain open. No public game release.",
+  "posted_through": "2026-12-07T18:37:00+01:00",
+  "roadmap_note": "Combined internal route, settlement stops, final distance and dressed High Pass climb reviewed and packaged. Nic playtest, continuous companion journey and performance remain open. Demo 0.1.0 unchanged.",
+  "note": "7 Dec 18:37 sealed review ACCEPT_COMBINED_R5_G1_FINAL_APPROACH_PLAYABLE_BUILD, receipt ebd54be1, packet 51199add. Clean offscreen packaged smoke; 43/43 reached and physically crossed targets plus GPU frames in exact compiled/imported private clone. Four originals prepared with --final-approach-dec7. Interim distance replaced by reviewer-approved painting match; static riders hidden and subtle doorway lanterns per Nic. Nic interactive playtest, companion travel and fresh performance remain open. Separate movement unpromoted; no public game release.",
   "log": [
     {
       "date": "2026-10-24",
@@ -202,6 +202,11 @@
       "date": "2026-12-06",
       "slug": "2026-12-06-the-ground-reaches-the-lake",
       "covers": "Combined G1 r7 internal package, interim distance and near-wall camera correction; clean offscreen launch, matching-clone frames and bounded crossing proof; Nic playtest pending."
+    },
+    {
+      "date": "2026-12-07",
+      "slug": "2026-12-07-places-to-stop-on-the-way-up",
+      "covers": "Combined internal farm/roadside stops, final High Pass distance and dressed approach; Nic hide-riders and lantern decisions, clean packaged smoke, matching-clone 43 crossing checks, playtest pending."
     }
   ]
 }

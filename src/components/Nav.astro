@@ -15,22 +15,18 @@ const items = [
   ['subscribe/', 'Email updates'],
 ];
 const path = Astro.url.pathname;
-const current = (href: string) => {
-  const section = base + href;
-  if (path === section) return 'page';
-  return path.startsWith(section) ? 'location' : undefined;
-};
+const isActive = (href: string) => path.startsWith(base + href);
 ---
 <header class="nav">
   <div class="wrap nav-row">
-    <a class="brand" href={base} aria-label="Chimera, home" aria-current={path === base ? 'page' : undefined}>
+    <a class="brand" href={base} aria-label="Chimera, home">
       <Mark size={26} />
       <span>Chimera</span>
     </a>
     <nav aria-label="Site">
       <ul>
         {items.map(([href, label]) => (
-          <li><a href={base + href} aria-current={current(href)}>{label}</a></li>
+          <li><a href={base + href} aria-current={isActive(href) ? 'page' : undefined}>{label}</a></li>
         ))}
         <li class="hum-item">
           <button class="hum" type="button" aria-pressed="false" title="A low drone, three minutes, loops. Off until you press it.">
@@ -111,7 +107,7 @@ const current = (href: string) => {
   ul { list-style: none; margin: 0; padding: 0; display: flex; gap: clamp(0.8rem, 2.4vw, 1.8rem); flex-wrap: wrap; }
   nav a { text-decoration: none; padding: 0.3rem 0; border-bottom: 1.5px solid transparent; }
   nav a:hover { border-bottom-color: var(--lavender); }
-  nav a[aria-current='page'], nav a[aria-current='location'] { border-bottom-color: var(--kai); }
+  nav a[aria-current='page'] { border-bottom-color: var(--kai); }
   .hum { display: inline-flex; align-items: center; gap: 0.45rem; background: none; border: 0; padding: 0.3rem 0; color: var(--fg-faint); font: inherit; font-size: 0.92rem; cursor: pointer; border-bottom: 1.5px solid transparent; }
   .hum:hover { color: var(--fg); }
   .hum .ring { width: 0.7em; height: 0.7em; border-radius: 50%; border: 1.5px solid currentColor; }

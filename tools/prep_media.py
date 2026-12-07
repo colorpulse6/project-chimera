@@ -1045,7 +1045,36 @@ def g1_playable_dec6():
         save(img, name)
 
 
+def final_approach_dec7():
+    """7 December sealed combined package; original matching-clone GPU frames."""
+    import hashlib
+    import json
+    receipt = Path('/Volumes/Agent Workspace/Chimera/diag/reviewer/round5/g1-final-approach-build-review-20261207-r1/RECEIPT.json')
+    assert hashlib.sha256(receipt.read_bytes()).hexdigest() == 'ebd54be1c232cd509301ad61ddf6bdeb74b22696ab9d77ee007ca09896b7c7cd'
+    review = json.loads(receipt.read_text())
+    assert review['verdict'] == 'ACCEPT_COMBINED_R5_G1_FINAL_APPROACH_PLAYABLE_BUILD'
+    packet = Path(review['target_packet']['path'])
+    assert hashlib.sha256(packet.read_bytes()).hexdigest() == review['target_packet']['sha256']
+    case = Path(review['target_packet']['evidence_dir'])
+    for group, shot, name in [
+        ('shots-g1', 'S1-cove-hamlet-close', 'route-dec7-cove-dock'),
+        ('shots-g1', 'S2-ridge-foot', 'route-dec7-ridge-foot'),
+        ('shots-hp', 'S3-dock-caravan-close', 'route-dec7-lakeshore'),
+        ('shots-hp', 'S4-painting', 'route-dec7-climb'),
+    ]:
+        manifest = json.loads((case / group / 'manifest.json').read_text())
+        assert manifest['complete']
+        original = Path(next(row['file'] for row in manifest['shots'] if row['name'] == shot))
+        assert original.read_bytes() == (case / group / (shot + '.png')).read_bytes()
+        img = Image.open(original)
+        assert img.size == (1600, 900)
+        save(img, name)
+
+
 import sys
+if "--final-approach-dec7" in sys.argv:
+    final_approach_dec7()
+    sys.exit(0)
 if "--g1-playable-dec6" in sys.argv:
     g1_playable_dec6()
     sys.exit(0)

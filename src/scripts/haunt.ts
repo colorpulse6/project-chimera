@@ -187,7 +187,7 @@ function correct() {
 let stripRestore: (() => void) | null = null;
 const strip = {
   extra: () => {
-    const p = document.querySelector<HTMLParagraphElement>('.scroll p');
+    const p = document.querySelector('.scroll p');
     if (!p || p.dataset.extra) return;
     p.dataset.extra = String(LOOP);
     const lines: string[] = [];

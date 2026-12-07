@@ -1,3 +1,7 @@
+import routeDec7Dock from '../assets/media/route-dec7-cove-dock.jpg';
+import routeDec7Ridge from '../assets/media/route-dec7-ridge-foot.jpg';
+import routeDec7Lake from '../assets/media/route-dec7-lakeshore.jpg';
+import routeDec7Climb from '../assets/media/route-dec7-climb.jpg';
 import g1Dec6Crossing from '../assets/media/g1-dec6-crossing.jpg';
 import g1Dec6Uplands from '../assets/media/g1-dec6-uplands.jpg';
 import g1Dec6Valley from '../assets/media/g1-dec6-valley.jpg';
@@ -598,10 +602,14 @@ export const places: Place[] = [
     slug: 'high-pass-refuge',
     name: 'The High Pass refuge',
     status: 'now',
-    statusText: "Ground route packaged internally; Nic’s playtest pending. No public route.",
-    image: hp1Terrace,
-    imageAlt: 'HP-1 refuge terrace above the blue lake, with a bare tree and broad dark arch. Packaged preview, 6 November.',
+    statusText: "Route and dressed climb packaged internally; Nic’s playtest pending. Demo unchanged.",
+    image: routeDec7Climb,
+    imageAlt: 'Warm stone steps climb past a dead pine and wind chimes, with a snowy arch across the lake.',
     frames: [
+      { src: routeDec7Climb, alt: 'Warm steps pass a bare pine and wind chimes above the lake and snowy arch.', caption: '7 December combined internal checkpoint. Dressed climb and revised distance passed sealed review. Matching private-clone GPU frame; built and packaged, not accepted until Nic has played it. Demo 0.1.0 unchanged.' },
+      { src: routeDec7Lake, alt: 'Carts and camp supplies beside the lakeshore dock, with snowy ridges across blue water.', caption: 'Same checkpoint: dock, two boats and cottage dressing. Nic chose to hide static riders and retain the carts and camp gear.' },
+      { src: routeDec7Ridge, alt: 'A path climbs beside a waterfall arch, watchtower and shepherd shelter.', caption: 'Same checkpoint: ridge-foot stop. Forty-three separate crossing checks reach their targets in the matching private clone; a continuous companion journey and performance remain open.' },
+      { src: routeDec7Dock, alt: 'Cream waterfront cottages behind a timber dock, open rope net and small boat.', caption: 'Same checkpoint: Cove waterfront hamlet. Farm terraces and roadside stops are packaged internally with the final approach.' },
       { src: g1Dec6Valley, alt: 'A pale path follows a blue creek between warm stone shelves and painted trees.', caption: '6 December combined internal checkpoint. Matching private-clone GPU capture; packaged app smoke ran offscreen. Built and packaged; not accepted until Nic has played it. Demo 0.1.0 unchanged.' },
       { src: g1Dec6Crossing, alt: 'A stone crossing leads to a path climbing between trees and broken limestone terraces.', caption: 'Cove crossing in the same checkpoint. Twenty-eight separate route joins crossed without blocks or falls; a continuous companion journey remains unproved.' },
       { src: g1Dec6Uplands, alt: 'A warm path beside a blue creek through olive trees and cypresses.', caption: 'Open uplands in the combined internal build. Settlement stops remain separate art work; no fresh performance result.' },
@@ -636,10 +644,11 @@ export const places: Place[] = [
       { src: fPar12Refuge, alt: 'Kai inside the refuge facing a hearth, stacked logs, a table and stools.', caption: 'Inside the refuge, par12 package. The door was checked in both directions.' },
       { src: fPar12Terrace, alt: 'The earlier High Pass terrace before the flowers and surface revisions.', caption: 'Before: par12, 30 October. The lavender wedge was larger.' },
     ],
-    body: "A cliff path and refuge above a blue lake, with small yellow flowers among the rocks. The shore and stair are now kept in the internal project; the wider landscape remains unfinished.",
+    body: "A cliff path climbs from a lakeshore dock through stone switchbacks to a refuge above blue water. A dead pine and wind chimes mark the upper stair. Snowy ranges and an open arch stand across the lake.",
     development: {
-      status: "6 December ground route packaged internally with interim distant scenery and the near-wall camera correction. Clean offscreen packaged launch; GPU captures and 28 crossing checks in the matching private clone. Built and packaged; not accepted until Nic has played it. Companion travel, settlement stops, final distant painting match and performance remain open. Demo 0.1.0 is unchanged.",
+      status: "7 December route, farm and roadside stops, revised distance and dressed final climb packaged internally. Sealed review and clean offscreen packaged launch; GPU captures and 43 crossing checks in the matching private clone. Built and packaged; not accepted until Nic has played it. Continuous human journey, companion travel and performance remain open. Demo 0.1.0 is unchanged.",
       notes: [
+        "7 December: Havenwood-r5-g1-final-approach-20261207 combines the complete ground and stop pack, reviewer-approved final distant painting match, dressed lakeshore and stair, and Nic’s hide-riders and subtle doorway-lantern decisions. Sealed combined receipt accepts readiness for Nic’s playtest. Clean offscreen packaged smoke; fixed GPU views and 43/43 reached and physically crossed targets in the exact compiled/imported private clone. Interim distance superseded in this build; zero shader/fatal/missing-asset/tree-material warnings in recorded runs. Full human walk, companion travel, near-wall camera feel, Silas greeting and altar detail still need Nic’s interactive check. Fresh performance unmeasured; separate movement work unpromoted. Demo 0.1.0 unchanged.",
         "6 December: Havenwood-r5-g1-20261206 combines G1 r7 ground, interim massif/arch, automatic near-wall camera correction, revised Silas greeting and altar-only chapel detail. Sealed combined review accepts readiness for Nic’s playtest. Cook has zero shader failures; packaged offscreen smoke loads cleanly. Matching private-clone GPU views and 28 physical crossings pass without blocks/falls; 27 exact arrival markers fire, with the Cove crossing missing its height band while physically crossing. No continuous human walk, complete companion travel or new performance result. Minor lakeshore corner sliver and older non-G1 tree warnings remain. Movement changes remain unpromoted; public Demo 0.1.0 unchanged.",
         "23 November morning: Nic approves the distant r3 direction (pale ranges, snow peaks, warm sky, blue lake and pale arch) and the separate S3 near r3b direction (larger jetty, both boats, warm ground and tufts/flowers). Both trials restored exactly. Distant fragments and reflection still need correction; shore tuft shadows need warmer colour and the scatter needs fewer, clustered clumps. Approval to proceed does not establish final painting match, a moving-view check, a retained combined build or new performance evidence. The distance must follow G1 ground integration, moving verification and reviewed application.",
         "22 November: Nic approves olive r3 after the trial clears both recorded camera positions and preserves four shore/stair compositions by visual review. The trial restored exactly; the same correction was later applied and retained, with native asset readback and saved progress unchanged. Frames here are from the earlier trial. No fresh packaged walk, all-angle camera guarantee or new performance measurement; wider High Pass art is not accepted.",

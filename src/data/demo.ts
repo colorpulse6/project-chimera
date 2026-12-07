@@ -24,7 +24,7 @@ export const demos: Demo[] = [
   release({
     version: '0.1.0',
     tag: 'demo-v0.1.0',
-    date: '2026-10-27',
+    date: '27 October 2026',
     file: 'ChimeraDemo-0.1.0-mac-arm64.dmg',
     bytes: 427953300,
     sha256: '1a911666306d784dbd0fe06f93555f51033e295228cb5b560a0d19bfbbdb21ed',
