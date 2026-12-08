@@ -1,7 +1,10 @@
 ---
-import { getCollection } from 'astro:content';
+import { latestUpdates } from '../data/updates';
+import { demos } from '../data/demo';
 import { Image, getImage } from 'astro:assets';
 import Base from '../layouts/Base.astro';
+import StructuredData from '../components/StructuredData.astro';
+import { courtyardCard, gameDescription, recordDescription, siteName } from '../data/seo';
 import Frame from '../components/Frame.astro';
 import { kai, townsfolk } from '../data/characters';
 import { places } from '../data/places';
@@ -16,7 +19,9 @@ import streetCentre from '../assets/media/street-centre.jpg';
 import paintingCourtyard from '../assets/media/painting-courtyard.jpg';
 
 const base = import.meta.env.BASE_URL;
-const updates = (await getCollection('updates')).sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf());
+const home = new URL(base, Astro.site);
+const gameId = new URL('#game', home).href;
+const updates = await latestUpdates();
 const latest = updates.slice(0, 3);
 const fmt = (d: Date) => d.toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
 const asOf = updates[0]?.data.date;
@@ -38,6 +43,28 @@ const scope = [
 const paint = await getImage({ src: paintingCourtyard, width: 1400, format: 'webp' });
 ---
 <Base>
+  <StructuredData slot="head" graph={[
+    {
+      '@type': 'WebSite',
+      '@id': new URL('#website', home).href,
+      name: siteName,
+      url: home.href,
+      description: recordDescription,
+      inLanguage: 'en',
+      about: { '@id': gameId },
+    },
+    {
+      '@type': 'VideoGame',
+      '@id': gameId,
+      name: siteName,
+      url: home.href,
+      description: gameDescription,
+      genre: 'Role-playing game',
+      workExample: { '@id': new URL(`download/#demo-${demos[0].version}`, home).href },
+      author: { '@type': 'Person', name: 'Nichalas Barnes', url: 'https://nichalasbarnes.com/' },
+      image: new URL(courtyardCard.path, home).href,
+    },
+  ]} />
   <section class="hero">
     <div class="hero-art" data-mirror>
       <Image class="hero-img" src={hero} alt="Kai walks into the Havenwood courtyard. Five townsfolk stand around the well and the shop, each a tall figure with a round void somewhere in their clothes." widths={[800, 1200, 1800, 2400]} sizes="100vw" loading="eager" fetchpriority="high" />
