@@ -1071,7 +1071,28 @@ def final_approach_dec7():
         save(img, name)
 
 
+def act1_dec8():
+    """Sealed 8 December integration checkpoint; atlas and diagnostic board only."""
+    import hashlib
+    import json
+    receipt = Path('/Volumes/Agent Workspace/Chimera/diag/reviewer/round6/m1-act1-slice-build-review-20261208-r1/RECEIPT.json')
+    assert hashlib.sha256(receipt.read_bytes()).hexdigest() == '92c5b1bb1de6537703413db01ad5dc084858a3e4fcdc286cb69e29444264511b'
+    review = json.loads(receipt.read_text())
+    assert review['verdict'] == 'ACCEPT_R6_M1_ACT1_SLICE_INTEGRATION_MILESTONE_WITH_EXPLICIT_OPEN_GATES'
+    case = Path(review['evidence_dir'])
+    assert hashlib.sha256((case / 'RESULT.json').read_bytes()).hexdigest() == review['verified_pins']['RESULT.json']
+    for source, name in [
+        (case.parent / 'm1-world-map-59reg-r1/ACT1-WORLD-MAP-ATLAS-PREVIEW.png', 'act1-dec8-map'),
+        (case / 'boards/STEEP-SWITCHBACK-LANEK-AB-BOARD.png', 'act1-dec8-movement'),
+    ]:
+        assert hashlib.sha256(source.read_bytes()).hexdigest() == review['verified_pins'][source.name]
+        save(Image.open(source), name)
+
+
 import sys
+if "--act1-dec8" in sys.argv:
+    act1_dec8()
+    sys.exit(0)
 if "--final-approach-dec7" in sys.argv:
     final_approach_dec7()
     sys.exit(0)

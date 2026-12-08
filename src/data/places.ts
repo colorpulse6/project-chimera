@@ -1,3 +1,4 @@
+import act1Dec8Map from '../assets/media/act1-dec8-map.jpg';
 import routeDec7Dock from '../assets/media/route-dec7-cove-dock.jpg';
 import routeDec7Ridge from '../assets/media/route-dec7-ridge-foot.jpg';
 import routeDec7Lake from '../assets/media/route-dec7-lakeshore.jpg';
@@ -206,11 +207,12 @@ export const places: Place[] = [
     development: {
       status: "Checkpoint 2, built and packaged; reviewer PASS-with-findings, 6 November. Nic’s acceptance is on hold until his walk. Development picker access only; Demo 0.1.0 is unchanged.",
       notes: [
+        "8 December internal Act I integration package adds a 25-tile southwest terrain branch from the Cove towards the opening desert and Salt Road. Five sampled joins crossed in the separate landscape test. Continuous packaged travel, painting-matched dressing and legacy horizon overlaps remain open. This does not accept Kesler Pi’s artwork or provide an interior; Demo 0.1.0 unchanged.",
         "M1, 9 November: the map opens, pans, zooms, centres and closes in the corrected Salt Road check. The flat olive panel lacks useful local detail. Internal preview only; the timing budget remains failed and Demo 0.1.0 is unchanged.",
         "The Salt Road now reaches a near hull wall, past five buried spurs. The Kesler Pi threshold is an approach marker, not a destination in the picker, and the opening is blocked with no playable interior behind it. The packaged check enters Salt Road, returns to the courtyard, and saves only after that return.",
         "A separate automated walk reaches sixteen targets without a sea catch or fall; a twenty-second centre push stops at the mouth. These are bounded checks, not a human walk or proof against every side approach. Broad arches replace the thin ribs, hard corridor outlines are removed and the oasis palms and wall are easier to see.",
         "Pink bands, weak oasis water, the straight route and a far-view ground crease remain. The lit lilac cap and regular wall silhouette still differ from the paintings. The reviewer passed the playable checkpoint with findings; Nic has withheld acceptance until he walks it.",
-        "Kesler Pi remains distinct from Zephyr. The Opening Desert has no walking link here, and the High Pass sightline and city marker remain parked.",
+        "Kesler Pi remains distinct from Zephyr. At that checkpoint the Opening Desert had no walking link here, and the High Pass sightline and city marker remain parked.",
       ],
     },
   },
@@ -223,6 +225,7 @@ export const places: Place[] = [
     imageAlt: 'Kai walks into the courtyard with the five townsfolk standing around the well and the shop.',
     painting: pCourtyard,
     frames: [
+      { src: act1Dec8Map, alt: 'Two atlas panels show the southwest terrain branch and the Cove and Havenwood basin.', caption: '8 December internal integration checkpoint: reviewed atlas preview, not live map controls. The package loads 43 points of interest across six territories. Blocky basin pixels and sheet borders remain; Nic’s playtest and live systems checks are pending. Demo 0.1.0 unchanged.' },
       { src: m1Courtyard, alt: 'Kai in the courtyard with the new minimap at upper left.', caption: 'Internal M1 package, 9 November. Courtyard map controls pass in the corrected check; draw-time budget and map detail remain open. Not in Demo 0.1.0.' },
       { src: rexSpawn, alt: 'Rex beside Kai in the courtyard after normal startup.', caption: 'Rex at normal startup in the par15 Development package, 1 November. A bounded companion checkpoint; not a new public demo or final art acceptance.' },
       { src: courtyardKai, alt: 'Kai from behind, cape blowing, with the Shopkeeper and Child in the courtyard.', caption: 'Late afternoon in the courtyard. The painted sky replaces the atmosphere beyond two kilometres.' },
@@ -233,6 +236,7 @@ export const places: Place[] = [
     development: {
       status: "In the build. The first place, where every look test happens.",
       notes: [
+        "8 December: the internal Act I package passes its offscreen launch check with 59 regions and the wider map loaded. Enemy art is missing and enemies refuse to spawn. Rex recruitment, older-save Continue, carry menu, companion lines, discoveries and battle runtime need live checks. The sandbox prevented the external test save write; new fields loading does not prove persistence. Sealed review accepts integration only, not final playable sign-off.",
         "M1, 9 November: a minimap and M-key map are packaged. Corrected control checks pass in the courtyard, High Pass and Salt Road. The courtyard centre is within nine metres of its proof point. No Nic acceptance recorded; the no-screenshot draw timer still exceeds the 0.3 ms budget.",
         "A square of pale paving with a well, a clock tower, a rose-plaster shop under a blue awning and a tree in a stone planter. The whole town starts here; the painting of it was the first asset, and the Unreal courtyard is built to match it.",
       ],
