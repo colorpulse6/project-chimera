@@ -1089,7 +1089,31 @@ def act1_dec8():
         save(Image.open(source), name)
 
 
+def act1_dec9():
+    """9 December reviewed private-clone frames; packaged launch checked separately."""
+    import hashlib
+    import json
+    receipt = Path('/Volumes/Agent Workspace/Chimera/diag/reviewer/round6/m1-act1-slice-final-review-20261209-r3/RECEIPT.json')
+    assert hashlib.sha256(receipt.read_bytes()).hexdigest() == 'e52e8cae8184f9145245020a719f233a6217443f53c26c5ef7147924cd136c94'
+    review = json.loads(receipt.read_text())
+    assert review['verdict'] == 'ACCEPT_FINAL_R6_M1_ACT1_SLICE_RELEASE_CANDIDATE_FOR_NIC_PLAYTEST'
+    case = Path(review['evidence_dir'])
+    board = case / 'boards/FINAL-M1-LIVE-ENEMIES-AND-REX-BOARD-r3.png'
+    assert hashlib.sha256(board.read_bytes()).hexdigest() == review['verified_pins'][board.name]
+    # Exact unlabelled panels from the hash-pinned six-panel review board.
+    source = Image.open(board)
+    for box, name in [
+        ((1322, 94, 1962, 454), 'act1-dec9-ridge-hound'),
+        ((668, 94, 1308, 454), 'act1-dec9-rex'),
+        ((668, 496, 1308, 856), 'act1-dec9-silent-guard'),
+    ]:
+        save(source.crop(box), name)
+
+
 import sys
+if "--act1-dec9" in sys.argv:
+    act1_dec9()
+    sys.exit(0)
 if "--act1-dec8" in sys.argv:
     act1_dec8()
     sys.exit(0)

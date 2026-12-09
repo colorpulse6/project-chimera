@@ -1,7 +1,7 @@
 {
-  "posted_through": "2026-12-08T16:50:30+01:00",
-  "roadmap_note": "Round 6 internal integration package: southwest terrain, wider atlas and movement checks. Final playable acceptance, enemy art, interactive systems, horizon fixes and performance remain open. Demo 0.1.0 unchanged.",
-  "note": "8 Dec 16:50:30 sealed integration receipt 92c5b1bb, RESULT a384ac7f, executable 9b306fd1 verified read-only. Packaged offscreen smoke passes with 59 regions; enemy spawn refuses missing art, Rex lacks valid offscreen view, external test save write sandbox-blocked. Reviewed atlas and steep movement board prepared with --act1-dec8. Separate landscape seam/performance results explicitly bounded. No Nic final play acceptance or public game release.",
+  "posted_through": "2026-12-09T19:24:25+01:00",
+  "roadmap_note": "9 December internal playtest checkpoint: enemies and waiting Rex spawn, solid props and eight new Areas arrivals checked. Final play, saving, full travel and close-up art remain open. Demo 0.1.0 unchanged.",
+  "note": "Sealed final r3 review and private-clone frame board verified read-only; latest baseline F8 addendum 4e12504f, RESULT d3dec142, executable 0a8b476c and strict code signature checked. Real-Metal packaged smoke passes, 8/8 new arrivals and 30/31 world destinations pass; legacy Opening Desert fails. 374 solid prop layers, 59 regions, two enemy types and waiting Rex. Recruitment, battle/carry controls, SaveV4 Continue and full route await Nic. Source-only prologue/Cove and unreleased art held. No public game release.",
   "log": [
     {
       "date": "2026-10-24",
@@ -212,6 +212,11 @@
       "date": "2026-12-08",
       "slug": "2026-12-08-the-map-takes-a-southwest-turn",
       "covers": "Round 6 golden baseline and sealed Act I internal integration milestone: southwest terrain branch, reviewed atlas, private-clone movement proof; enemy art, interactive systems, horizon dressing and performance gates explicitly retained."
+    },
+    {
+      "date": "2026-12-09",
+      "slug": "2026-12-09-two-figures-on-the-road",
+      "covers": "Reviewed internal enemy and waiting-Rex package, southwest landscape follow-ups, promoted solid-prop baseline and live eight-stop arrival addendum; interactive play, saving, close-up art and legacy arrival limits retained."
     }
   ]
 }
