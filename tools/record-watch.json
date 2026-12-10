@@ -1,7 +1,7 @@
 {
-  "posted_through": "2026-12-09T19:24:25+01:00",
-  "roadmap_note": "9 December internal playtest checkpoint: enemies and waiting Rex spawn, solid props and eight new Areas arrivals checked. Final play, saving, full travel and close-up art remain open. Demo 0.1.0 unchanged.",
-  "note": "Sealed final r3 review and private-clone frame board verified read-only; latest baseline F8 addendum 4e12504f, RESULT d3dec142, executable 0a8b476c and strict code signature checked. Real-Metal packaged smoke passes, 8/8 new arrivals and 30/31 world destinations pass; legacy Opening Desert fails. 374 solid prop layers, 59 regions, two enemy types and waiting Rex. Recruitment, battle/carry controls, SaveV4 Continue and full route await Nic. Source-only prologue/Cove and unreleased art held. No public game release.",
+  "posted_through": "2026-12-10T09:49:00+01:00",
+  "roadmap_note": "10 December internal audio checkpoint: thirty clips load in a clean audio-enabled packaged launch. Timing and balance await Nic’s listening playtest; no active music or playable prologue. Demo 0.1.0 unchanged.",
+  "note": "Read-only verification of sealed M1.5 promotion receipt ce76ad59, all pinned evidence hashes, RESULT baedc591, executable 64339b38 and strict package signature. Packaged audio smoke exits 0 after 59.21 s, 30/30 clips loaded, Havenwood/Cove ambience active, original user files unchanged. No listening or wider performance acceptance. Prologue entry remains blocked; newer population, JRPG camera/seams and unreleased art held. Text-only update: no new gated frames. No public game release.",
   "log": [
     {
       "date": "2026-10-24",
@@ -217,6 +217,11 @@
       "date": "2026-12-09",
       "slug": "2026-12-09-two-figures-on-the-road",
       "covers": "Reviewed internal enemy and waiting-Rex package, southwest landscape follow-ups, promoted solid-prop baseline and live eight-stop arrival addendum; interactive play, saving, close-up art and legacy arrival limits retained."
+    },
+    {
+      "date": "2026-12-10",
+      "slug": "2026-12-10-the-ground-has-a-sound",
+      "covers": "Reviewed M1.5 internal audio package and clean audio-enabled launch; thirty clips, active regional ambience and pending listening acceptance. Prologue blocked, music inactive, no new frames or public release."
     }
   ]
 }

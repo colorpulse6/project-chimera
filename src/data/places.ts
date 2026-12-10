@@ -236,6 +236,7 @@ export const places: Place[] = [
     development: {
       status: "In the build. The first place, where every look test happens.",
       notes: [
+        "10 December: thirty sound clips load in the internal package’s clean audio-enabled launch, with the Havenwood and Cove ambience active. Surface footsteps, regional crossfades and event cues are wired in; Nic’s listening playtest must judge timing and balance. No active music, no new public demo, and no new visual acceptance.",
         "9 December: the internal package passes its launch checks with 59 regions, both enemy types ready and Rex waiting at the relay. Solid prop collision and eight new Areas arrivals pass bounded checks. Six residents and five story stops bind. Recruitment, battle controls, Continue, carry menu, companion lines and full travel await interactive playtest. External test save writing remains sandbox-blocked. Built and packaged; not accepted until Nic has played it. Demo 0.1.0 unchanged.",
         "M1, 9 November: a minimap and M-key map are packaged. Corrected control checks pass in the courtyard, High Pass and Salt Road. The courtyard centre is within nine metres of its proof point. No Nic acceptance recorded; the no-screenshot draw timer still exceeds the 0.3 ms budget.",
         "A square of pale paving with a well, a clock tower, a rose-plaster shop under a blue awning and a tree in a stone planter. The whole town starts here; the painting of it was the first asset, and the Unreal courtyard is built to match it.",
