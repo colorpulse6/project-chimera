@@ -1110,7 +1110,28 @@ def act1_dec9():
         save(source.crop(box), name)
 
 
+def world_dec10():
+    """Only spoiler-safe game panels from the sealed 10 December checkpoint."""
+    import hashlib
+    import json
+    receipt = Path('/Volumes/Agent Workspace/Chimera/diag/reviewer/round6/colossus-hound-v2-review-20261210/RECEIPT.json')
+    assert hashlib.sha256(receipt.read_bytes()).hexdigest() == '908b4cfed16c3828c2d6af6820b8a051b8b027b20f17e98e59843d919847283b'
+    review = json.loads(receipt.read_text())
+    assert review['verdict'] == 'ACCEPT_R6_COLOSSUS_V2_VISTA_GROUNDING_AND_RIDGE_HOUND_V2_PROMOTION'
+    board = Path('/Volumes/Agent Workspace/Chimera/evidence/round6/colossus-hound-v2-20261210/run-r5/boards/LIVE-COLOSSUS-V2-AND-HOUND-V2-PROOF-BOARD.png')
+    assert hashlib.sha256(board.read_bytes()).hexdigest() == 'c962a617c7245af5b98381dd213b934907ec033db3490cb373069b0a1c37c15d'
+    source = Image.open(board)
+    assert source.size == (1648, 1566)
+    # Left panels only: default shrouded Long Road view and the hound close-up.
+    # Exclude labels and every late-game reveal panel.
+    save(source.crop((16, 104, 816, 554)), 'world-dec10-shrouded-colossus')
+    save(source.crop((16, 1100, 816, 1550)), 'world-dec10-ridge-hound')
+
+
 import sys
+if "--world-dec10" in sys.argv:
+    world_dec10()
+    sys.exit(0)
 if "--act1-dec9" in sys.argv:
     act1_dec9()
     sys.exit(0)

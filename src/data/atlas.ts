@@ -136,10 +136,10 @@ export const pins: Pin[] = [
     label: 'n',
   },
   {
-    id: 'colossus', name: 'The Weeping Colossus', pos: [46000, -18600], kind: 'far', state: 'next', stateText: 'Painted, the horizon anchor',
+    id: 'colossus', name: 'The Weeping Colossus', pos: [46000, -18600], kind: 'far', state: 'now', stateText: 'Revised cloud-shrouded form in the internal package',
     image: pColossus, alt: 'Painting of the Weeping Colossus: travellers on a hillside path, and in the clouds a vast tilted shape with water pouring from it.',
     painted: 'Travellers on a hillside path past a villa, lakes and valleys below, and in the clouds a vast tilted shape with water pouring from it.',
-    record: '49.6 km east-south-east, feet on a range at 1,600 m, 9 km tall; the head dissolves in the cloud deck at 7 km. Seen from the town, the road and the pass. Everything on this chart faces it.',
+    record: 'The chart retains the provisional 27 October position, 49.6 km east-south-east. The 10 December internal package replaces the earlier silhouette with a taller carved form under layered clouds; fixed Long Road and Havenwood views pass review. Angular cloud edges remain. Built and packaged; not accepted until Nic has played it. Demo 0.1.0 is unchanged.',
     label: 'se',
   },
 ];

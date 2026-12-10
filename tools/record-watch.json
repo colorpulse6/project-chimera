@@ -1,7 +1,7 @@
 {
-  "posted_through": "2026-12-10T09:49:00+01:00",
-  "roadmap_note": "10 December internal audio checkpoint: thirty clips load in a clean audio-enabled packaged launch. Timing and balance await Nic’s listening playtest; no active music or playable prologue. Demo 0.1.0 unchanged.",
-  "note": "Read-only verification of sealed M1.5 promotion receipt ce76ad59, all pinned evidence hashes, RESULT baedc591, executable 64339b38 and strict package signature. Packaged audio smoke exits 0 after 59.21 s, 30/30 clips loaded, Havenwood/Cove ambience active, original user files unchanged. No listening or wider performance acceptance. Prologue entry remains blocked; newer population, JRPG camera/seams and unreleased art held. Text-only update: no new gated frames. No public game release.",
+  "posted_through": "2026-12-10T17:25:00+01:00",
+  "roadmap_note": "10 December later internal packages: shrouded Colossus, revised Ridge Hound, eighteen roadside adults, opened terrain joins and elevated battle camera. Clean packaged launches and sealed reviews; Nic’s interactive playtest remains open. Demo 0.1.0 unchanged.",
+  "note": "Sealed 12:28 JRPG/seams/population receipt c54a068b and 17:25 Colossus/hound receipt 908b4cfe verified by exact hashes. Publication uses only two spoiler-safe crops from hash-pinned r5 live game board c962a617, never reveal panels or concept art. Both package/launch-log hashes and clean exits rechecked read-only; JRPG executable hash matched. Strict signatures and Colossus executable pin are recorded in the sealed review; duplicate full-app rechecks were stopped after slow external-drive reads. Nic’s battle/camera, continuous walk, resident grounding, hound animation, listening and broader systems acceptance remain open. Later M2 Cove painting-match hold and failed sky/population wave excluded. No public game release.",
   "log": [
     {
       "date": "2026-10-24",
@@ -222,6 +222,11 @@
       "date": "2026-12-10",
       "slug": "2026-12-10-the-ground-has-a-sound",
       "covers": "Reviewed M1.5 internal audio package and clean audio-enabled launch; thirty clips, active regional ambience and pending listening acceptance. Prologue blocked, music inactive, no new frames or public release."
+    },
+    {
+      "date": "2026-12-10",
+      "slug": "2026-12-10-clouds-above-an-open-road",
+      "covers": "12:28 internal battle-camera, open-seam and eighteen-resident package plus 17:25 shrouded Colossus and revised Ridge Hound package; clean launches and sealed reviews, interactive acceptance pending. Reveal frames, M2 Cove and later failed sky/population wave held."
     }
   ]
 }
