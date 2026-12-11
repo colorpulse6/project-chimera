@@ -1,7 +1,7 @@
 {
-  "posted_through": "2026-12-11T00:39:00+01:00",
-  "roadmap_note": "11 December overnight internal sky/population package: painted clouds, distant ridges, fifty-two populated terrain tiles and fifteen passing required development arrivals. Nic’s continuous journey and playtest remain open. Demo 0.1.0 unchanged.",
-  "note": "Sealed overnight receipt 0b36182d, final RESULT 9851fa37, live board faf0af36, Areas report 999ee57f, package log c5d7d78c and post-resign clean launch log 2ac999ea rechecked read-only against exact hashes. Publication uses only unlabelled game panels 5, 3 and 7 from the pinned board. Reveal panels excluded. Packaged executable SHA-256 29b05f1c also matches. Signature verification is recorded in the sealed review. Fifteen required arrivals pass; legacy Opening Desert still fails. Continuous travel, resident grounding, barriers, interactive systems, listening and full-route performance remain open. Later M2 Cove painting holds, city candidates and unreviewed world-polish package excluded. No public game release.",
+  "posted_through": "2026-12-11T15:44:00+01:00",
+  "roadmap_note": "Reviewed internal world polish, Aethelburg and Kesler Pi city packages. Twenty required arrivals pass; Nic playtest pending. Demo unchanged.",
+  "note": "Kesler Pi receipt 2218af94, RESULT 24d9a565, board da853b11, Areas 511756b5, all six logs and executable f5295ce9 verified byte-exact. Only live panels 2, 5 and 6 used. World-polish 11:50 and Aethelburg 14:43 sealed report sections grouped. Later Cove promotion and city citizen fixes remain held; no public game release.",
   "log": [
     {
       "date": "2026-10-24",
@@ -232,6 +232,11 @@
       "date": "2026-12-11",
       "slug": "2026-12-11-a-house-beneath-the-painted-sky",
       "covers": "00:39 sealed overnight internal sky/population package: painted sky, softer clouds, distant ridges, fifty-two populated tiles and fifteen required Areas arrivals; clean packaged launch, interactive acceptance pending. Later Cove painting and world polish held."
+    },
+    {
+      "date": "2026-12-11",
+      "slug": "2026-12-11-tables-beneath-the-spire",
+      "covers": "11:50 world polish, 14:43 Aethelburg and 15:44 Kesler Pi reviewed internal packages; later Cove and citizens held."
     }
   ]
 }

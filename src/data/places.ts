@@ -1,3 +1,5 @@
+import citiesKesler from '../assets/media/cities-dec11-kesler.jpg';
+import citiesTables from '../assets/media/cities-dec11-tables.jpg';
 import worldDec11Ridge from '../assets/media/world-dec11-ridge-foot.jpg';
 import act1Dec8Map from '../assets/media/act1-dec8-map.jpg';
 import routeDec7Dock from '../assets/media/route-dec7-cove-dock.jpg';
@@ -168,6 +170,17 @@ export type Place = {
 
 export const places: Place[] = [
   {
+    slug: 'aethelburg', name: 'Aethelburg', status: 'now',
+    statusText: 'Internal landmark build; Nic’s playtest pending. Demo unchanged.',
+    image: citiesTables,
+    imageAlt: 'Morning Tables with open books beside Aethelburg’s pale spire and arcades.',
+    body: 'A walled city beneath a bell spire. Morning Tables stand in its square beside blue-awning arcades, trees and pale villas. The valley approach and square are places to visit in the internal build.',
+    development: {
+      status: '11 December reviewed and packaged internal landmark. Built and packaged; not accepted until Nic has played it. Demo 0.1.0 unchanged.',
+      notes: ['The city checkpoint closes the level-pitch table view and full-belfry visual follow-ups. Twenty required development arrivals pass across the combined city package; the legacy Opening Desert destination still fails. Individual citizen visibility, continuous ordinary travel and full-route performance remain open.'],
+    },
+  },
+  {
     slug: 'shadow-country-basin',
     name: 'Shadow Country',
     status: 'now',
@@ -195,19 +208,21 @@ export const places: Place[] = [
     slug: 'salt-road-trail',
     name: 'The Salt Road and Kesler Pi',
     status: 'now',
-    statusText: "Internal build. Awaiting Nic’s playtest; no playable interior.",
-    image: saltArrival,
-    imageAlt: 'Kai on the Salt Road with broad pale arches on the left, palms on the right and the new hull wall ahead. Checkpoint 2.',
+    statusText: "Internal landmark build; Nic’s playtest pending. Demo unchanged.",
+    image: citiesKesler,
+    imageAlt: 'Kai stands on salt flats before Kesler Pi’s hull ribs, sails and windmills.',
     frames: [
+      { src: citiesKesler, alt: 'Kai faces hull ribs and sails across the salt flats.', caption: '11 December internal city checkpoint. Fixed live view; packaged launch passes separately. Nic’s playtest pending; Demo 0.1.0 unchanged.' },
       { src: m1Salt, alt: 'Kai on the Salt Road with an almost flat olive minimap panel.', caption: 'M1 package. Map controls pass after the arrival transition, but this flat panel exposes missing terrain detail. The map preview does not accept the city artwork.' },
       { src: saltThreshold, alt: 'The plated Kesler Pi hull and its blocked opening from twenty metres, with a pale patch inside.', caption: 'Checkpoint 2 package. The hull now ends the walk. The opening does not yet match its dark reference.' },
       { src: saltMouth, alt: 'Kai at the stopping point facing a lit lilac recess and visible back wall.', caption: 'The actual centre push test. The blocker holds; the cap still reads as a lit alcove. Collision success does not accept the artwork.' },
       { src: saltSpurs, alt: 'Looking east from the threshold along the trail, with four buried hull spurs on both sides.', caption: 'Checkpoint 2 package. Four spurs are visible from this end. This view shows the field, not a finished match to the skyline-and-spurs painting.' },
     ],
-    body: "A desert trail past buried hull fragments to Kesler Pi’s outer wall. The entrance is blocked; the city cannot be explored yet.",
+    body: "A desert trail reaches Kesler Pi’s rusted hull ribs, sails and windmills. Stilt causeways lead toward a shaded bazaar deck above the salt flat. This internal landmark still needs Nic’s walk.",
     development: {
-      status: "Checkpoint 2, built and packaged; reviewer PASS-with-findings, 6 November. Nic’s acceptance is on hold until his walk. Development picker access only; Demo 0.1.0 is unchanged.",
+      status: "11 December internal landmark package, sealed review and clean launch pass. Built and packaged; not accepted until Nic has played it. Demo 0.1.0 unchanged.",
       notes: [
+        "11 December reviewed city package adds Kesler Pi causeways and bazaar deck, plus Aethelburg’s Morning Tables and spire. Twenty required development arrivals pass; legacy Opening Desert still fails. Clean packaged launch passes. Individual city-resident visibility, continuous travel and performance remain open. Earlier notes below describe their dated checkpoints.",
         "9 December internal package retains the 25-tile southwest branch. The landscape review clears the earlier dome, wedge and cliff-slab overlaps, with five sampled joins crossed and new groves, buttes and cairns. Eight new Areas arrivals pass live checks; the legacy Opening Desert arrival still fails. Continuous packaged travel and final painting acceptance remain open. No Kesler Pi interior; Demo 0.1.0 unchanged.",
         "M1, 9 November: the map opens, pans, zooms, centres and closes in the corrected Salt Road check. The flat olive panel lacks useful local detail. Internal preview only; the timing budget remains failed and Demo 0.1.0 is unchanged.",
         "The Salt Road now reaches a near hull wall, past five buried spurs. The Kesler Pi threshold is an approach marker, not a destination in the picker, and the opening is blocked with no playable interior behind it. The packaged check enters Salt Road, returns to the courtyard, and saves only after that return.",

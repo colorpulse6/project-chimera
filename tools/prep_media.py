@@ -1149,7 +1149,25 @@ def world_dec11():
         save(source.crop(box), name)
 
 
+def cities_dec11():
+    """Only live game panels from the sealed Kesler Pi checkpoint."""
+    import hashlib
+    board = Path('/Volumes/Agent Workspace/Chimera/evidence/round6/kesler-pi-20261211/run-r2/boards/LIVE-KESLER-PI-6PANEL-BOARD.png')
+    assert hashlib.sha256(board.read_bytes()).hexdigest() == 'da853b113f7983ee62a8954f0d887f19d39f8104cd4ae8701403f2d735ad3c88'
+    source = Image.open(board)
+    assert source.size == (1562, 1484)
+    for box, name in [
+        ((788, 98, 1548, 526), 'cities-dec11-kesler'),
+        ((14, 1042, 774, 1470), 'cities-dec11-tables'),
+        ((788, 1042, 1548, 1470), 'cities-dec11-aethelburg'),
+    ]:
+        save(source.crop(box), name)
+
+
 import sys
+if "--cities-dec11" in sys.argv:
+    cities_dec11()
+    sys.exit(0)
 if "--world-dec11" in sys.argv:
     world_dec11()
     sys.exit(0)
