@@ -1128,7 +1128,31 @@ def world_dec10():
     save(source.crop((16, 1100, 816, 1550)), 'world-dec10-ridge-hound')
 
 
+def world_dec11():
+    """Spoiler-safe crops from the sealed overnight sky/population checkpoint."""
+    import hashlib
+    import json
+    receipt = Path('/Volumes/Agent Workspace/Chimera/diag/reviewer/round6/openworld-sky-wave1-review-20261211/RECEIPT.json')
+    assert hashlib.sha256(receipt.read_bytes()).hexdigest() == '0b36182dc29a725f819f7cecd8b868a8fda6dc439bf499ff4f3e458ae34eac26'
+    review = json.loads(receipt.read_text())
+    assert review['verdict'] == 'ACCEPT_R6_OVERNIGHT_WAVE1_OPENWORLD_SKY_AND_POP_PROMOTION'
+    board = Path(review['visual_inspection']['board_path'])
+    assert hashlib.sha256(board.read_bytes()).hexdigest() == review['visual_inspection']['board_sha256']
+    source = Image.open(board)
+    assert source.size == (1562, 1956)
+    # Unlabelled panels 5, 3 and 7 only; no Colossus reveal or concept panels.
+    for box, name in [
+        ((14, 1042, 774, 1470), 'world-dec11-homestead'),
+        ((14, 570, 774, 998), 'world-dec11-ridge-foot'),
+        ((14, 1514, 774, 1942), 'world-dec11-horizon'),
+    ]:
+        save(source.crop(box), name)
+
+
 import sys
+if "--world-dec11" in sys.argv:
+    world_dec11()
+    sys.exit(0)
 if "--world-dec10" in sys.argv:
     world_dec10()
     sys.exit(0)

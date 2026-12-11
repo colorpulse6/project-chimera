@@ -1,7 +1,7 @@
 {
-  "posted_through": "2026-12-10T17:25:00+01:00",
-  "roadmap_note": "10 December later internal packages: shrouded Colossus, revised Ridge Hound, eighteen roadside adults, opened terrain joins and elevated battle camera. Clean packaged launches and sealed reviews; Nic’s interactive playtest remains open. Demo 0.1.0 unchanged.",
-  "note": "Sealed 12:28 JRPG/seams/population receipt c54a068b and 17:25 Colossus/hound receipt 908b4cfe verified by exact hashes. Publication uses only two spoiler-safe crops from hash-pinned r5 live game board c962a617, never reveal panels or concept art. Both package/launch-log hashes and clean exits rechecked read-only; JRPG executable hash matched. Strict signatures and Colossus executable pin are recorded in the sealed review; duplicate full-app rechecks were stopped after slow external-drive reads. Nic’s battle/camera, continuous walk, resident grounding, hound animation, listening and broader systems acceptance remain open. Later M2 Cove painting-match hold and failed sky/population wave excluded. No public game release.",
+  "posted_through": "2026-12-11T00:39:00+01:00",
+  "roadmap_note": "11 December overnight internal sky/population package: painted clouds, distant ridges, fifty-two populated terrain tiles and fifteen passing required development arrivals. Nic’s continuous journey and playtest remain open. Demo 0.1.0 unchanged.",
+  "note": "Sealed overnight receipt 0b36182d, final RESULT 9851fa37, live board faf0af36, Areas report 999ee57f, package log c5d7d78c and post-resign clean launch log 2ac999ea rechecked read-only against exact hashes. Publication uses only unlabelled game panels 5, 3 and 7 from the pinned board. Reveal panels excluded. Packaged executable SHA-256 29b05f1c also matches. Signature verification is recorded in the sealed review. Fifteen required arrivals pass; legacy Opening Desert still fails. Continuous travel, resident grounding, barriers, interactive systems, listening and full-route performance remain open. Later M2 Cove painting holds, city candidates and unreviewed world-polish package excluded. No public game release.",
   "log": [
     {
       "date": "2026-10-24",
@@ -227,6 +227,11 @@
       "date": "2026-12-10",
       "slug": "2026-12-10-clouds-above-an-open-road",
       "covers": "12:28 internal battle-camera, open-seam and eighteen-resident package plus 17:25 shrouded Colossus and revised Ridge Hound package; clean launches and sealed reviews, interactive acceptance pending. Reveal frames, M2 Cove and later failed sky/population wave held."
+    },
+    {
+      "date": "2026-12-11",
+      "slug": "2026-12-11-a-house-beneath-the-painted-sky",
+      "covers": "00:39 sealed overnight internal sky/population package: painted sky, softer clouds, distant ridges, fifty-two populated tiles and fifteen required Areas arrivals; clean packaged launch, interactive acceptance pending. Later Cove painting and world polish held."
     }
   ]
 }
