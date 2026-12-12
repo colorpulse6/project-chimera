@@ -1,7 +1,7 @@
 {
-  "posted_through": "2026-12-11T15:44:00+01:00",
-  "roadmap_note": "Reviewed internal world polish, Aethelburg and Kesler Pi city packages. Twenty required arrivals pass; Nic playtest pending. Demo unchanged.",
-  "note": "Kesler Pi receipt 2218af94, RESULT 24d9a565, board da853b11, Areas 511756b5, all six logs and executable f5295ce9 verified byte-exact. Only live panels 2, 5 and 6 used. World-polish 11:50 and Aethelburg 14:43 sealed report sections grouped. Later Cove promotion and city citizen fixes remain held; no public game release.",
+  "posted_through": "2026-12-12T00:25:27+01:00",
+  "roadmap_note": "Internal r8 Cove and city population package: jetty, water recovery and 21 required arrivals pass. Visual HOLD and Nic playtest pending. Demo unchanged.",
+  "note": "r8 RESULT 542c5dde, executable dec7741a, all six raw logs, safety 473c6e47 and Areas 7ce6fa45 verified byte-exact. Both independent reviews retained; cursor is final review log completion. Only r8 shared editor-game Cove frames used, each hash-pinned. Packaged capture unavailable. City support/clothing defects and later r9 village, landscape and garment candidates held; no public game release.",
   "log": [
     {
       "date": "2026-10-24",
@@ -237,6 +237,11 @@
       "date": "2026-12-11",
       "slug": "2026-12-11-tables-beneath-the-spire",
       "covers": "11:50 world polish, 14:43 Aethelburg and 15:44 Kesler Pi reviewed internal packages; later Cove and citizens held."
+    },
+    {
+      "date": "2026-12-12",
+      "slug": "2026-12-12-the-jetty-reaches-the-square",
+      "covers": "r8 internal Waiting Settlement and city residents package; ordinary Cove safety and required arrivals pass, visual HOLD explicit. Later source repairs and private r9 candidates held."
     }
   ]
 }

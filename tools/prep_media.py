@@ -1164,7 +1164,24 @@ def cities_dec11():
         save(source.crop(box), name)
 
 
+def cove_dec12():
+    """r8 technical package checkpoint; visual and play acceptance remain open."""
+    import hashlib
+    root = Path('/Volumes/Agent Workspace/Chimera/evidence/round6/m2ws-citizens-20261211/run-r8/shots-user/Saved/Screenshots/MacEditor')
+    for number, pin, name in [
+        (3, 'dc0fd380e071e5b5314ab6b46fe607c15c6cc2c2ac5d6d38e677d811f3496175', 'cove-dec12-square'),
+        (1, 'af12e35704458c195ea5dc8a5469692e2dcb29d52adaeaa2f0b42e98e4f3a4a2', 'cove-dec12-causeway'),
+    ]:
+        frame = root / f'HighresScreenshot{number:05}.png'
+        if hashlib.sha256(frame.read_bytes()).hexdigest() != pin:
+            raise ValueError(f'Checkpoint frame changed: {name}')
+        save(Image.open(frame), name)
+
+
 import sys
+if "--cove-dec12" in sys.argv:
+    cove_dec12()
+    sys.exit(0)
 if "--cities-dec11" in sys.argv:
     cities_dec11()
     sys.exit(0)
