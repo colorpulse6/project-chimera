@@ -1,3 +1,5 @@
+import combinedDec14Cove from '../assets/media/combined-dec14-cove.jpg';
+import combinedDec14Laundry from '../assets/media/combined-dec14-laundry.jpg';
 import coveDec12Square from '../assets/media/cove-dec12-square.jpg';
 import coveDec12Causeway from '../assets/media/cove-dec12-causeway.jpg';
 import citiesKesler from '../assets/media/cities-dec11-kesler.jpg';
@@ -178,8 +180,8 @@ export const places: Place[] = [
     imageAlt: 'Morning Tables with open books beside Aethelburg’s pale spire and arcades.',
     body: 'A walled city beneath a bell spire. Morning Tables stand in its square beside blue-awning arcades, trees and pale villas. The valley approach and square are places to visit in the internal build.',
     development: {
-      status: '11 December reviewed and packaged internal landmark. Built and packaged; not accepted until Nic has played it. Demo 0.1.0 unchanged.',
-      notes: ['The city checkpoint closes the level-pitch table view and full-belfry visual follow-ups. Twenty required development arrivals pass across the combined city package; the legacy Opening Desert destination still fails. Later r8 shared views show all sixteen residents, with stance and clothing defects under visual hold. Continuous ordinary travel and full-route performance remain open.'],
+      status: '13 December internal package carries approved city clothing repairs. Built and packaged; not accepted until Nic has played it. Demo 0.1.0 unchanged.',
+      notes: ['The city checkpoint closes the level-pitch table view and full-belfry visual follow-ups. Twenty required development arrivals pass across the combined city package; the legacy Opening Desert destination still fails. The 13 December package carries Nic-approved clothing and stance repairs. Private editor-game checks find all sixteen city residents on authored floors and open dialogue through injected E input; physical keyboard and packaged dialogue remain untested. Continuous ordinary travel and full-route performance remain open.'],
     },
   },
   {
@@ -222,9 +224,9 @@ export const places: Place[] = [
     ],
     body: "A desert trail reaches Kesler Pi’s rusted hull ribs, sails and windmills. Stilt causeways lead toward a shaded bazaar deck above the salt flat. This internal landmark still needs Nic’s walk.",
     development: {
-      status: "11 December internal landmark package, sealed review and clean launch pass. Built and packaged; not accepted until Nic has played it. Demo 0.1.0 unchanged.",
+      status: "13 December internal package carries approved city clothing and stance repairs, with clean launch. Built and packaged; not accepted until Nic has played it. Demo 0.1.0 unchanged.",
       notes: [
-        "11 December reviewed city package adds Kesler Pi causeways and bazaar deck, plus Aethelburg’s Morning Tables and spire. Twenty required development arrivals pass; legacy Opening Desert still fails. Clean packaged launch passes. Later r8 shared views show all sixteen residents, with stance and clothing defects under visual hold. Continuous travel and performance remain open. Earlier notes below describe their dated checkpoints.",
+        "11 December reviewed city package adds Kesler Pi causeways and bazaar deck, plus Aethelburg’s Morning Tables and spire. Twenty required development arrivals pass; legacy Opening Desert still fails. Clean packaged launch passes. The 13 December package carries Nic-approved clothing and stance repairs. Private editor-game checks find all sixteen city residents on authored floors and open dialogue through injected E input; physical keyboard and packaged dialogue remain untested. Continuous travel and performance remain open. Earlier notes below describe their dated checkpoints.",
         "9 December internal package retains the 25-tile southwest branch. The landscape review clears the earlier dome, wedge and cliff-slab overlaps, with five sampled joins crossed and new groves, buttes and cairns. Eight new Areas arrivals pass live checks; the legacy Opening Desert arrival still fails. Continuous packaged travel and final painting acceptance remain open. No Kesler Pi interior; Demo 0.1.0 unchanged.",
         "M1, 9 November: the map opens, pans, zooms, centres and closes in the corrected Salt Road check. The flat olive panel lacks useful local detail. Internal preview only; the timing budget remains failed and Demo 0.1.0 is unchanged.",
         "The Salt Road now reaches a near hull wall, past five buried spurs. The Kesler Pi threshold is an approach marker, not a destination in the picker, and the opening is blocked with no playable interior behind it. The packaged check enters Salt Road, returns to the courtyard, and saves only after that return.",
@@ -584,8 +586,10 @@ export const places: Place[] = [
     name: 'Keepers’ Cove',
     status: 'now',
     statusText: "Internal package. Jetty and water-return checks pass; visual acceptance remains open.",
-    image: coveDec12Square,
+    image: combinedDec14Cove,
     frames: [
+      { src: combinedDec14Laundry, alt: 'Coloured cloth hangs beside a cottage door and bench.', caption: '13 December Nic-approved r9 village comparison, captured in a private editor-game. Packaged in r9 and r10; interactive playtest and final painting match remain open.' },
+      { src: coveDec12Square, alt: 'Kai beside the well in the earlier square.', caption: '12 December r8 square before the approved village colour repairs.' },
       { src: coveDec12Causeway, alt: 'A stone causeway crosses blue water toward terraced houses below sandy hills and lavender mountains.', caption: '12 December r8 technical checkpoint. Fixed shared editor-game view; clean packaged launch checked separately. Painting match and Nic’s play acceptance remain open; Demo 0.1.0 unchanged.' },
       { src: a3Overlap, alt: 'Rex and Kai briefly overlapping during a close road passage.', caption: 'W5 run 2, 8 November. Kai passes the stationary Rex; friendly bodies can now overlap. This does not fix following.' },
       { src: a3Passed, alt: 'Kai beyond Rex in a later frame of the same continuous passage.', caption: 'The pilot crossed the former stopping point in both headings. Twelve pilot targets and fifty-six full-walk targets passed in this internal package.' },
@@ -602,12 +606,12 @@ export const places: Place[] = [
       { src: fPar7Settlement, alt: 'Kai on the jetty facing the par7 settlement.', caption: 'Par7, 28 October. Nic said the look was good and kept the ground wash and resident positions.' },
       { src: fPar2Settlement, alt: 'Kai on the jetty facing the earlier settlement blockout.', caption: 'Before: par2, early on 28 October, before the sea treatment and ground wash.' },
     ],
-    imageAlt: 'Kai beside a stone well, planted beds and residents below Keepers’ Cove’s terraced hall.',
+    imageAlt: 'A stone causeway reaches pastel houses and dark cypresses below a planted hillside and lavender mountains.',
     body: "A small settlement below the ridge, with a jetty, terraced houses, a hall and a household. Paths and warm interiors are taking shape.",
     development: {
-      status: "12 December r8 internal package: ordinary jetty walk, stairs, door stand positions and two water recoveries pass. Visual acceptance on hold; not accepted until Nic has played it. Demo 0.1.0 unchanged.",
+      status: "13 December internal r9 and r10 packages carry Nic-approved village and city repair boards. Jetty, stairs, door stand positions and water recoveries pass. Final painting match remains open; not accepted until Nic has played it. Demo 0.1.0 unchanged.",
       notes: [
-        "The configured player walks around the jetty resident into the square without recovery, climbs the stairs and stands at both doors. Interiors and a complete journey are outside this proof. Twenty-one required development arrivals pass; the older Opening Desert remains the only failure among forty-two. The separate audio-enabled packaged launch loads sixty-two regions and thirty sound clips with no missing runtime assets; four private settings-cleanup warnings occur on exit. Frames are shared editor-game captures, not packaged-app screenshots. Brighter, sparser hills and flat blue water remain painting gaps. Later r9 source and comparison candidates are unpromoted.",
+        "13 December: Nic approves the combined r9 village boards. Pastel walls, coloured laundry, a compact eighth building, denser hillside planting and lilac water are packaged with the city repairs, then retained in r10. The ordinary jetty, stairs, door stand and water-return checks pass; twenty-one required development arrivals pass, with legacy Opening Desert the sole exception overall. The first r9 launch crashes during warmup; its retry and r10’s first recorded launch pass. Frames are approved private editor-game views, not packaged captures. Warmer hills, absent water reflections, hall stair composition, full journey and new route performance remain open.",
         "A2 run 10, 8 November: corrected road place circles and one picker entry per label keep the town as Courtyard. The internal package passed 76 walk targets and 167 boundary probes, with one launch crash followed by a passing repeat. Nic acceptance is not recorded. The first leg still ends before High Pass.",
         "W5 run 1 stopped against Rex and was restored out. Run 2, 8 November, packages road 2 with a Kai/Rex passage rule: three close pilot crossings and one full-walk crossing pass, at the visible cost of friendly body overlap. Following remains unchanged. Twelve pilot targets, fifty-six walk targets, 159 boundary probes and a battle escape/return check pass. No Nic acceptance or full mountain connection is claimed.",
         "Correction, 8 November: the earlier claim that first-road refusal logs established the same tread failure was wrong. The audit attributes most refusals to a Cove edge, none to first-road actors. The second-road failure instead has an unsupported three-metre sideways scouting goal. The passage repair does not repair that goal, following, wider reload behavior or performance.",

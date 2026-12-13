@@ -1,7 +1,7 @@
 {
-  "posted_through": "2026-12-12T00:25:27+01:00",
-  "roadmap_note": "Internal r8 Cove and city population package: jetty, water recovery and 21 required arrivals pass. Visual HOLD and Nic playtest pending. Demo unchanged.",
-  "note": "r8 RESULT 542c5dde, executable dec7741a, all six raw logs, safety 473c6e47 and Areas 7ce6fa45 verified byte-exact. Both independent reviews retained; cursor is final review log completion. Only r8 shared editor-game Cove frames used, each hash-pinned. Packaged capture unavailable. City support/clothing defects and later r9 village, landscape and garment candidates held; no public game release.",
+  "posted_through": "2026-12-13T21:22:00+01:00",
+  "roadmap_note": "Internal r9 Cove/city repairs and r10 battle/companion v2 packaged. Nic approved r9 boards; interactive playtest, balance and final painting match remain open. Demo unchanged.",
+  "note": "r9 RESULT 4d4467c4/executable 9070f8de and r10 RESULT 9253c1b1/executable b0fcd217 verified byte-exact with retained step logs. r9 first smoke -11, retry PASS; r10 first smoke PASS. Nic r9 board approval in COMMON 13 Dec 12:34; battle recheck 20261213-171143-37bcfd passes with editor-log note. Only hash-pinned approved r9 village and reviewed private battle-v2 editor-game frames used. No packaged-app captures, public game release or play acceptance claimed. Cursor is final 13 Dec 21:22 Systems package section.",
   "log": [
     {
       "date": "2026-10-24",
@@ -242,6 +242,11 @@
       "date": "2026-12-12",
       "slug": "2026-12-12-the-jetty-reaches-the-square",
       "covers": "r8 internal Waiting Settlement and city residents package; ordinary Cove safety and required arrivals pass, visual HOLD explicit. Later source repairs and private r9 candidates held."
+    },
+    {
+      "date": "2026-12-14",
+      "slug": "2026-12-14-a-little-room-in-the-battle",
+      "covers": "Approved r9 Cove colours, eighth building, hillside/water and city garment/support repairs; reviewed scripted Battle v2 and clean combined r10 launch. Nic interactive playtest, balance, final painting match, full route and performance remain open."
     }
   ]
 }

@@ -1178,7 +1178,30 @@ def cove_dec12():
         save(Image.open(frame), name)
 
 
+
+def combined_dec14():
+    """Approved r9 village and reviewed battle-v2 views, packaged in r10."""
+    import hashlib
+    root = Path('/Volumes/Agent Workspace/Chimera/evidence/round6')
+    frames = [
+        ('systems/m2-battle-v2-20261213/run-r4/private-user/Saved/Screenshots/MacEditor/HighresScreenshot00016.png',
+         'fb4b36c34ff773bc2aef8a37b1429d3b8c5b2d3ccec3231d0714634703238f4d', 'combined-dec14-battle'),
+        ('systems/ws-r9-combined-20261213/run-r2/shots-user/Saved/Screenshots/MacEditor/HighresScreenshot00008.png',
+         'ab8d74a1abd7c7d7aa1bc7ef043eb8a8c5c37765f76ead8fd475b82ae1d2a10e', 'combined-dec14-cove'),
+        ('systems/ws-r9-combined-20261213/run-r2/shots-user/Saved/Screenshots/MacEditor/HighresScreenshot00015.png',
+         '90519c3733783c2a10f41d1527f5954ed402258b570567c404ca50fcd43d828b', 'combined-dec14-laundry'),
+    ]
+    for relative, pin, name in frames:
+        frame = root / relative
+        if hashlib.sha256(frame.read_bytes()).hexdigest() != pin:
+            raise ValueError(f'Checkpoint frame changed: {name}')
+        save(Image.open(frame), name)
+
+
 import sys
+if "--combined-dec14" in sys.argv:
+    combined_dec14()
+    sys.exit(0)
 if "--cove-dec12" in sys.argv:
     cove_dec12()
     sys.exit(0)
