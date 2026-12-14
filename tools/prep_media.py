@@ -1198,7 +1198,24 @@ def combined_dec14():
         save(Image.open(frame), name)
 
 
+def veranda_dec14():
+    """Two inspected editor-game views from the packaged r11 checkpoint."""
+    import hashlib
+    root = Path('/Volumes/Agent Workspace/Chimera/evidence/round6/r11-polish-20261214/run-final-r11/world-user/Saved/Screenshots/MacEditor')
+    for number, pin, name in [
+        (1, 'a41987dfc66af985094b525dbd4e9588030c4e941d3cdc013e6216f93da08f7b', 'veranda-dec14-stairs'),
+        (0, 'a7ec1ae736cb5140bb271d46c97936104e7b09708d593e362c7c1a696bbbd019', 'veranda-dec14-valley'),
+    ]:
+        frame = root / f'HighresScreenshot{number:05}.png'
+        if hashlib.sha256(frame.read_bytes()).hexdigest() != pin:
+            raise ValueError(f'Checkpoint frame changed: {name}')
+        save(Image.open(frame), name)
+
+
 import sys
+if "--veranda-dec14" in sys.argv:
+    veranda_dec14()
+    sys.exit(0)
 if "--combined-dec14" in sys.argv:
     combined_dec14()
     sys.exit(0)

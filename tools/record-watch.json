@@ -1,7 +1,7 @@
 {
-  "posted_through": "2026-12-13T21:22:00+01:00",
-  "roadmap_note": "Internal r9 Cove/city repairs and r10 battle/companion v2 packaged. Nic approved r9 boards; interactive playtest, balance and final painting match remain open. Demo unchanged.",
-  "note": "r9 RESULT 4d4467c4/executable 9070f8de and r10 RESULT 9253c1b1/executable b0fcd217 verified byte-exact with retained step logs. r9 first smoke -11, retry PASS; r10 first smoke PASS. Nic r9 board approval in COMMON 13 Dec 12:34; battle recheck 20261213-171143-37bcfd passes with editor-log note. Only hash-pinned approved r9 village and reviewed private battle-v2 editor-game frames used. No packaged-app captures, public game release or play acceptance claimed. Cursor is final 13 Dec 21:22 Systems package section.",
+  "posted_through": "2026-12-14T07:48:00+01:00",
+  "roadmap_note": "Internal r11 adds Havenwood Gate Veranda, ferry/caravan travel, battle framing and horizon repairs. Packaged launch passes; Nic interactive acceptance, final art and full-route performance remain open. Demo unchanged.",
+  "note": "r11 final RESULT 2e3241de records promotion and visual PASS; executable 3a617177 checksum verified against retained app. Retained smoke try2 loads 61 regions, 30 audio clips and 53 map points without missing assets; audio-device sample-rate warning retained. Two hash-pinned r11 veranda editor-game frames inspected and published. No packaged-app captures, public game release or interactive acceptance claimed. Cursor is COMMON 14 Dec 07:48 Systems package section.",
   "log": [
     {
       "date": "2026-10-24",
@@ -247,6 +247,11 @@
       "date": "2026-12-14",
       "slug": "2026-12-14-a-little-room-in-the-battle",
       "covers": "Approved r9 Cove colours, eighth building, hillside/water and city garment/support repairs; reviewed scripted Battle v2 and clean combined r10 launch. Nic interactive playtest, balance, final painting match, full route and performance remain open."
+    },
+    {
+      "date": "2026-12-14",
+      "slug": "2026-12-14-a-place-to-look-before-the-road",
+      "covers": "Internal r11 veranda, in-world ferry/caravan travel, wider battle/Rex framing and distant-scene repairs. Clean packaged launch; Nic interactive acceptance, final painting match, complete travel and full-route performance remain open."
     }
   ]
 }

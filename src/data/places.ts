@@ -1,3 +1,5 @@
+import verandaDec14Stairs from '../assets/media/veranda-dec14-stairs.jpg';
+import verandaDec14Valley from '../assets/media/veranda-dec14-valley.jpg';
 import combinedDec14Cove from '../assets/media/combined-dec14-cove.jpg';
 import combinedDec14Laundry from '../assets/media/combined-dec14-laundry.jpg';
 import coveDec12Square from '../assets/media/cove-dec12-square.jpg';
@@ -173,6 +175,24 @@ export type Place = {
 };
 
 export const places: Place[] = [
+  {
+    slug: 'havenwood-gate-veranda',
+    name: 'Havenwood Gate Veranda',
+    status: 'now',
+    statusText: 'Internal overlook and travel stop; Nic’s playtest pending.',
+    image: verandaDec14Stairs,
+    imageAlt: 'Kai and a caravan guide beneath a limestone arch above curved balustrades and valley stairs.',
+    frames: [
+      { src: verandaDec14Valley, alt: 'Kai looks through the veranda arch toward Aethelburg’s walls and spire.', caption: '14 December r11 editor-game visual checkpoint. Packaged launch passes separately; Nic’s walk and final painting match remain open. Demo 0.1.0 unchanged.' },
+    ],
+    body: 'A limestone veranda above the valley, with an arch, stone benches, lanterns and a curved balustrade. Stairs lead down on both sides. A caravan guide stands beside the view toward Aethelburg’s walls and spire.',
+    development: {
+      status: '14 December internal r11 package. Built and packaged; not accepted until Nic has played it. Demo 0.1.0 unchanged.',
+      notes: [
+        'The retained r11 launch loads the veranda mesh, sixty-one regions and thirty sound clips without missing assets. Six residents offer in-world ferry or caravan travel, with a blackout fade and companion rejoin. The launch check does not prove every destination, both veranda stairs or a continuous journey with Rex. These are editor-game frames from the r11 visual checkpoint, not packaged-app captures. Final painting match and full-route performance remain open.',
+      ],
+    },
+  },
   {
     slug: 'aethelburg', name: 'Aethelburg', status: 'now',
     statusText: 'Internal landmark build; Nic’s playtest pending. Demo unchanged.',
