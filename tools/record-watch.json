@@ -1,7 +1,7 @@
 {
-  "posted_through": "2026-12-17T07:14:00+01:00",
-  "roadmap_note": "Internal r11 adds Havenwood Gate Veranda, ferry/caravan travel, battle framing and horizon repairs. Packaged launch passes; Nic interactive acceptance, final art and full-route performance remain open. Demo unchanged.",
-  "note": "r11 final RESULT 2e3241de records promotion and visual PASS; executable 3a617177 checksum verified against retained app. Retained smoke try2 loads 61 regions, 30 audio clips and 53 map points without missing assets; audio-device sample-rate warning retained. Two hash-pinned r11 veranda editor-game frames inspected and published. No packaged-app captures, public game release or interactive acceptance claimed. Cursor is COMMON 14 Dec 07:48 Systems package section.",
+  "posted_through": "2026-12-17T14:43:04.337+01:00",
+  "roadmap_note": "Internal r13 day/night and weather; retained r14b rain, thunder, veranda stair and coastal viaduct. Public preview remains r12; play, art and performance acceptance open.",
+  "note": "r13 and r14b RESULT promotion-and-visual PASS; both executable hashes verified. r14a failed/restored; r14b startup crash then clean retry. Three inspected hash-pinned editor-game frames. r14c incomplete and held. Cursor is r14b manifest capture timestamp. No public game release or final acceptance claimed.",
   "log": [
     {
       "date": "2026-10-24",
@@ -257,6 +257,11 @@
       "date": "2026-12-17",
       "slug": "2026-12-17-stone-under-the-road",
       "covers": "r12 gate and caravan camp, Harbour travel repairs, grounded High Pass and wider battle camera; editor-game frames and separate packaged launch. Chimera Preview 0.2.0 notarized Development prerelease; re-signed native launch, Nic playtest, final art and full-route performance remain open."
+    },
+    {
+      "date": "2026-12-17",
+      "slug": "2026-12-17-the-day-does-not-stay-gold",
+      "covers": "r13 painted day/night and regional weather, retained r14b rain/thunder, veranda stairs and coastal viaduct; clean launches with r14 retry/crash explicit. Later r14c held; public preview remains r12."
     }
   ]
 }

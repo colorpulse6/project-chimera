@@ -1230,6 +1230,38 @@ def r12_dec17():
         save(Image.open(frame), name)
 
 
+def weather_dec17():
+    """Inspected, hash-pinned frames from the packaged r13 and r14b checkpoints."""
+    import hashlib
+    import json
+    base = Path('/Volumes/Agent Workspace/Chimera/evidence/round6')
+    runs = {
+        'r13': ('r13-weather-daynight-20261217/run-r13b', 'shots-daynight'),
+        'r14': ('r14-morrowind-rain-road-20261217/run-r14b', 'shots-r14'),
+    }
+    for key, index, pin, name in [
+        ('r13', 1, 'a09bb183beb2bcf2783fb1f83f22f792476ed42b6763cf229099a66b26701cd9', 'weather-dec17-sunset'),
+        ('r13', 2, 'bba2aec575ee7af420743552e844e667d88bb4791585ed87ed38c3f944d0f47d', 'weather-dec17-night'),
+        ('r14', 2, '9294dab6d910da7210486573f9b0c317663e2510fced3e41f1f33c70cbdd1e71', 'weather-dec17-stairs'),
+    ]:
+        folder, shots = runs[key]
+        run = base / folder
+        receipt = json.loads((run / 'RESULT.json').read_text())
+        assert receipt['status'].endswith('PROMOTION_AND_VISUAL_PASS')
+        assert any(step['step'].startswith('0' + ('4' if key == 'r13' else '5') + '-packaged-smoke') and step['returncode'] == 0 for step in receipt['steps'])
+        manifest = json.loads((run / shots / 'manifest.json').read_text())
+        assert manifest['complete'] and len(manifest['shots']) == 6
+        frame = Path(manifest['shots'][index]['file'])
+        if hashlib.sha256(frame.read_bytes()).hexdigest() != pin:
+            raise ValueError(f'Checkpoint frame changed: {name}')
+        img = Image.open(frame)
+        assert img.size == (1280, 720)
+        save(img, name)
+
+
+if '--weather-dec17' in sys.argv:
+    weather_dec17()
+    sys.exit(0)
 if '--r12-dec17' in sys.argv:
     r12_dec17()
     sys.exit(0)
