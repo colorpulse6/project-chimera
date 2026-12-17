@@ -224,16 +224,21 @@ for (const file of pages) {
       }
     } else if (route === 'download/') {
       const demo = entity(graph, 'VideoGame', path);
+      const content = text(elements(document, 'main')[0]);
       downloadDemoId = demo['@id'];
       assert.equal(demo.url, expected);
-      assert.equal(demo.gameEdition, 'Public demo');
+      const visiblePreview = content.includes('Development preview, not a Shipping build');
+      assert.equal(demo.gameEdition, visiblePreview ? 'Development preview' : 'Public demo');
+      if (visiblePreview) {
+        assert.ok(content.includes('not accepted until Nic has played it'), `${path}: missing preview acceptance state`);
+        assert.ok(content.includes('separate from Demo 0.1.0'), `${path}: missing save-container distinction`);
+      }
       assert.equal(demo['@id'], new URL('#demo-' + demo.softwareVersion, expected).href);
       assert.equal(demo.exampleOfWork['@id'], new URL('#game', home).href);
       assert.equal(demo.description, description);
       assert.equal(demo.datePublished, attr(elements(document, 'time')[0], 'datetime'));
       const download = elements(document, 'a').find((a) => text(a).startsWith('Download for Mac'));
       assert.equal(demo.downloadUrl, attr(download, 'href'));
-      const content = text(elements(document, 'main')[0]);
       for (const field of ['name', 'operatingSystem']) assert.ok(content.includes(demo[field]), `${path}: demo ${field}`);
     } else if (route === 'updates/') {
       const archive = entity(graph, 'CollectionPage', path);

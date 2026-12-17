@@ -34,7 +34,7 @@ const silhouettes = pins.filter((p) => p.kind === 'far' && p.state === 'next' &&
 const companions = written.filter((w) => w.state === 'next').length;
 const making = written.filter((w) => w.state === 'now').map((w) => w.name).join(', ');
 const scope = [
-  { layer: 'Places', href: 'world/#havenwood', built: `${builtPlaces} in the demo`, now: `${internalPlaces} internal`, next: '4 continents, 6 strange places' },
+  { layer: 'Places', href: 'world/#havenwood', built: `${builtPlaces} in the October demo`, now: `${internalPlaces} in development`, next: '4 continents, 6 strange places' },
   { layer: 'Regions', href: 'world/', built: `${walkable} walkable`, now: `${prototypes} prototypes`, next: `${silhouettes} silhouettes and the Colossus` },
   { layer: 'People', href: 'characters/', built: `Kai and ${townsfolk.length} residents`, now: making, next: `${companions} companions, Elara, The System` },
   { layer: 'Story', href: 'story/', built: 'Act I, Havenwood', now: 'the desert prologue', next: 'Acts II to IV; an ending kept off the record' },
@@ -76,7 +76,7 @@ const paint = await getImage({ src: paintingCourtyard, width: 1400, format: 'web
       <h1><span class="phase paint" data-text="Chimera" style={`--paint: url(${paint.src})`}>Chimera</span></h1>
       <p class="lede">A town that was painted before it was built. A boy drawn in ink who does not always stay drawn. Somewhere past the chapel, the paint stops.</p>
       <p class="asof">Anchor stabilized {asOf ? fmt(asOf) : ''}. This is the record of where the game stands. The record is kept in order.</p>
-      <p class="hero-cta"><a class="button" href={base + 'download/'}>Play the demo</a> <span>Mac, Apple silicon</span></p>
+      <p class="hero-cta"><a class="button" href={base + 'download/'}>Play the preview</a> <span>Mac, Apple silicon</span></p>
       </div>
     </div>
   </section>
@@ -115,8 +115,8 @@ const paint = await getImage({ src: paintingCourtyard, width: 1400, format: 'web
         <div><dt>The people</dt><dd>Kai, drawn in ink, and {townsfolk.length} residents with one void each, all built, each with a name and something to say. Ten companions and a missing sister, written and waiting to be drawn in the town’s hand. <a href={base + 'characters/'}>The people</a>.</dd></div>
         <div><dt>The story</dt><dd>A desert prologue and four acts about what Kai comes to understand. Act I is Havenwood, and Havenwood is what is built. The ending exists and is off the record. <a href={base + 'story/'}>The story</a>, <a href={base + 'mechanics/'}>the mechanics</a>.</dd></div>
         <div><dt>The look</dt><dd>Every place is painted before it is built, and the build is checked against the painting. Where they differ, the painting is right. Ink lines, five value bands, lavender shadows, paper grain, flat colour. <a href={base + 'look/'}>How it works</a>.</dd></div>
-        <div><dt>Play it</dt><dd>Chimera Demo 0.1.0 for Macs with Apple silicon, 27 October 2026, signed and notarized: Havenwood, the coast road and the whole Long Road. <a href={base + 'download/'}>Download</a>.</dd></div>
-        <div><dt>Right now</dt><dd>The internal build adds a stone veranda looking toward Aethelburg, ferry and caravan travel, wider battle framing and distant-scenery repairs. The retained packaged launch passes. Nic’s walk, travel with Rex and battle playtest remain open. Built and packaged; not accepted until Nic has played it. Demo 0.1.0 is unchanged. <a href={base + 'updates/2026-12-14-a-place-to-look-before-the-road/'}>The latest record</a>.</dd></div>
+        <div><dt>Play it</dt><dd>Chimera Preview 0.2.0 for Macs with Apple silicon, 17 December 2026, signed and notarized. This r12 Development build adds wider ground, travel and prototype battles. Use a fresh New game; Nic’s playtest is pending. <a href={base + 'download/'}>Download</a>.</dd></div>
+        <div><dt>Right now</dt><dd>The r12 Development build joins Havenwood to the veranda and caravan camp, repairs harbour travel, puts mountain ground under the High Pass climb and widens the battle view. The recorded packaged launch passes; Nic’s playtest, final art and full-route performance remain open. Built and packaged; not accepted until Nic has played it. The 0.2.0 Development preview is available now, with Demo 0.1.0 retained separately. <a href={base + 'updates/2026-12-17-stone-under-the-road/'}>The latest record</a>.</dd></div>
       </dl>
     </div>
   </section>

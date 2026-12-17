@@ -1213,6 +1213,26 @@ def veranda_dec14():
 
 
 import sys
+def r12_dec17():
+    """Hash-pinned, inspected editor-game frames from the gated r12 run."""
+    import hashlib
+    root = Path('/Volumes/Agent Workspace/Chimera/evidence/round6/r12-highpass-veranda-20261217/run-r12c')
+    picks = [
+        ('world', 0, '655d3b8ae03311e2e5fc0e8554bcdc30419909bf75e1a2756f3a15a247577144', 'r12-dec17-gate'),
+        ('world', 1, '0608330567e4bcc88a9e366ae120b640913b05f882b86c70e308940df5a406dc', 'r12-dec17-camp'),
+        ('world', 2, '0e20ef0d704e5546f4ba12189317659377b5914ad4252764400691987665b184', 'r12-dec17-climb'),
+        ('battle', 15, 'b829ef295e2b51b48281c741b662a0e00e33069447477f23138c8f772deb1bec', 'r12-dec17-battle'),
+    ]
+    for folder, number, pin, name in picks:
+        frame = root / f'{folder}-user/Saved/Screenshots/MacEditor/HighresScreenshot{number:05}.png'
+        if hashlib.sha256(frame.read_bytes()).hexdigest() != pin:
+            raise ValueError(f'Checkpoint frame changed: {name}')
+        save(Image.open(frame), name)
+
+
+if '--r12-dec17' in sys.argv:
+    r12_dec17()
+    sys.exit(0)
 if "--veranda-dec14" in sys.argv:
     veranda_dec14()
     sys.exit(0)

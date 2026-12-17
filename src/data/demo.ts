@@ -12,6 +12,9 @@ export type Demo = {
   minMacOS: string;
   url: string;
   releaseUrl: string;
+  configuration?: 'Development';
+  sourceBuild?: string;
+  appName?: string;
 };
 
 const release = (d: Omit<Demo, 'url' | 'releaseUrl'>): Demo => ({
@@ -21,6 +24,18 @@ const release = (d: Omit<Demo, 'url' | 'releaseUrl'>): Demo => ({
 });
 
 export const demos: Demo[] = [
+  release({
+    version: '0.2.0',
+    tag: 'demo-v0.2.0',
+    date: '2026-12-17',
+    file: 'ChimeraDemo-0.2.0-mac-arm64.dmg',
+    bytes: 933738001,
+    sha256: '5738f773bcde15362993ca86db0fafa973c461264b1781df2e9762fa89d628ba',
+    minMacOS: '14',
+    configuration: 'Development',
+    sourceBuild: 'r12',
+    appName: 'Chimera Preview',
+  }),
   release({
     version: '0.1.0',
     tag: 'demo-v0.1.0',

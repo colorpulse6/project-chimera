@@ -1,4 +1,6 @@
-import verandaDec14Stairs from '../assets/media/veranda-dec14-stairs.jpg';
+import r12Gate from '../assets/media/r12-dec17-gate.jpg';
+import r12Camp from '../assets/media/r12-dec17-camp.jpg';
+import r12Climb from '../assets/media/r12-dec17-climb.jpg';
 import verandaDec14Valley from '../assets/media/veranda-dec14-valley.jpg';
 import combinedDec14Cove from '../assets/media/combined-dec14-cove.jpg';
 import combinedDec14Laundry from '../assets/media/combined-dec14-laundry.jpg';
@@ -179,16 +181,18 @@ export const places: Place[] = [
     slug: 'havenwood-gate-veranda',
     name: 'Havenwood Gate Veranda',
     status: 'now',
-    statusText: 'Internal overlook and travel stop; Nic’s playtest pending.',
-    image: verandaDec14Stairs,
-    imageAlt: 'Kai and a caravan guide beneath a limestone arch above curved balustrades and valley stairs.',
+    statusText: 'Overlook and travel stop in Development preview 0.2.0; playtest pending.',
+    image: r12Camp,
+    imageAlt: 'A limestone gatehouse and stairs above a flagstone caravan yard with cargo and a covered wagon.',
     frames: [
+      { src: r12Gate, alt: 'Kai stands beneath the new Havenwood trail arch above blue water.', caption: '17 December r12 editor-game checkpoint. Two-way gate and caravan camp packaged; Nic’s playtest and final painting match remain open. Available in Development preview 0.2.0.' },
       { src: verandaDec14Valley, alt: 'Kai looks through the veranda arch toward Aethelburg’s walls and spire.', caption: '14 December r11 editor-game visual checkpoint. Packaged launch passes separately; Nic’s walk and final painting match remain open. Demo 0.1.0 unchanged.' },
     ],
-    body: 'A limestone veranda above the valley, with an arch, stone benches, lanterns and a curved balustrade. Stairs lead down on both sides. A caravan guide stands beside the view toward Aethelburg’s walls and spire.',
+    body: 'A limestone veranda above the valley, with benches, lanterns and curved balustrades. A trail arch links it to Havenwood Hill Village. Behind it, a caravan yard gathers a covered wagon and cargo beside the road.',
     development: {
-      status: '14 December internal r11 package. Built and packaged; not accepted until Nic has played it. Demo 0.1.0 unchanged.',
+      status: '17 December r12 Development package adds the two-way Havenwood gate and caravan camp. Built and packaged; not accepted until Nic has played it. Available in Development preview 0.2.0; Demo 0.1.0 remains separately available.',
       notes: [
+        '17 December r12 adds a two-way gate from western Havenwood Hill Village, a sculpted caravan yard and Harbour travel-menu wiring for Old Reed, Sal and Sel. Clean packaged launch and fixed editor-game visual checks pass. These are editor-game frames, not packaged-app captures; the packaged launch was checked separately. It logs an SM6-to-SM5 fallback, an audio sample-rate warning and shader-preload waits. Both gate directions, every travel destination, companion travel and performance still need ordinary play. The 0.2.0 installer is signed and notarized; the re-signed app has not had a native runtime launch test.',
         'The retained r11 launch loads the veranda mesh, sixty-one regions and thirty sound clips without missing assets. Six residents offer in-world ferry or caravan travel, with a blackout fade and companion rejoin. The launch check does not prove every destination, both veranda stairs or a continuous journey with Rex. These are editor-game frames from the r11 visual checkpoint, not packaged-app captures. Final painting match and full-route performance remain open.',
       ],
     },
@@ -652,10 +656,11 @@ export const places: Place[] = [
     slug: 'high-pass-refuge',
     name: 'The High Pass refuge',
     status: 'now',
-    statusText: "Route and dressed climb packaged internally; Nic’s playtest pending. Demo unchanged.",
+    statusText: "Route and dressed climb in Development preview 0.2.0; Nic’s playtest pending.",
     image: routeDec7Climb,
     imageAlt: 'Warm stone steps climb past a dead pine and wind chimes, with a snowy arch across the lake.',
     frames: [
+      { src: r12Climb, alt: 'An ochre trail climbs across sculpted ground beneath lavender mountain slopes.', caption: '17 December r12 editor-game view. Mountain ground and wider switchbacks are packaged. Continuous human travel and final painting match remain open. Available in Development preview 0.2.0; Demo 0.1.0 remains separately available.' },
       { src: worldDec11Ridge, alt: 'A traveler on the path beside a stone waterfall bridge and lit shepherd shelter, beneath lavender mountains and painted clouds.', caption: '11 December overnight internal checkpoint: reviewed fixed live Unreal view. The ridge foot and shelter have passing development arrivals; packaged launch passes separately. Continuous travel, grounding and Nic’s playtest remain open. Demo 0.1.0 unchanged.' },
       { src: routeDec7Climb, alt: 'Warm steps pass a bare pine and wind chimes above the lake and snowy arch.', caption: '7 December combined internal checkpoint. Dressed climb and revised distance passed sealed review. Matching private-clone GPU frame; built and packaged, not accepted until Nic has played it. Demo 0.1.0 unchanged.' },
       { src: routeDec7Lake, alt: 'Carts and camp supplies beside the lakeshore dock, with snowy ridges across blue water.', caption: 'Same checkpoint: dock, two boats and cottage dressing. Nic chose to hide static riders and retain the carts and camp gear.' },
@@ -697,8 +702,9 @@ export const places: Place[] = [
     ],
     body: "A cliff path climbs from a lakeshore dock through stone switchbacks to a refuge above blue water. A dead pine and wind chimes mark the upper stair. Snowy ranges and an open arch stand across the lake.",
     development: {
-      status: "7 December route, farm and roadside stops, revised distance and dressed final climb packaged internally. Sealed review and clean offscreen packaged launch; GPU captures and 43 crossing checks in the matching private clone. Built and packaged; not accepted until Nic has played it. Continuous human journey, companion travel and performance remain open. Demo 0.1.0 is unchanged.",
+      status: "17 December r12 Development package carries grounded High Pass terrain and wider switchbacks. Built and packaged; not accepted until Nic has played it. Continuous human travel, final painting match and full-route performance remain open. Available in Development preview 0.2.0; Demo 0.1.0 remains separately available.",
       notes: [
+        '17 December r12 adds sculpted mountain ground beneath the S3 climb and eastern lake cove, shape-following collision on five road/ground meshes, removal of 449 narrow invisible barriers, 122 ramps widened to 8–9 metres and four hidden plain floor slabs retaining collision. The packaged launch passes separately from these editor-game frames. It logs an SM6-to-SM5 fallback, an audio sample-rate warning and shader-preload waits. These fixed views do not prove a continuous journey. The far bay water still has a visible straight outer edge. Nic’s playtest, final art and full-route performance remain open.',
         "11 December overnight package adds the painted sky, distant ridges, more roadside structures and fourteen travelers across fifty-two G1 and southwest tiles. All fifteen required Areas arrivals pass live checks; the legacy Opening Desert arrival remains the sole failure among thirty-six. Sealed review and clean audio-enabled packaged launch pass. Continuous travel, person grounding, outer barrier behavior and full-route performance remain open. Built and packaged; not accepted until Nic has played it. Demo 0.1.0 unchanged.",
         "7 December: Havenwood-r5-g1-final-approach-20261207 combines the complete ground and stop pack, reviewer-approved final distant painting match, dressed lakeshore and stair, and Nic’s hide-riders and subtle doorway-lantern decisions. Sealed combined receipt accepts readiness for Nic’s playtest. Clean offscreen packaged smoke; fixed GPU views and 43/43 reached and physically crossed targets in the exact compiled/imported private clone. Interim distance superseded in this build; zero shader/fatal/missing-asset/tree-material warnings in recorded runs. Full human walk, companion travel, near-wall camera feel, Silas greeting and altar detail still need Nic’s interactive check. Fresh performance unmeasured; separate movement work unpromoted. Demo 0.1.0 unchanged.",
         "6 December: Havenwood-r5-g1-20261206 combines G1 r7 ground, interim massif/arch, automatic near-wall camera correction, revised Silas greeting and altar-only chapel detail. Sealed combined review accepts readiness for Nic’s playtest. Cook has zero shader failures; packaged offscreen smoke loads cleanly. Matching private-clone GPU views and 28 physical crossings pass without blocks/falls; 27 exact arrival markers fire, with the Cove crossing missing its height band while physically crossing. No continuous human walk, complete companion travel or new performance result. Minor lakeshore corner sliver and older non-G1 tree warnings remain. Movement changes remain unpromoted; public Demo 0.1.0 unchanged.",
