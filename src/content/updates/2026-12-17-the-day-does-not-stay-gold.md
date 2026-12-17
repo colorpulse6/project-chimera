@@ -23,8 +23,16 @@ The veranda’s valley stair extends to twenty-four steps, with embedded ramps o
 
 **Built and packaged; not accepted until Nic has played it.** Nic tested r13 before directing the r14 follow-up; no final acceptance verdict is recorded here.
 
-Both retained executables match their checkpoint receipts. r13’s packaged launch exits cleanly. r14’s first visual attempt failed and was restored; its next checkpoint has a startup crash followed by a clean packaged launch on retry. Both successful launches load sixty-one regions and thirty audio clips. The pictures here are editor-game captures; packaged launch checks were separate. The launch logs also retain a fallback to SM5 rendering and an audio-device sample-rate warning. No new full-route performance result is recorded.
+The r13 and r14b executables matched their checkpoint receipts when first recorded. r13’s packaged launch exits cleanly. r14’s first visual attempt failed and was restored; its next checkpoint has a startup crash followed by a clean packaged launch on retry. Both successful launches load sixty-one regions and thirty audio clips. The pictures here are editor-game captures; packaged launch checks were separate. The launch logs also retain a fallback to SM5 rendering and an audio-device sample-rate warning. No new full-route performance result is recorded.
 
-A later r14c revision has pictures but no completed package-and-launch receipt at this check. It stays off the record. Systems owns its remaining build and clean launch checks. Nic owns ordinary walking, companion travel, weather and lighting judgment, and final painting acceptance.
+Later on 17 December, r14c completed its package and clean launch check. Its retained executable matches the receipt. This supersedes the earlier hold on that revision; it does not erase r14b’s crash history.
+
+![Long pale rain streaks fall across the veranda balustrade, with Aethelburg and dark mountain slopes beyond.](../../assets/media/weather-dec17-r14c-rain.jpg)
+
+The new fixed view shows rain across the veranda. A second view places Kai at the trail arch beside the coastal road. These are r14c editor-game captures made before packaging; the packaged launch was checked separately. Neither still picture proves rain movement, thunder sound or an uninterrupted walk.
+
+![Kai stands at the limestone trail arch beside blue water, with a steep pale viaduct crossing behind it.](../../assets/media/weather-dec17-r14c-entry.jpg)
+
+The road is still steep and bare in these views, and the night board still leaves the lanterns dim. Systems owns further lighting and road work. Nic owns ordinary walking, companion travel, weather and lighting judgment, and final painting acceptance. **Built and packaged; not accepted until Nic has played it.**
 
 [Chimera Preview 0.2.0](/download/) remains the signed and notarized **r12 Development preview**. These internal weather and road changes are not in that download. Demo 0.1.0 remains available separately.

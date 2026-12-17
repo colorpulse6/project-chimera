@@ -1,7 +1,7 @@
 {
-  "posted_through": "2026-12-17T14:43:04.337+01:00",
-  "roadmap_note": "Internal r13 day/night and weather; retained r14b rain, thunder, veranda stair and coastal viaduct. Public preview remains r12; play, art and performance acceptance open.",
-  "note": "r13 and r14b RESULT promotion-and-visual PASS; both executable hashes verified. r14a failed/restored; r14b startup crash then clean retry. Three inspected hash-pinned editor-game frames. r14c incomplete and held. Cursor is r14b manifest capture timestamp. No public game release or final acceptance claimed.",
+  "posted_through": "2026-12-17T15:18:00+01:00",
+  "roadmap_note": "Internal r13 day/night and weather; r14c rain and coastal-road follow-up now packaged with a clean launch. Public preview remains r12; play, art and performance acceptance open.",
+  "note": "r14c RESULT promotion-and-visual PASS, retained executable SHA-256 verified, strict signature PASS and clean first-attempt packaged launch through 14:18:08 UTC. Two inspected hash-pinned editor-game frames added to existing weather post. Earlier r14a failure/restore and r14b crash/retry remain recorded. Cursor follows COMMON 17 Dec 15:18 CET section. No public game release or final acceptance claimed.",
   "log": [
     {
       "date": "2026-10-24",
@@ -261,7 +261,7 @@
     {
       "date": "2026-12-17",
       "slug": "2026-12-17-the-day-does-not-stay-gold",
-      "covers": "r13 painted day/night and regional weather, retained r14b rain/thunder, veranda stairs and coastal viaduct; clean launches with r14 retry/crash explicit. Later r14c held; public preview remains r12."
+      "covers": "r13 painted day/night and regional weather, r14b rain/thunder, veranda stairs and coastal viaduct; earlier r14 retry/crash explicit. Same-day r14c addendum: completed package, matching executable, clean launch, two editor-game rain/entry views. Public preview remains r12; play, art and performance open."
     }
   ]
 }

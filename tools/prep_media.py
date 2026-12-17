@@ -1259,6 +1259,35 @@ def weather_dec17():
         save(img, name)
 
 
+def weather_followup_dec17():
+    """Two inspected editor-game frames; r14c package/launch checked separately."""
+    import hashlib
+    import json
+    run = Path('/Volumes/Agent Workspace/Chimera/evidence/round6/r14-morrowind-rain-road-20261217/run-r14c')
+    def pinned(path, digest):
+        data = path.read_bytes()
+        if hashlib.sha256(data).hexdigest() != digest:
+            raise ValueError(f'Checkpoint input changed: {path.name}')
+        return data
+    receipt = json.loads(pinned(run / 'RESULT.json', '19e194eb7f70c17a63d3055369748623094de946e28ec4181d0f83e96267ed72'))
+    assert receipt['status'] == 'R6_MORROWIND_RAIN_ROAD_R14C_PROMOTION_AND_VISUAL_PASS'
+    assert receipt['codesign_strict'] == 'PASS' and receipt['original_user_equal'] is True
+    manifest = json.loads(pinned(run / 'shots-r14c/manifest.json', '4ba13d74100f52e1a4021c0f9c5f72abdc89d1b875b5a06097daa17b3bd48f92'))
+    assert manifest['complete'] and len(manifest['shots']) == 6
+    for index, digest, name in [
+        (0, '8da903cc98ce00ca3d690281188126f1e9a0c11a009af2c4a865dd4455d7ee9b', 'weather-dec17-r14c-rain'),
+        (3, 'a93312b2bf2e7b84e1b6d850449c4f31f87cf5815663975dae4619145d8cbbcb', 'weather-dec17-r14c-entry'),
+    ]:
+        frame = Path(manifest['shots'][index]['file'])
+        pinned(frame, digest)
+        img = Image.open(frame)
+        assert img.size == (1280, 720)
+        save(img, name)
+
+
+if '--weather-followup-dec17' in sys.argv:
+    weather_followup_dec17()
+    sys.exit(0)
 if '--weather-dec17' in sys.argv:
     weather_dec17()
     sys.exit(0)

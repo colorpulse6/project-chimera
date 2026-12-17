@@ -1,3 +1,5 @@
+import weatherR14cRain from '../assets/media/weather-dec17-r14c-rain.jpg';
+import weatherR14cEntry from '../assets/media/weather-dec17-r14c-entry.jpg';
 import weatherSunset from '../assets/media/weather-dec17-sunset.jpg';
 import r12Gate from '../assets/media/r12-dec17-gate.jpg';
 import r12Camp from '../assets/media/r12-dec17-camp.jpg';
@@ -186,6 +188,8 @@ export const places: Place[] = [
     image: r12Camp,
     imageAlt: 'A limestone gatehouse and stairs above a flagstone caravan yard with cargo and a covered wagon.',
     frames: [
+      { src: weatherR14cRain, alt: 'Pale rain streaks fall across the veranda toward Aethelburg.', caption: '17 December r14c internal editor-game view. Package and clean launch pass separately. Rain movement, sound and Nic’s acceptance remain open; public preview remains r12.' },
+      { src: weatherR14cEntry, alt: 'Kai faces the limestone trail arch with a steep coastal viaduct behind it.', caption: '17 December r14c internal editor-game view. Steep, bare road geometry remains visible; this does not prove a continuous walk or final painting match.' },
       { src: weatherSunset, alt: 'Amber sunset lights the veranda above Aethelburg.', caption: '17 December r13 internal editor-game checkpoint. Day/night and weather packaged; public preview remains r12. Final lighting and play acceptance remain open.' },
       { src: r12Gate, alt: 'Kai stands beneath the new Havenwood trail arch above blue water.', caption: '17 December r12 editor-game checkpoint. Two-way gate and caravan camp packaged; Nic’s playtest and final painting match remain open. Available in Development preview 0.2.0.' },
       { src: verandaDec14Valley, alt: 'Kai looks through the veranda arch toward Aethelburg’s walls and spire.', caption: '14 December r11 editor-game visual checkpoint. Packaged launch passes separately; Nic’s walk and final painting match remain open. Demo 0.1.0 unchanged.' },
@@ -194,7 +198,7 @@ export const places: Place[] = [
     development: {
       status: '17 December r12 Development package adds the two-way Havenwood gate and caravan camp. Built and packaged; not accepted until Nic has played it. Available in Development preview 0.2.0; Demo 0.1.0 remains separately available.',
       notes: [
-        '17 December internal r13 adds a twenty-four-minute day and regional weather. Retained r14b adds rain geometry, thunder, longer veranda stairs and a coastal viaduct. Its launch passes on retry after a startup crash. Fixed editor-game views leave dim lanterns and rough road geometry visible; continuous walking, companion travel, final art and performance remain open. Later r14c has no completed package receipt at this check. Public preview 0.2.0 stays at r12.',
+        '17 December internal r13 adds a twenty-four-minute day and regional weather. The earlier r14b adds rain geometry, thunder, longer veranda stairs and a coastal viaduct. Its launch passes on retry after a startup crash. Fixed editor-game views leave dim lanterns and rough road geometry visible; continuous walking, companion travel, final art and performance remain open. The later r14c package has a matching executable and clean launch on its first recorded attempt; its new fixed views show rain and the road entry. This clears the package hold, not the remaining play or art checks. Public preview 0.2.0 stays at r12.',
         '17 December r12 adds a two-way gate from western Havenwood Hill Village, a sculpted caravan yard and Harbour travel-menu wiring for Old Reed, Sal and Sel. Clean packaged launch and fixed editor-game visual checks pass. These are editor-game frames, not packaged-app captures; the packaged launch was checked separately. It logs an SM6-to-SM5 fallback, an audio sample-rate warning and shader-preload waits. Both gate directions, every travel destination, companion travel and performance still need ordinary play. The 0.2.0 installer is signed and notarized; the re-signed app has not had a native runtime launch test.',
         'The retained r11 launch loads the veranda mesh, sixty-one regions and thirty sound clips without missing assets. Six residents offer in-world ferry or caravan travel, with a blackout fade and companion rejoin. The launch check does not prove every destination, both veranda stairs or a continuous journey with Rex. These are editor-game frames from the r11 visual checkpoint, not packaged-app captures. Final painting match and full-route performance remain open.',
       ],
