@@ -1,7 +1,7 @@
 {
-  "posted_through": "2026-12-17T15:18:00+01:00",
-  "roadmap_note": "Internal r13 day/night and weather; r14c rain and coastal-road follow-up now packaged with a clean launch. Public preview remains r12; play, art and performance acceptance open.",
-  "note": "r14c RESULT promotion-and-visual PASS, retained executable SHA-256 verified, strict signature PASS and clean first-attempt packaged launch through 14:18:08 UTC. Two inspected hash-pinned editor-game frames added to existing weather post. Earlier r14a failure/restore and r14b crash/retry remain recorded. Cursor follows COMMON 17 Dec 15:18 CET section. No public game release or final acceptance claimed.",
+  "posted_through": "2026-12-17T22:42:00+01:00",
+  "roadmap_note": "Internal r15/r16 rest, pickups, barter, patrols and population packaged with clean launches. Public preview remains r12; play, art and performance acceptance open.",
+  "note": "COMMON 17 Dec 19:50 and 22:42 CET checkpoints; pinned r15d/r16a receipts and manifests, matching retained executable hashes and first-attempt clean launch logs. Four inspected editor-game frames. Dark night windows and diagonal lake edge remain open; poor r16 cameras and unbuilt canal-quarter concepts held. No public game release or final acceptance claimed.",
   "log": [
     {
       "date": "2026-10-24",
@@ -262,6 +262,11 @@
       "date": "2026-12-17",
       "slug": "2026-12-17-the-day-does-not-stay-gold",
       "covers": "r13 painted day/night and regional weather, r14b rain/thunder, veranda stairs and coastal viaduct; earlier r14 retry/crash explicit. Same-day r14c addendum: completed package, matching executable, clean launch, two editor-game rain/entry views. Public preview remains r12; play, art and performance open."
+    },
+    {
+      "date": "2026-12-18",
+      "slug": "2026-12-18-a-place-to-rest-a-little-to-carry",
+      "covers": "r15/r16 internal rest, supplies, barter, patrols and resident checkpoints; clean launches and fixed editor-game views. Night windows and lake edge visibly unfinished; interactive acceptance, full-route performance and public preview update remain open."
     }
   ]
 }

@@ -1285,6 +1285,50 @@ def weather_followup_dec17():
         save(img, name)
 
 
+def rest_and_roads_dec18():
+    """Inspected editor-game views; r15d/r16a packages launched separately."""
+    import hashlib
+    import json
+    base = Path('/Volumes/Agent Workspace/Chimera/evidence/round6')
+    runs = {
+        'r15': ('r15-world-pop-20261217/run-r15d', 'shots-r15d',
+                'ee0620d5208c60ed0e0a6de58087c02b1bc97140aef24b8dbc1125c9b40831bd',
+                'ed03adc23481e68f9515067ecea9ccc3017c36227cc711c692afd9b723d98776'),
+        'r16': ('r16-world-polish-20261217/run-r16a', 'shots-r16',
+                '13c133693307661c0e38646e2fbbfb40e0b083e6fbca07c5a51ae2ab6ce1bca9',
+                'b4641fd74dcccfe30a4637ae7c7f5223963ae693e83839feeb6f2e753225e193'),
+    }
+    def pinned(path, digest):
+        data = path.read_bytes()
+        if hashlib.sha256(data).hexdigest() != digest:
+            raise ValueError(f'Checkpoint input changed: {path.name}')
+        return data
+    for key, index, digest, name in [
+        ('r15', 5, '6968ddd58dbaa532f28dc7bdd7d42b41cd3a072b40b38d9e281493413386d373', 'rest-dec18-veranda'),
+        ('r16', 4, '798c9faa90db2247112db834913625624806127993e2eab9d72f4ab2efe5f09c', 'rest-dec18-merchant'),
+        ('r16', 0, 'c9dfaefffdc2791938d96d678d55887ece1b868a6857610edb64c57dfc91caa3', 'rest-dec18-night'),
+        ('r16', 2, '72b8b210b46aa98a598109ec28010d4a7b0c3e9be6b26946908212e7c1367b9e', 'rest-dec18-lake'),
+    ]:
+        folder, shots, receipt_pin, manifest_pin = runs[key]
+        run = base / folder
+        receipt = json.loads(pinned(run / 'RESULT.json', receipt_pin))
+        assert receipt['status'] == ('R6_WORLD_POP_R15D_PASS' if key == 'r15' else 'R6_WORLD_POLISH_R16_PASS')
+        assert receipt['codesign_strict'] == 'PASS' and receipt['original_user_equal'] is True
+        assert all(step['returncode'] == 0 for step in receipt['steps'])
+        assert any('packaged-smoke' in step['step'] for step in receipt['steps'])
+        manifest = json.loads(pinned(run / shots / 'manifest.json', manifest_pin))
+        assert manifest['complete'] and len(manifest['shots']) == 6
+        frame = Path(manifest['shots'][index]['file'])
+        pinned(frame, digest)
+        img = Image.open(frame)
+        assert img.size == (1280, 720)
+        save(img, name)
+
+
+if '--rest-and-roads-dec18' in sys.argv:
+    rest_and_roads_dec18()
+    sys.exit(0)
+
 if '--weather-followup-dec17' in sys.argv:
     weather_followup_dec17()
     sys.exit(0)

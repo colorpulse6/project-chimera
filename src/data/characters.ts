@@ -90,14 +90,16 @@ export const kai: Character = {
     '8 December: revised movement is packaged in the private Act I integration checkpoint. Flat walking and turning and steep-switchback planted-foot comparisons passed in the compiled private clone. Later stair cameras were partly hidden by the bank. These checks do not establish movement feel, camera clearance, full companion travel or Nic’s acceptance. Demo 0.1.0 is unchanged.',
     '10 December: an elevated three-quarter battle camera, attack and victory cuts, impact shake and defender recoil are packaged internally. Source and clean-launch review pass; actual fight framing, camera collision, recoil and command display feel await Nic’s playtest. Built and packaged; not accepted until Nic has played it. Demo 0.1.0 is unchanged.',
     '14 December: internal r11 widens the battle camera and scales the command display against both window dimensions. Rex’s formation placement checks terrain and clear paths. Fixed editor-game views and a separate packaged launch pass; battle feel, broad camera clearance and travel with Rex await Nic’s playtest. Demo 0.1.0 unchanged.',
+    '17 December internal r15/r16 packages add six rest spots, pickups and city barter for Battle Tonics. Launch checks pass; ordinary rest, collection, trades, saving and fight balance await Nic’s playtest. Public preview 0.2.0 stays at r12.',
     'At rest he is whole. The brief says the drawing of him sometimes fails; that part is designed but not yet in the game.',
   ],
   extra: { src: kaiWalk, caption: 'The walk, eight frames 0.43 seconds apart, from the batch 9 build of 25 October. Before the second pass of 26 October.' },
 };
 
 // Nic kept par7’s two repositioned settlement placeholders; par13 retains all five placeholders in the settlement now named Keepers’ Cove.
-// They reuse an existing body and idle; no new drawing, portrait or settled
-// dialogue to list.
+// Internal r16 replaces the Cove stand-in labels with plain role titles and
+// adds Refuge Keeper and Lakeshore Watcher ambient travelers in High Pass.
+// No new drawing, portrait or sourced dialogue set is supplied for character cards.
 export const townsfolk: Character[] = [
   {
     slug: 'well-woman',
