@@ -1,20 +1,69 @@
 {
   "id": "white-lamps",
-  "name": "The White Lamps",
-  "continent": "Aethelgard",
-  "status": "idea",
-  "basis": "proposal",
-  "act": "Act II",
+  "name": "North-east continent (name TBD)",
+  "continent": "North-east continent (name TBD)",
+  "status": "unbuilt",
+  "basis": "canon",
+  "act": "Act III/IV",
   "weather": [
-    "Snow"
+    "Low mist"
   ],
-  "blurb": "The unnamed mountain settlements on the Spine whose amber glow is seen from the Archive Forest.",
+  "blurb": "An unnamed late-game gateway continent, home to The White Lamps: tall, slender chalk-white celestial beings. The System’s clean room and transit sanctuary has vast matte-white halls, terraces over still water, low floor mist and a pristine, clinical calm.",
   "map": {
     "x": 1339,
     "y": 98
   },
   "label": "b",
   "showFromZoom": 1,
-  "art": [],
-  "note": "The name and placement are proposals; no detailed concept painting has been found."
+  "art": [
+    {
+      "src": "/media/world-map/art/WLC-V01-distance-2bf795fffa.webp",
+      "thumbnail": "/media/world-map/art/WLC-V01-distance-2bf795fffa-thumb.webp",
+      "width": 1664,
+      "height": 936,
+      "sourceWidth": 1664,
+      "sourceHeight": 936,
+      "sha256": "2bf795fffaaffa4c007792e6e725d90dc4236b88898865d8d5ce5ffa6eac1239",
+      "kind": "concept",
+      "caption": "North-east gateway continent, distance over still water; concept, name TBD",
+      "approved": true
+    },
+    {
+      "src": "/media/world-map/art/WLC-V02-white-hall-74346fdc93.webp",
+      "thumbnail": "/media/world-map/art/WLC-V02-white-hall-74346fdc93-thumb.webp",
+      "width": 1664,
+      "height": 936,
+      "sourceWidth": 1664,
+      "sourceHeight": 936,
+      "sha256": "74346fdc93574f10985969012f88bf14a5c39a3e78df2cf74b99e9668f7761f5",
+      "kind": "concept",
+      "caption": "White hall with Kai and the White Lamps; concept",
+      "approved": true
+    },
+    {
+      "src": "/media/world-map/art/WLC-V03-white-lamps-residents-71df847163.webp",
+      "thumbnail": "/media/world-map/art/WLC-V03-white-lamps-residents-71df847163-thumb.webp",
+      "width": 1664,
+      "height": 936,
+      "sourceWidth": 1664,
+      "sourceHeight": 936,
+      "sha256": "71df8471638a2074e764569bfdc17200ffa7bb279e804d46dce8deff8c5a43e0",
+      "kind": "concept",
+      "caption": "The White Lamps, tall celestial inhabitants; concept",
+      "approved": true
+    },
+    {
+      "src": "/media/world-map/art/WLC-V04-gateway-chamber-b56f587ac8.webp",
+      "thumbnail": "/media/world-map/art/WLC-V04-gateway-chamber-b56f587ac8-thumb.webp",
+      "width": 1664,
+      "height": 936,
+      "sourceWidth": 1664,
+      "sourceHeight": 936,
+      "sha256": "b56f587ac82055cb0302c4cb7710f6a9e8fc9d3b584fa42814de9c027c31346a",
+      "kind": "concept",
+      "caption": "Gateway chamber above the low floor mist; concept",
+      "approved": true
+    }
+  ],
+  "note": "Canon concept locked, 18 December 2026. Concept art; no in-game area built yet. The v3 map still paints this island as golden mountains; a repaint is undecided. The continent’s name and its relation to the Archive Forest sightline remain open."
 }

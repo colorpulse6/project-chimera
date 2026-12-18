@@ -9,7 +9,7 @@
     "Temperate",
     "Coast"
   ],
-  "blurb": "The ridge-foot cove settlement that prepared for Kai for generations: a jetty, terraced houses, a hall and a loom.",
+  "blurb": "The ridge-foot cove settlement that prepared for Kai for generations. Curved kiln and bell-jar listening towers stand beneath a stringed listening-ring and sundial blade, beside tidal tally-posts and empty cloaks hung on spars. Residents in folded pale-linen headwear wait at a steaming untouched table beside child and adult stone waiting chairs. Graduated dress forms hold clothes tailored ahead for Kai; in the bone-white honeycomb prophecy dome, four-colour household cords pull a plumb-bob off-centre.",
   "map": {
     "x": 776,
     "y": 766
@@ -17,6 +17,54 @@
   "label": "b",
   "showFromZoom": 1,
   "art": [
+    {
+      "src": "/media/world-map/art/WS3-V01-distance-32664b6fd0.webp",
+      "thumbnail": "/media/world-map/art/WS3-V01-distance-32664b6fd0-thumb.webp",
+      "width": 1664,
+      "height": 936,
+      "sourceWidth": 1664,
+      "sourceHeight": 936,
+      "sha256": "32664b6fd0f6c2c55fd0dda05a706c161d11485232cc9aa0ecd464d202860fdb",
+      "kind": "concept",
+      "caption": "Keepers’ Cove v3, listening towers and stringed ring across the causeway; locked concept hero",
+      "approved": true
+    },
+    {
+      "src": "/media/world-map/art/WS3-V02-square-from-gate-2f58554b4c.webp",
+      "thumbnail": "/media/world-map/art/WS3-V02-square-from-gate-2f58554b4c-thumb.webp",
+      "width": 1664,
+      "height": 936,
+      "sourceWidth": 1664,
+      "sourceHeight": 936,
+      "sha256": "2f58554b4c1dadd1c34f9ebe915ee8417675f3c3e1bd93f9b6027df7cc52f391",
+      "kind": "concept",
+      "caption": "Keepers’ Cove v3, linen headwear, steaming table and child/adult waiting chairs; locked square concept",
+      "approved": true
+    },
+    {
+      "src": "/media/world-map/art/WS3-V03-tailored-clothes-ee49679c51.webp",
+      "thumbnail": "/media/world-map/art/WS3-V03-tailored-clothes-ee49679c51-thumb.webp",
+      "width": 1664,
+      "height": 936,
+      "sourceWidth": 1664,
+      "sourceHeight": 936,
+      "sha256": "ee49679c51f233a6b166ea40de51ff0d599327e5c2ab37483bfc3a70ae82933e",
+      "kind": "concept",
+      "caption": "Keepers’ Cove v3, graduated dress forms tailored ahead for Kai; locked tailor-tower concept",
+      "approved": true
+    },
+    {
+      "src": "/media/world-map/art/WS3-V04-scriptures-and-keepers-029da8a03d.webp",
+      "thumbnail": "/media/world-map/art/WS3-V04-scriptures-and-keepers-029da8a03d-thumb.webp",
+      "width": 1664,
+      "height": 936,
+      "sourceWidth": 1664,
+      "sourceHeight": 936,
+      "sha256": "029da8a03d928b799be166b24846a21474c23e08bcf5f83c4092994915a108a8",
+      "kind": "concept",
+      "caption": "Keepers’ Cove v3, honeycomb prophecy dome and four-colour cords pulling a plumb-bob off-centre; locked hall concept",
+      "approved": true
+    },
     {
       "src": "/media/world-map/art/WS-A1-causeway-af0bed4a92.webp",
       "thumbnail": "/media/world-map/art/WS-A1-causeway-af0bed4a92-thumb.webp",
@@ -26,7 +74,7 @@
       "sourceHeight": 941,
       "sha256": "af0bed4a9226a590a09c76419962205988bbf00ab24cb65cd1ea08eb62f5cf1d",
       "kind": "concept",
-      "caption": "WS-A1-causeway; 8 Dec concept candidate, not canon acceptance",
+      "caption": "Earlier history: WS-A1-causeway; 8 Dec 2026 causeway study, predating the locked v3 design",
       "approved": true
     },
     {
@@ -38,7 +86,7 @@
       "sourceHeight": 941,
       "sha256": "a1730c47a049fbf8f8953d7a04353c1c45d461caa5cb48c5bf8a10e2359bc391",
       "kind": "concept",
-      "caption": "WS-A2-causeway; 8 Dec concept candidate, not canon acceptance",
+      "caption": "Earlier history: WS-A2-causeway; 8 Dec 2026 causeway study, predating the locked v3 design",
       "approved": true
     },
     {
@@ -50,7 +98,7 @@
       "sourceHeight": 941,
       "sha256": "05cb83b2268095ddf30f5608bc7030fea2e9077071e6d0c7bbd908e74b2437dd",
       "kind": "concept",
-      "caption": "WS-A3-causeway-wide; 8 Dec concept candidate, not canon acceptance",
+      "caption": "Earlier history: WS-A3-causeway-wide; 8 Dec 2026 causeway study, predating the locked v3 design",
       "approved": true
     },
     {
@@ -77,5 +125,7 @@
       "caption": "Laundry beside a cottage door; internal build",
       "approved": true
     }
-  ]
+  ],
+  "conceptNote": "V3 art locked by Nic, 18 Dec 2026. In-game: earlier checkpoints; v3 rebuild pending.",
+  "note": "The three WS-A causeway studies are earlier history from 8 Dec 2026, separate from the superseded 18 December v1/v2 sets. The four v3 paintings are the current concept direction."
 }

@@ -77,6 +77,28 @@ for (const [id, pos] of Object.entries(expected)) {
       }
   }
 }
+const lamps = records.find((r) => r.id === "white-lamps");
+assert.equal(lamps.name, "North-east continent (name TBD)");
+assert.equal(lamps.continent, "North-east continent (name TBD)");
+assert.equal(lamps.act, "Act III/IV");
+assert.ok(!lamps.weather.includes("Snow"));
+assert.match(lamps.blurb, /home to The White Lamps/);
+assert.equal(lamps.art.length, 4);
+assert.match(lamps.art[0].src, /WLC-V01-distance/);
+for (const id of ["white-lamps", "sylvandell", "krystallos"]) {
+  const region = records.find((r) => r.id === id);
+  assert.equal(region.basis, "canon");
+  assert.equal(region.status, "unbuilt");
+  assert.ok(region.art.every((a) => a.kind === "concept"));
+  assert.ok(!region.art.some((a) => /four-regions|SY2-V04|\/WL-V/.test(a.src)));
+  if (id !== "white-lamps") {
+    assert.equal(region.art.length, 6);
+    assert.match(region.art[0].src, /SY2-V01-distance/);
+    assert.equal(region.art.filter((a) => /CRITA-/.test(a.src)).length, 3);
+    assert.match(region.blurb, /Moss-Hump citizens/);
+    assert.ok(!region.note.includes("2025"));
+  }
+}
 const kesler = records.find((r) => r.id === "kesler-pi");
 assert.match(kesler.art[0].src, /A12-city-exterior/);
 assert.equal(kesler.art.find((a) => a.kind === "in-game").sourceWidth, 1280);

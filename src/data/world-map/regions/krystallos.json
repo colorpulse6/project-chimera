@@ -3,13 +3,13 @@
   "name": "Krystallos",
   "continent": "Sylvandell",
   "status": "unbuilt",
-  "basis": "proposal",
+  "basis": "canon",
   "act": "Act III",
   "weather": [
     "Tropical rain",
-    "Mist"
+    "Humid mist"
   ],
-  "blurb": "The secluded crystal city hidden in Sylvandell’s crystal network, whose people depend on that ancient infrastructure.",
+  "blurb": "Scattered tiny reed huts beneath giant roots in Sylvandell’s humid, hyper-tropical biosphere. Round mossy-green Moss-Hump citizens have dangling arms, crystal buds and simple matte-cream Havenwood faces. Their warm-lit homes cluster around humming pale-cyan mineral spires, beside robot gardeners trapped in broken watering loops.",
   "map": {
     "x": 368,
     "y": 1062
@@ -18,17 +18,77 @@
   "showFromZoom": 1,
   "art": [
     {
-      "src": "/media/world-map/art/four-regions-sylvandell-krystallos-34e774932d.webp",
-      "thumbnail": "/media/world-map/art/four-regions-sylvandell-krystallos-34e774932d-thumb.webp",
-      "width": 755,
-      "height": 446,
-      "sourceWidth": 755,
-      "sourceHeight": 446,
-      "sha256": "34e774932db25a05d53251c606830e8d9f1fb914812fa0ecc33f428b29a37d67",
+      "src": "/media/world-map/art/SY2-V01-distance-de1332942e.webp",
+      "thumbnail": "/media/world-map/art/SY2-V01-distance-de1332942e-thumb.webp",
+      "width": 1664,
+      "height": 936,
+      "sourceWidth": 1664,
+      "sourceHeight": 936,
+      "sha256": "de1332942e9b01e1b424b6d7ada7efea270c5859b72d69f3773ed6afc9f78ecb",
       "kind": "concept",
-      "caption": "Early four-regions panel: Sylvandell / Krystallos; no separate Krystallos painting found",
+      "caption": "Sylvandell, overrun biosphere seen from the sea; environment concept",
+      "approved": true
+    },
+    {
+      "src": "/media/world-map/art/SY2-V02-overgrown-corridor-6aea86d3a0.webp",
+      "thumbnail": "/media/world-map/art/SY2-V02-overgrown-corridor-6aea86d3a0-thumb.webp",
+      "width": 1664,
+      "height": 936,
+      "sourceWidth": 1664,
+      "sourceHeight": 936,
+      "sha256": "6aea86d3a0c6d9b6a93193bdea18cc0a40d1944f4162c0345af9f517e757f2a4",
+      "kind": "concept",
+      "caption": "Overgrown conservatory corridor and robot gardener; environment concept",
+      "approved": true
+    },
+    {
+      "src": "/media/world-map/art/SY2-V03-krystallos-huts-f4cec41314.webp",
+      "thumbnail": "/media/world-map/art/SY2-V03-krystallos-huts-f4cec41314-thumb.webp",
+      "width": 1664,
+      "height": 936,
+      "sourceWidth": 1664,
+      "sourceHeight": 936,
+      "sha256": "f4cec413143771ae6e18983347dbe038387a76c10b4a9e07ac931227d63e51a0",
+      "kind": "concept",
+      "caption": "Krystallos, tiny reed huts and pale-cyan mineral spires; environment concept",
+      "approved": true
+    },
+    {
+      "src": "/media/world-map/art/CRITA-03-hut-vignette-2d89d03abf.webp",
+      "thumbnail": "/media/world-map/art/CRITA-03-hut-vignette-2d89d03abf-thumb.webp",
+      "width": 1536,
+      "height": 1024,
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sha256": "2d89d03abf24a699f80cb51cd4778b536f190b0b38f8c76bf211451286637244",
+      "kind": "concept",
+      "caption": "Moss-Hump citizens around their reed huts, with a robot gardener; locked inhabitants design",
+      "approved": true
+    },
+    {
+      "src": "/media/world-map/art/CRITA-01-lineup-variations-8f21c9c7ab.webp",
+      "thumbnail": "/media/world-map/art/CRITA-01-lineup-variations-8f21c9c7ab-thumb.webp",
+      "width": 1536,
+      "height": 1024,
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sha256": "8f21c9c7abd62abd6cdb9e27955977a23e6a83ed80a0d1e5270c8f8e9f9ea938",
+      "kind": "concept",
+      "caption": "Moss-Hump citizen variations with Kai for scale; locked inhabitants design",
+      "approved": true
+    },
+    {
+      "src": "/media/world-map/art/CRITA-02-faces-closeup-c3e18969c7.webp",
+      "thumbnail": "/media/world-map/art/CRITA-02-faces-closeup-c3e18969c7-thumb.webp",
+      "width": 1536,
+      "height": 1024,
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sha256": "c3e18969c77263ef8c4b9bb6f94e1719acc3f45a1020d2421949d60b094bfe3b",
+      "kind": "concept",
+      "caption": "Moss-Hump citizens, matte-cream Havenwood face studies; locked inhabitants design",
       "approved": true
     }
   ],
-  "note": "From the 2025 drafts; not canon."
+  "note": "Canon concept and Moss-Hump inhabitants locked, 18 December 2026. Environment paintings are concepts; no in-game area built yet. Krystallos’s precise position within Sylvandell and Kai’s arrival remain open."
 }

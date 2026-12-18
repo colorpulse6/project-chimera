@@ -9,8 +9,12 @@ import { parseArgs } from "node:util";
 import sharp from "sharp";
 const site = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 const { values } = parseArgs({
-  options: { "evidence-dir": { type: "string" } },
+  options: {
+    "evidence-dir": { type: "string" },
+    regions: { type: "string" },
+  },
 });
+const selected = new Set((values.regions ?? "").split(",").filter(Boolean));
 if (
   !values["evidence-dir"]?.startsWith(
     "/Volumes/Agent Workspace/Chimera/evidence/",
@@ -38,72 +42,79 @@ const manifest = JSON.parse(
 const output = join(site, "public/media/world-map");
 await mkdir(join(output, "art"), { recursive: true });
 const digest = (bytes) => createHash("sha256").update(bytes).digest("hex");
-const master = await readFile(
-  join(roots[manifest.baseMap.root], manifest.baseMap.source),
-);
-const meta = await sharp(master).metadata();
-if (meta.width !== 4096 || meta.height !== 3072)
-  throw Error("Unexpected base map dimensions");
-await sharp(master)
-  .resize({ width: 1200 })
-  .webp({ quality: 79 })
-  .toFile(join(output, "world-v3-preview.webp"));
-await sharp(master)
-  .webp({ quality: 91 })
-  .toFile(join(output, "world-v3-full.webp"));
-const world = {
-  baseMap: {
-    preview: "/media/world-map/world-v3-preview.webp",
-    src: "/media/world-map/world-v3-full.webp",
-    size: [4096, 3072],
-    grid: [1600, 1200],
-    layout: "A",
-    approved: true,
-    approvedBy: "Nic, 17 Dec 2026, 19:27 CET",
-    sha256: digest(master),
-  },
-  visibility: manifest.visibility,
-  regions: [],
-  approvalScope: manifest.approval,
-};
-// Preserve the approved list order, independently of filename/glob ordering.
-world.regions = [
-  "havenwood",
-  "lumina",
-  "spillway",
-  "cove",
-  "long-road",
-  "high-pass",
-  "desert",
-  "salt-road",
-  "kesler-pi",
-  "zephyr",
-  "aethelburg",
-  "osnis",
-  "white-lamps",
-  "hanging-sea",
-  "archive",
-  "shadow",
-  "colossus",
-  "hush",
-  "rustwater",
-  "neo-veridia",
-  "sylvandell",
-  "whisperwind",
-  "krystallos",
-  "shifting-wastes",
-];
+let world = JSON.parse(await readFile(join(site, "src/data/world-map/world.json"), "utf8"));
+// A region-only refresh never rewrites the base painting or unrelated records.
+if (!selected.size) {
+  const master = await readFile(
+    join(roots[manifest.baseMap.root], manifest.baseMap.source),
+  );
+  const meta = await sharp(master).metadata();
+  if (meta.width !== 4096 || meta.height !== 3072)
+    throw Error("Unexpected base map dimensions");
+  await sharp(master)
+    .resize({ width: 1200 })
+    .webp({ quality: 79 })
+    .toFile(join(output, "world-v3-preview.webp"));
+  await sharp(master)
+    .webp({ quality: 91 })
+    .toFile(join(output, "world-v3-full.webp"));
+  world = {
+    baseMap: {
+      preview: "/media/world-map/world-v3-preview.webp",
+      src: "/media/world-map/world-v3-full.webp",
+      size: [4096, 3072],
+      grid: [1600, 1200],
+      layout: "A",
+      approved: true,
+      approvedBy: "Nic, 17 Dec 2026, 19:27 CET",
+      sha256: digest(master),
+    },
+    visibility: manifest.visibility,
+    regions: [],
+    approvalScope: manifest.approval,
+  };
+  // Preserve the approved list order, independently of filename/glob ordering.
+  world.regions = [
+    "havenwood",
+    "lumina",
+    "spillway",
+    "cove",
+    "long-road",
+    "high-pass",
+    "desert",
+    "salt-road",
+    "kesler-pi",
+    "zephyr",
+    "aethelburg",
+    "osnis",
+    "white-lamps",
+    "hanging-sea",
+    "archive",
+    "shadow",
+    "colossus",
+    "hush",
+    "rustwater",
+    "neo-veridia",
+    "sylvandell",
+    "whisperwind",
+    "krystallos",
+    "shifting-wastes",
+  ];
+}
 const dataDir = join(site, "src/data/world-map");
 const records = new Map();
 for (const file of await readdir(join(dataDir, "regions"))) {
   if (!file.endsWith(".json")) continue;
   const r = JSON.parse(await readFile(join(dataDir, "regions", file), "utf8"));
+  if (selected.size && !selected.has(r.id)) continue;
   r.art = [];
   records.set(r.id, r);
 }
+for (const id of selected) if (!records.has(id)) throw Error("Unknown selected region: " + id);
 const copies = new Map();
 const audit = [];
 for (const art of manifest.art) {
+  if (selected.size && !selected.has(art.region)) continue;
   if (!records.has(art.region)) throw Error("Unknown region: " + art.region);
   const source = join(roots[art.root], art.source);
   const bytes = await readFile(source);
@@ -157,7 +168,7 @@ for (const record of records.values()) {
     JSON.stringify(record, null, 2) + "\n",
   );
 }
-await writeFile(
+if (!selected.size) await writeFile(
   join(dataDir, "world.json"),
   JSON.stringify(world, null, 2) + "\n",
 );
@@ -174,5 +185,5 @@ await writeFile(
   ) + "\n",
 );
 console.log(
-  `Prepared ${copies.size} unique images (${audit.length} region selections), two sizes each, plus the 4096px map and 1200px preview.`,
+  `Prepared ${copies.size} unique images (${audit.length} region selections), two sizes each.${selected.size ? " Base map left unchanged." : " Plus the 4096px map and 1200px preview."}`,
 );

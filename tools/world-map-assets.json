@@ -314,8 +314,40 @@
       "region": "cove",
       "kind": "concept",
       "root": "project",
+      "source": "fresh-game/concepts/2026-12-18-waiting-settlement-v3/candidates/WS3-V01-distance.png",
+      "caption": "Keepers’ Cove v3, listening towers and stringed ring across the causeway; locked concept hero",
+      "approved": true
+    },
+    {
+      "region": "cove",
+      "kind": "concept",
+      "root": "project",
+      "source": "fresh-game/concepts/2026-12-18-waiting-settlement-v3/candidates/WS3-V02-square-from-gate.png",
+      "caption": "Keepers’ Cove v3, linen headwear, steaming table and child/adult waiting chairs; locked square concept",
+      "approved": true
+    },
+    {
+      "region": "cove",
+      "kind": "concept",
+      "root": "project",
+      "source": "fresh-game/concepts/2026-12-18-waiting-settlement-v3/candidates/WS3-V03-tailored-clothes.png",
+      "caption": "Keepers’ Cove v3, graduated dress forms tailored ahead for Kai; locked tailor-tower concept",
+      "approved": true
+    },
+    {
+      "region": "cove",
+      "kind": "concept",
+      "root": "project",
+      "source": "fresh-game/concepts/2026-12-18-waiting-settlement-v3/candidates/WS3-V04-scriptures-and-keepers.png",
+      "caption": "Keepers’ Cove v3, honeycomb prophecy dome and four-colour cords pulling a plumb-bob off-centre; locked hall concept",
+      "approved": true
+    },
+    {
+      "region": "cove",
+      "kind": "concept",
+      "root": "project",
       "source": "fresh-game/concepts/2026-12-08-round-6-art/waiting-settlement/WS-A1-causeway.png",
-      "caption": "WS-A1-causeway; 8 Dec concept candidate, not canon acceptance",
+      "caption": "Earlier history: WS-A1-causeway; 8 Dec 2026 causeway study, predating the locked v3 design",
       "approved": true
     },
     {
@@ -323,7 +355,7 @@
       "kind": "concept",
       "root": "project",
       "source": "fresh-game/concepts/2026-12-08-round-6-art/waiting-settlement/WS-A2-causeway.png",
-      "caption": "WS-A2-causeway; 8 Dec concept candidate, not canon acceptance",
+      "caption": "Earlier history: WS-A2-causeway; 8 Dec 2026 causeway study, predating the locked v3 design",
       "approved": true
     },
     {
@@ -331,7 +363,7 @@
       "kind": "concept",
       "root": "project",
       "source": "fresh-game/concepts/2026-12-08-round-6-art/waiting-settlement/WS-A3-causeway-wide.png",
-      "caption": "WS-A3-causeway-wide; 8 Dec concept candidate, not canon acceptance",
+      "caption": "Earlier history: WS-A3-causeway-wide; 8 Dec 2026 causeway study, predating the locked v3 design",
       "approved": true
     },
     {
@@ -743,22 +775,6 @@
       "approved": true
     },
     {
-      "region": "sylvandell",
-      "kind": "concept",
-      "root": "drive",
-      "source": "four-regions/crops/four-regions-sylvandell-krystallos.png",
-      "caption": "Early four-regions panel: Sylvandell / Krystallos; shared concept",
-      "approved": true
-    },
-    {
-      "region": "krystallos",
-      "kind": "concept",
-      "root": "drive",
-      "source": "four-regions/crops/four-regions-sylvandell-krystallos.png",
-      "caption": "Early four-regions panel: Sylvandell / Krystallos; no separate Krystallos painting found",
-      "approved": true
-    },
-    {
       "region": "aethelburg",
       "kind": "concept",
       "root": "project",
@@ -1114,32 +1130,48 @@
       "region": "rustwater",
       "kind": "concept",
       "root": "project",
-      "source": "studies/painted-slice/world-design/settlements/2026-10-25-pass-01/rustwater-fishery.png",
-      "caption": "Rustwater Fishery, 25 Oct draft concept",
+      "source": "fresh-game/concepts/2026-12-18-ferrus-magna-v2/candidates/FM2-V03-rustwater-cliffs.png",
+      "caption": "Rustwater Fishery, steaming basalt cliffs and glowing pale-cyan Spark Crabs; locked concept painting",
+      "approved": true
+    },
+    {
+      "region": "rustwater",
+      "kind": "concept",
+      "root": "project",
+      "source": "fresh-game/concepts/2026-12-18-ferrus-magna-v2/candidates/FM2-V01-distance.png",
+      "caption": "Ferrus Magna, two lava-veined basalt islands across the Iron Maelstrom beneath silent bone-grey power rings; locked continent concept",
+      "approved": true
+    },
+    {
+      "region": "rustwater",
+      "kind": "concept",
+      "root": "project",
+      "source": "fresh-game/concepts/2026-12-18-ferrus-magna-v2/candidates/FM2-V04-citizens-and-sweep.png",
+      "caption": "Havenwood-faced engineers and scavengers above a lava channel as a silent System Correction sweep crosses the power rings; locked inhabitants concept",
       "approved": true
     },
     {
       "region": "neo-veridia",
       "kind": "concept",
       "root": "project",
-      "source": "fresh-game/concepts/2026-10-26-rex/rex-ferrus-magna-v2.png",
-      "caption": "Rex in Ferrus Magna, concept v2",
+      "source": "fresh-game/concepts/2026-12-18-ferrus-magna-v2/candidates/FM2-V02-neo-veridia-hollow.png",
+      "caption": "Neo-Veridia, Kai overlooking the molten stopped reactor hollow; locked concept painting",
       "approved": true
     },
     {
       "region": "neo-veridia",
       "kind": "concept",
       "root": "project",
-      "source": "fresh-game/concepts/2026-10-26-rex/rex-ferrus-magna-v1.png",
-      "caption": "Rex in Ferrus Magna, concept v1",
+      "source": "fresh-game/concepts/2026-12-18-ferrus-magna-v2/candidates/FM2-V01-distance.png",
+      "caption": "Ferrus Magna, two lava-veined basalt islands across the Iron Maelstrom beneath silent bone-grey power rings; locked continent concept",
       "approved": true
     },
     {
       "region": "neo-veridia",
       "kind": "concept",
-      "root": "drive",
-      "source": "four-regions/crops/four-regions-ferrus-magna-neo-veridia.png",
-      "caption": "Early four-regions panel: Ferrus Magna / Neo-Veridia, industrial harbour",
+      "root": "project",
+      "source": "fresh-game/concepts/2026-12-18-ferrus-magna-v2/candidates/FM2-V04-citizens-and-sweep.png",
+      "caption": "Havenwood-faced engineers and scavengers above a lava channel as a silent System Correction sweep crosses the power rings; locked inhabitants concept",
       "approved": true
     },
     {
@@ -1157,6 +1189,146 @@
       "source": "backgrounds/desert_wastes.png",
       "caption": "Older desert illustration, shared reference",
       "approved": true
+    },
+    {
+      "region": "white-lamps",
+      "kind": "concept",
+      "root": "project",
+      "source": "fresh-game/concepts/2026-12-18-white-lamps-celestial/candidates/WLC-V01-distance.png",
+      "caption": "North-east gateway continent, distance over still water; concept, name TBD",
+      "approved": true
+    },
+    {
+      "region": "white-lamps",
+      "kind": "concept",
+      "root": "project",
+      "source": "fresh-game/concepts/2026-12-18-white-lamps-celestial/candidates/WLC-V02-white-hall.png",
+      "caption": "White hall with Kai and the White Lamps; concept",
+      "approved": true
+    },
+    {
+      "region": "white-lamps",
+      "kind": "concept",
+      "root": "project",
+      "source": "fresh-game/concepts/2026-12-18-white-lamps-celestial/candidates/WLC-V03-white-lamps-residents.png",
+      "caption": "The White Lamps, tall celestial inhabitants; concept",
+      "approved": true
+    },
+    {
+      "region": "white-lamps",
+      "kind": "concept",
+      "root": "project",
+      "source": "fresh-game/concepts/2026-12-18-white-lamps-celestial/candidates/WLC-V04-gateway-chamber.png",
+      "caption": "Gateway chamber above the low floor mist; concept",
+      "approved": true
+    },
+    {
+      "region": "sylvandell",
+      "kind": "concept",
+      "root": "project",
+      "source": "fresh-game/concepts/2026-12-18-sylvandell-krystallos-v2/candidates/SY2-V01-distance.png",
+      "caption": "Sylvandell, overrun biosphere seen from the sea; environment concept",
+      "approved": true
+    },
+    {
+      "region": "sylvandell",
+      "kind": "concept",
+      "root": "project",
+      "source": "fresh-game/concepts/2026-12-18-sylvandell-krystallos-v2/candidates/SY2-V02-overgrown-corridor.png",
+      "caption": "Overgrown conservatory corridor and robot gardener; environment concept",
+      "approved": true
+    },
+    {
+      "region": "sylvandell",
+      "kind": "concept",
+      "root": "project",
+      "source": "fresh-game/concepts/2026-12-18-sylvandell-krystallos-v2/candidates/SY2-V03-krystallos-huts.png",
+      "caption": "Krystallos, tiny reed huts and pale-cyan mineral spires; environment concept",
+      "approved": true
+    },
+    {
+      "region": "sylvandell",
+      "kind": "concept",
+      "root": "project",
+      "source": "fresh-game/concepts/2026-12-18-sylvandell-critter-a-havenwood/candidates/CRITA-03-hut-vignette.png",
+      "caption": "Moss-Hump citizens around their reed huts, with a robot gardener; locked inhabitants design",
+      "approved": true
+    },
+    {
+      "region": "sylvandell",
+      "kind": "concept",
+      "root": "project",
+      "source": "fresh-game/concepts/2026-12-18-sylvandell-critter-a-havenwood/candidates/CRITA-01-lineup-variations.png",
+      "caption": "Moss-Hump citizen variations with Kai for scale; locked inhabitants design",
+      "approved": true
+    },
+    {
+      "region": "sylvandell",
+      "kind": "concept",
+      "root": "project",
+      "source": "fresh-game/concepts/2026-12-18-sylvandell-critter-a-havenwood/candidates/CRITA-02-faces-closeup.png",
+      "caption": "Moss-Hump citizens, matte-cream Havenwood face studies; locked inhabitants design",
+      "approved": true
+    },
+    {
+      "region": "krystallos",
+      "kind": "concept",
+      "root": "project",
+      "source": "fresh-game/concepts/2026-12-18-sylvandell-krystallos-v2/candidates/SY2-V01-distance.png",
+      "caption": "Sylvandell, overrun biosphere seen from the sea; environment concept",
+      "approved": true
+    },
+    {
+      "region": "krystallos",
+      "kind": "concept",
+      "root": "project",
+      "source": "fresh-game/concepts/2026-12-18-sylvandell-krystallos-v2/candidates/SY2-V02-overgrown-corridor.png",
+      "caption": "Overgrown conservatory corridor and robot gardener; environment concept",
+      "approved": true
+    },
+    {
+      "region": "krystallos",
+      "kind": "concept",
+      "root": "project",
+      "source": "fresh-game/concepts/2026-12-18-sylvandell-krystallos-v2/candidates/SY2-V03-krystallos-huts.png",
+      "caption": "Krystallos, tiny reed huts and pale-cyan mineral spires; environment concept",
+      "approved": true
+    },
+    {
+      "region": "krystallos",
+      "kind": "concept",
+      "root": "project",
+      "source": "fresh-game/concepts/2026-12-18-sylvandell-critter-a-havenwood/candidates/CRITA-03-hut-vignette.png",
+      "caption": "Moss-Hump citizens around their reed huts, with a robot gardener; locked inhabitants design",
+      "approved": true
+    },
+    {
+      "region": "krystallos",
+      "kind": "concept",
+      "root": "project",
+      "source": "fresh-game/concepts/2026-12-18-sylvandell-critter-a-havenwood/candidates/CRITA-01-lineup-variations.png",
+      "caption": "Moss-Hump citizen variations with Kai for scale; locked inhabitants design",
+      "approved": true
+    },
+    {
+      "region": "krystallos",
+      "kind": "concept",
+      "root": "project",
+      "source": "fresh-game/concepts/2026-12-18-sylvandell-critter-a-havenwood/candidates/CRITA-02-faces-closeup.png",
+      "caption": "Moss-Hump citizens, matte-cream Havenwood face studies; locked inhabitants design",
+      "approved": true
     }
-  ]
+  ],
+  "approvedArtUpdate": {
+    "date": "2026-12-18",
+    "regions": [
+      "white-lamps",
+      "sylvandell",
+      "krystallos",
+      "neo-veridia",
+      "rustwater",
+      "cove"
+    ],
+    "approval": "Nic approved publication of the reviewed region art updates on 18 Dec 2026: publish it. Canon/art selection does not imply game, rebuild or play acceptance. Future additions require separate approval."
+  }
 }

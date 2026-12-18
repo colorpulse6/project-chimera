@@ -22,4 +22,30 @@ Controls: drag or arrow keys to pan; wheel, pinch, buttons or +/− to zoom; Fit
 
 The browser test checks all 30 coordinates, asset files, all 24 panels and counts, status notes, comparisons, marker clicks/dragging, unfiltered visibility, keyboard/wheel zoom, actual touch pinch/drag, mobile sheet clearance, deep links, Osnis zones, focus restoration, Astro navigation, no-JavaScript fallback and browser cleanup. It also checks the Dec 11 Kai hero, stacked thumbnail captions, mobile overview labels and absence of map filters, 4:3 stage, and credit clearance. It saves desktop/mobile screenshots and a small result receipt to the external evidence directory.
 
-Open design decisions: old chart placement; Rustwater's legacy Aethelgard notes versus the approved Ferrus Magna map pin. The reviewed Osnis/Hush/canal art is included under the 18 December site deployment approval, with its concept/proposal labels retained. This implementation follows the approved pin table. Nothing here changes the game or its release download.
+Open design decision: old chart placement. Rustwater stays on Ferrus Magna, as confirmed by Nic's 18 December Molten Stopped Foundry update. The reviewed Osnis/Hush/canal art is included under the 18 December site deployment approval, with its concept/proposal labels retained. This implementation follows the approved pin table. Nothing here changes the game or its release download.
+
+## 18 December local art refresh
+
+The north-east continent (name TBD), inhabited by the White Lamps, and Sylvandell/Krystallos now follow their locked canon cards. Their ten new paintings were reviewed locally and approved for publication by Nic on 18 December ("publish it"). `approvedArtUpdate` in the asset manifest records that authority. The region concepts are canon and unbuilt; environment concept art does not imply final art/game acceptance. Whisperwind, the golden-mountain base painting, and the historical four-regions crop files are preserved.
+
+Refresh only these regions without rewriting the base map or unrelated records:
+
+```sh
+node tools/prep-world-map.mjs --regions white-lamps,sylvandell,krystallos --evidence-dir '/Volumes/Agent Workspace/Chimera/evidence/site/world-map-art-update-20261218'
+```
+
+## 18 December local Ferrus Magna refresh
+
+Neo-Veridia and Rustwater now follow the locked Molten Stopped Foundry revision in `canon/ferrus-magna/card.md`. FM2-V02 leads Neo-Veridia; FM2-V03 leads Rustwater. Both also show the FM2-V01 continent view and FM2-V04 citizens/Correction scene. These four paintings retain canon/unbuilt labels and were approved for publication by Nic on 18 December ("publish it"). Prior art files remain as history. The base painting, map behaviour and other regions are unchanged.
+
+```sh
+node tools/prep-world-map.mjs --regions neo-veridia,rustwater --evidence-dir '/Volumes/Agent Workspace/Chimera/evidence/site/world-map-ferrus-art-20261218'
+```
+
+## 18 December local Keepers’ Cove v3 refresh
+
+The Keepers’ Cove panel now leads with Nic’s locked WS3-V01 causeway painting, followed by WS3-V02 square, WS3-V03 dress-form amphitheater and WS3-V04 prophecy dome. Locked v3 details follow `canon/waiting-settlement/card.md` and Nic’s 18 December decision. All four paintings and revised copy were approved for publication by Nic on 18 December ("publish it"). The three distinct 8 December WS-A studies follow as clearly captioned earlier history; they are not the superseded 18 December WS-/WS2- sets, which are excluded. Both existing in-game records and the Concept vs. in-game pair remain. The built status describes the existing settlement; a panel notice explains that the older game captures do not establish a v3 rebuild or acceptance. Pin identity, placement, continent, act and base painting are unchanged.
+
+```sh
+node tools/prep-world-map.mjs --regions cove --evidence-dir '/Volumes/Agent Workspace/Chimera/evidence/site/world-map-waiting-settlement-art-20261218'
+```

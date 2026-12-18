@@ -1,12 +1,12 @@
 # World map asset inventory
 
-Map selection, 17 December 2026; site publication approved by Nic on 18 December ("lets build and deploy"). Source art is copied, never moved or modified. `approved` means selected for this reviewed set, not final art/game/play acceptance or canon adoption. Future art needs separate publication approval.
+Map selection, 17 December 2026; site publication approved by Nic on 18 December ("lets build and deploy"). Source art is copied, never moved or modified. `approved` means selected for this reviewed set, not final art/game/play acceptance or canon adoption. Future art needs separate publication approval. The White Lamps, Sylvandell, Krystallos, Neo-Veridia, Rustwater and Keepers’ Cove additions on 18 December were approved for publication by Nic on 18 December ("publish it").
 
 Roots: `project` = Chimera repo; `site` = site repo; `drive` = staged `Freelance/.coop-shots/world-map-design/drive-art`; `evidence` = external `Chimera/evidence/round6`. Exact source paths, captions and generated checksums are retained in `tools/world-map-assets.json` and the region JSON records.
 
 Base: `project/fresh-game/concepts/2026-12-17-world-map/candidates/WM-A1-world-base-map-v3.png` (4096 × 3072), SHA-256 `3c40bc4c6864231e11a5964135d9c5bf9b848cbb7821a33f016dad59c9473819`. Web preview 1200 px, zoom image 4096 px.
 
-144 region selections from 140 unique sources. Each source has a 720 px thumbnail and a lightbox copy at up to 2048 px without enlargement. The map and art add about 37 MiB. Initial map request is about 198 KB; the 1.6 MB full map loads after zoom passes 1.3×. Gallery art loads when its panel opens.
+164 region selections from 153 unique sources. Each source has a 720 px thumbnail and a lightbox copy at up to 2048 px without enlargement. The map and art add about 37.5 MiB. Initial map request is about 198 KB; the 1.6 MB full map loads after zoom passes 1.3×. Gallery art loads when its panel opens.
 
 ## Havenwood (`havenwood`)
 
@@ -63,11 +63,15 @@ Base: `project/fresh-game/concepts/2026-12-17-world-map/candidates/WM-A1-world-b
 
 ## Keepers’ Cove (`cove`)
 
-3 concept / 2 in-game. built; canon.
+7 concept / 2 in-game. built; canon. **V3 additions and revised copy approved for publication by Nic, 18 December 2026.** In-game captures are older internal checkpoints and do not show the v3 design rebuilt or accepted. WS-A1/A2/A3 are distinct 8 December studies, retained after v3 as earlier history; no 18 December WS-/WS2- v1/v2 art is included.
 
-- **concept**: `project/fresh-game/concepts/2026-12-08-round-6-art/waiting-settlement/WS-A1-causeway.png` — WS-A1-causeway; 8 Dec concept candidate, not canon acceptance
-- **concept**: `project/fresh-game/concepts/2026-12-08-round-6-art/waiting-settlement/WS-A2-causeway.png` — WS-A2-causeway; 8 Dec concept candidate, not canon acceptance
-- **concept**: `project/fresh-game/concepts/2026-12-08-round-6-art/waiting-settlement/WS-A3-causeway-wide.png` — WS-A3-causeway-wide; 8 Dec concept candidate, not canon acceptance
+- **concept**: `project/fresh-game/concepts/2026-12-18-waiting-settlement-v3/candidates/WS3-V01-distance.png` — Keepers’ Cove v3, listening towers and stringed ring across the causeway; locked concept hero
+- **concept**: `project/fresh-game/concepts/2026-12-18-waiting-settlement-v3/candidates/WS3-V02-square-from-gate.png` — Keepers’ Cove v3, linen headwear, steaming table and child/adult waiting chairs; locked square concept
+- **concept**: `project/fresh-game/concepts/2026-12-18-waiting-settlement-v3/candidates/WS3-V03-tailored-clothes.png` — Keepers’ Cove v3, graduated dress forms tailored ahead for Kai; locked tailor-tower concept
+- **concept**: `project/fresh-game/concepts/2026-12-18-waiting-settlement-v3/candidates/WS3-V04-scriptures-and-keepers.png` — Keepers’ Cove v3, honeycomb prophecy dome and four-colour cords pulling a plumb-bob off-centre; locked hall concept
+- **concept**: `project/fresh-game/concepts/2026-12-08-round-6-art/waiting-settlement/WS-A1-causeway.png` — Earlier history: WS-A1-causeway; 8 Dec 2026 causeway study, predating the locked v3 design
+- **concept**: `project/fresh-game/concepts/2026-12-08-round-6-art/waiting-settlement/WS-A2-causeway.png` — Earlier history: WS-A2-causeway; 8 Dec 2026 causeway study, predating the locked v3 design
+- **concept**: `project/fresh-game/concepts/2026-12-08-round-6-art/waiting-settlement/WS-A3-causeway-wide.png` — Earlier history: WS-A3-causeway-wide; 8 Dec 2026 causeway study, predating the locked v3 design
 - **in-game**: `site/src/assets/media/cove-dec12-square.jpg` — Keepers’ Cove square; 12 Dec internal build
 - **in-game**: `site/src/assets/media/combined-dec14-laundry.jpg` — Laundry beside a cottage door; internal build
 
@@ -170,12 +174,14 @@ Base: `project/fresh-game/concepts/2026-12-17-world-map/candidates/WM-A1-world-b
 - **concept**: `project/fresh-game/concepts/2026-12-17-osnis/candidates/OS-V02-approach.png` — OS V02 approach, proposal
 - **concept**: `project/fresh-game/concepts/2026-12-17-osnis/candidates/OS-V03-breathing-mountain.png` — OS V03 breathing mountain, proposal
 
-## The White Lamps (`white-lamps`)
+## North-east continent (name TBD) (`white-lamps`)
 
-0 concept / 0 in-game. idea; proposal.
+4 concept / 0 in-game. unbuilt; canon concept. **Publication approved by Nic, 18 December 2026.**
 
-No art found. The panel says so explicitly.
-
+- **concept**: `project/fresh-game/concepts/2026-12-18-white-lamps-celestial/candidates/WLC-V01-distance.png` — North-east gateway continent, distance over still water; concept, name TBD
+- **concept**: `project/fresh-game/concepts/2026-12-18-white-lamps-celestial/candidates/WLC-V02-white-hall.png` — White hall with Kai and the White Lamps; concept
+- **concept**: `project/fresh-game/concepts/2026-12-18-white-lamps-celestial/candidates/WLC-V03-white-lamps-residents.png` — The White Lamps, tall celestial inhabitants; concept
+- **concept**: `project/fresh-game/concepts/2026-12-18-white-lamps-celestial/candidates/WLC-V04-gateway-chamber.png` — Gateway chamber above the low floor mist; concept
 
 ## The Hanging Sea (`hanging-sea`)
 
@@ -221,23 +227,30 @@ No art found. The panel says so explicitly.
 
 ## Rustwater Fishery (`rustwater`)
 
-1 concept / 0 in-game. unbuilt; proposal.
+3 concept / 0 in-game. unbuilt; canon concept. **Publication approved by Nic, 18 December 2026.**
 
-- **concept**: `project/studies/painted-slice/world-design/settlements/2026-10-25-pass-01/rustwater-fishery.png` — Rustwater Fishery, 25 Oct draft concept
+- **concept**: `project/fresh-game/concepts/2026-12-18-ferrus-magna-v2/candidates/FM2-V03-rustwater-cliffs.png` — Rustwater Fishery, steaming basalt cliffs and glowing pale-cyan Spark Crabs; locked concept painting
+- **concept**: `project/fresh-game/concepts/2026-12-18-ferrus-magna-v2/candidates/FM2-V01-distance.png` — Ferrus Magna, two lava-veined basalt islands across the Iron Maelstrom beneath silent bone-grey power rings; locked continent concept
+- **concept**: `project/fresh-game/concepts/2026-12-18-ferrus-magna-v2/candidates/FM2-V04-citizens-and-sweep.png` — Havenwood-faced engineers and scavengers above a lava channel as a silent System Correction sweep crosses the power rings; locked inhabitants concept
 
 ## Neo-Veridia (`neo-veridia`)
 
-3 concept / 0 in-game. unbuilt; proposal.
+3 concept / 0 in-game. unbuilt; canon concept. **Publication approved by Nic, 18 December 2026.**
 
-- **concept**: `project/fresh-game/concepts/2026-10-26-rex/rex-ferrus-magna-v2.png` — Rex in Ferrus Magna, concept v2
-- **concept**: `project/fresh-game/concepts/2026-10-26-rex/rex-ferrus-magna-v1.png` — Rex in Ferrus Magna, concept v1
-- **concept**: `drive/four-regions/crops/four-regions-ferrus-magna-neo-veridia.png` — Early four-regions panel: Ferrus Magna / Neo-Veridia, industrial harbour
+- **concept**: `project/fresh-game/concepts/2026-12-18-ferrus-magna-v2/candidates/FM2-V02-neo-veridia-hollow.png` — Neo-Veridia, Kai overlooking the molten stopped reactor hollow; locked concept painting
+- **concept**: `project/fresh-game/concepts/2026-12-18-ferrus-magna-v2/candidates/FM2-V01-distance.png` — Ferrus Magna, two lava-veined basalt islands across the Iron Maelstrom beneath silent bone-grey power rings; locked continent concept
+- **concept**: `project/fresh-game/concepts/2026-12-18-ferrus-magna-v2/candidates/FM2-V04-citizens-and-sweep.png` — Havenwood-faced engineers and scavengers above a lava channel as a silent System Correction sweep crosses the power rings; locked inhabitants concept
 
 ## Sylvandell (`sylvandell`)
 
-1 concept / 0 in-game. unbuilt; proposal.
+6 concept / 0 in-game. unbuilt; canon concept. **Publication approved by Nic, 18 December 2026.**
 
-- **concept**: `drive/four-regions/crops/four-regions-sylvandell-krystallos.png` — Early four-regions panel: Sylvandell / Krystallos; shared concept
+- **concept**: `project/fresh-game/concepts/2026-12-18-sylvandell-krystallos-v2/candidates/SY2-V01-distance.png` — Sylvandell, overrun biosphere seen from the sea; environment concept
+- **concept**: `project/fresh-game/concepts/2026-12-18-sylvandell-krystallos-v2/candidates/SY2-V02-overgrown-corridor.png` — Overgrown conservatory corridor and robot gardener; environment concept
+- **concept**: `project/fresh-game/concepts/2026-12-18-sylvandell-krystallos-v2/candidates/SY2-V03-krystallos-huts.png` — Krystallos, tiny reed huts and pale-cyan mineral spires; environment concept
+- **concept**: `project/fresh-game/concepts/2026-12-18-sylvandell-critter-a-havenwood/candidates/CRITA-03-hut-vignette.png` — Moss-Hump citizens around their reed huts, with a robot gardener; locked inhabitants design
+- **concept**: `project/fresh-game/concepts/2026-12-18-sylvandell-critter-a-havenwood/candidates/CRITA-01-lineup-variations.png` — Moss-Hump citizen variations with Kai for scale; locked inhabitants design
+- **concept**: `project/fresh-game/concepts/2026-12-18-sylvandell-critter-a-havenwood/candidates/CRITA-02-faces-closeup.png` — Moss-Hump citizens, matte-cream Havenwood face studies; locked inhabitants design
 
 ## Whisperwind Hermitage (`whisperwind`)
 
@@ -247,9 +260,14 @@ No art found. The panel says so explicitly.
 
 ## Krystallos (`krystallos`)
 
-1 concept / 0 in-game. unbuilt; proposal.
+6 concept / 0 in-game. unbuilt; canon concept. **Publication approved by Nic, 18 December 2026.**
 
-- **concept**: `drive/four-regions/crops/four-regions-sylvandell-krystallos.png` — Early four-regions panel: Sylvandell / Krystallos; no separate Krystallos painting found
+- **concept**: `project/fresh-game/concepts/2026-12-18-sylvandell-krystallos-v2/candidates/SY2-V01-distance.png` — Sylvandell, overrun biosphere seen from the sea; environment concept
+- **concept**: `project/fresh-game/concepts/2026-12-18-sylvandell-krystallos-v2/candidates/SY2-V02-overgrown-corridor.png` — Overgrown conservatory corridor and robot gardener; environment concept
+- **concept**: `project/fresh-game/concepts/2026-12-18-sylvandell-krystallos-v2/candidates/SY2-V03-krystallos-huts.png` — Krystallos, tiny reed huts and pale-cyan mineral spires; environment concept
+- **concept**: `project/fresh-game/concepts/2026-12-18-sylvandell-critter-a-havenwood/candidates/CRITA-03-hut-vignette.png` — Moss-Hump citizens around their reed huts, with a robot gardener; locked inhabitants design
+- **concept**: `project/fresh-game/concepts/2026-12-18-sylvandell-critter-a-havenwood/candidates/CRITA-01-lineup-variations.png` — Moss-Hump citizen variations with Kai for scale; locked inhabitants design
+- **concept**: `project/fresh-game/concepts/2026-12-18-sylvandell-critter-a-havenwood/candidates/CRITA-02-faces-closeup.png` — Moss-Hump citizens, matte-cream Havenwood face studies; locked inhabitants design
 
 ## The Shifting Wastes (`shifting-wastes`)
 
@@ -303,3 +321,9 @@ No art found. The panel says so explicitly.
 
 - **concept**: `project/fresh-game/concepts/2026-12-17-osnis/candidates/OS-Z01-warm-snow-distance.png` — OS Z01 warm snow distance, zone proposal
 - **concept**: `project/fresh-game/concepts/2026-12-17-osnis/candidates/OS-Z02-warm-snow-close.png` — OS Z02 warm snow close, zone proposal
+
+## Retained historical art
+
+The old inked `four-regions-sylvandell-krystallos-34e774932d.webp` and its thumbnail remain in `public/media/world-map/art/` as history. They are no longer listed by the Sylvandell or Krystallos panels. The superseded snowy WL set, first SY set, and pre-study `SY2-V04-critters-and-robots.png` are excluded. Whisperwind and the v3 base-map files are unchanged.
+
+Ferrus Magna history: the `rex-ferrus-magna-v1/v2`, `four-regions-ferrus-magna-neo-veridia`, and `rustwater-fishery` WebP files and thumbnails remain in the repo, but are no longer listed in these two panels. The superseded 18 December `FM-V01`–`FM-V04` set is excluded. Both pins remain on Ferrus Magna in Act III; the base painting is unchanged.

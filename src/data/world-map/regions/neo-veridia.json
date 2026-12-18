@@ -3,13 +3,13 @@
   "name": "Neo-Veridia",
   "continent": "Ferrus Magna",
   "status": "unbuilt",
-  "basis": "proposal",
+  "basis": "canon",
   "act": "Act III",
   "weather": [
     "Ash haze",
     "Smog drizzle"
   ],
-  "blurb": "The layered city built inside precursor industrial ruins: Upper City, Undercity, the Broken Spire.",
+  "blurb": "A stark vertical town of dark-slate, oxidized-iron and ochre walkways wedged inside a glowing molten stopped reactor hollow on Ferrus Magna's south island. This is the System's stopped foundry and silent power plant. Thorne Technocracy engineers and lower-class scavengers, Rex's people, tap residual humming coolant power while periodic silent System Correction sweeps prune over-advanced tech.",
   "map": {
     "x": 1328,
     "y": 756
@@ -18,41 +18,41 @@
   "showFromZoom": 1,
   "art": [
     {
-      "src": "/media/world-map/art/rex-ferrus-magna-v2-8c43bf2c78.webp",
-      "thumbnail": "/media/world-map/art/rex-ferrus-magna-v2-8c43bf2c78-thumb.webp",
-      "width": 1536,
-      "height": 1024,
-      "sourceWidth": 1536,
-      "sourceHeight": 1024,
-      "sha256": "8c43bf2c7801fd0c0c8783a09374c2ed99309d9311191139a0227f10b11de24f",
+      "src": "/media/world-map/art/FM2-V02-neo-veridia-hollow-1611d7d6e6.webp",
+      "thumbnail": "/media/world-map/art/FM2-V02-neo-veridia-hollow-1611d7d6e6-thumb.webp",
+      "width": 1664,
+      "height": 936,
+      "sourceWidth": 1664,
+      "sourceHeight": 936,
+      "sha256": "1611d7d6e60cab52f559f77a0ad55d01300ab29f8c99f81ad910ffc0df440e8e",
       "kind": "concept",
-      "caption": "Rex in Ferrus Magna, concept v2",
+      "caption": "Neo-Veridia, Kai overlooking the molten stopped reactor hollow; locked concept painting",
       "approved": true
     },
     {
-      "src": "/media/world-map/art/rex-ferrus-magna-v1-4d654a6897.webp",
-      "thumbnail": "/media/world-map/art/rex-ferrus-magna-v1-4d654a6897-thumb.webp",
-      "width": 1536,
-      "height": 1024,
-      "sourceWidth": 1536,
-      "sourceHeight": 1024,
-      "sha256": "4d654a6897979fe6ee079207c6f6188f2583aea22f5e2fe07053f07724868934",
+      "src": "/media/world-map/art/FM2-V01-distance-22afd6c69e.webp",
+      "thumbnail": "/media/world-map/art/FM2-V01-distance-22afd6c69e-thumb.webp",
+      "width": 1664,
+      "height": 936,
+      "sourceWidth": 1664,
+      "sourceHeight": 936,
+      "sha256": "22afd6c69e66929ffb26ecf9e97b9c7dd1d27a455a22d423c82800a2d6d0c719",
       "kind": "concept",
-      "caption": "Rex in Ferrus Magna, concept v1",
+      "caption": "Ferrus Magna, two lava-veined basalt islands across the Iron Maelstrom beneath silent bone-grey power rings; locked continent concept",
       "approved": true
     },
     {
-      "src": "/media/world-map/art/four-regions-ferrus-magna-neo-veridia-2ff095ec46.webp",
-      "thumbnail": "/media/world-map/art/four-regions-ferrus-magna-neo-veridia-2ff095ec46-thumb.webp",
-      "width": 756,
-      "height": 442,
-      "sourceWidth": 756,
-      "sourceHeight": 442,
-      "sha256": "2ff095ec467de08bbc0fae61d888ec98a465b233e8e4131c0f35ac907cc0cf65",
+      "src": "/media/world-map/art/FM2-V04-citizens-and-sweep-e64f68e62d.webp",
+      "thumbnail": "/media/world-map/art/FM2-V04-citizens-and-sweep-e64f68e62d-thumb.webp",
+      "width": 1664,
+      "height": 936,
+      "sourceWidth": 1664,
+      "sourceHeight": 936,
+      "sha256": "e64f68e62d7dd04a9c3f79be32d048ba4c7c642ec49286fb4ce9b4ffb7a7b2f5",
       "kind": "concept",
-      "caption": "Early four-regions panel: Ferrus Magna / Neo-Veridia, industrial harbour",
+      "caption": "Havenwood-faced engineers and scavengers above a lava channel as a silent System Correction sweep crosses the power rings; locked inhabitants concept",
       "approved": true
     }
   ],
-  "note": "From the 2025 drafts; not canon. On the lower Ferrus Magna landmass in the approved Option A map."
+  "note": "Molten Stopped Foundry canon and v2 concept paintings locked by Nic on 18 Dec 2026. Concept art only; this region is not built yet. Pin placement follows the approved Ferrus Magna map."
 }
