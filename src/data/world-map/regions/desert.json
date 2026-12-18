@@ -1,0 +1,70 @@
+{
+  "id": "desert",
+  "name": "Opening desert",
+  "continent": "Aethelgard",
+  "status": "built",
+  "basis": "canon",
+  "act": "Prologue",
+  "weather": [
+    "Desert",
+    "Haze"
+  ],
+  "blurb": "Sand, rocks, and a long flat shape on the ridge. Kai walks until he falls.",
+  "map": {
+    "x": 240,
+    "y": 618
+  },
+  "label": "t",
+  "showFromZoom": 1,
+  "art": [
+    {
+      "src": "/media/world-map/art/desert-wastes-c708fbedde.webp",
+      "thumbnail": "/media/world-map/art/desert-wastes-c708fbedde-thumb.webp",
+      "width": 1024,
+      "height": 1536,
+      "sourceWidth": 1024,
+      "sourceHeight": 1536,
+      "sha256": "c708fbeddecd4bc58284b4986245efc4a61cbbfca9286a06f6e08f48eb2ef77a",
+      "kind": "concept",
+      "caption": "Older desert illustration; not a dedicated Opening desert painting",
+      "approved": true
+    },
+    {
+      "src": "/media/world-map/art/desert-plateau-a56b84b4b0.webp",
+      "thumbnail": "/media/world-map/art/desert-plateau-a56b84b4b0-thumb.webp",
+      "width": 1024,
+      "height": 1536,
+      "sourceWidth": 1024,
+      "sourceHeight": 1536,
+      "sha256": "a56b84b4b0c689a1de81e1778c7b04b50621cec9b82d1d2c138ee5fc588e013f",
+      "kind": "concept",
+      "caption": "Older desert plateau illustration; not a dedicated Opening desert painting",
+      "approved": true
+    },
+    {
+      "src": "/media/world-map/art/desert-arrival-487a34290a.webp",
+      "thumbnail": "/media/world-map/art/desert-arrival-487a34290a-thumb.webp",
+      "width": 1600,
+      "height": 900,
+      "sourceWidth": 1600,
+      "sourceHeight": 900,
+      "sha256": "487a34290a11bf2f332e7df4a2a6e0f0e75ed4d178b5456242483dad1049c9d5",
+      "kind": "in-game",
+      "caption": "Opening desert arrival",
+      "approved": true
+    },
+    {
+      "src": "/media/world-map/art/par12-desert-arrival-edb8ac5b20.webp",
+      "thumbnail": "/media/world-map/art/par12-desert-arrival-edb8ac5b20-thumb.webp",
+      "width": 1600,
+      "height": 900,
+      "sourceWidth": 1600,
+      "sourceHeight": 900,
+      "sha256": "edb8ac5b20e9061c93c99712e540daf4e1616234d6f9ba355711ebc0a357e4db",
+      "kind": "in-game",
+      "caption": "Opening desert arrival (par12)",
+      "approved": true
+    }
+  ],
+  "conceptNote": "Concept art: no dedicated concept painting; older desert illustrations."
+}

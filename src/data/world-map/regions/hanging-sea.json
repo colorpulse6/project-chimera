@@ -1,0 +1,57 @@
+{
+  "id": "hanging-sea",
+  "name": "The Hanging Sea",
+  "continent": "Aethelgard",
+  "status": "horizon",
+  "basis": "canon",
+  "act": "Act I",
+  "weather": [
+    "Mist",
+    "Upward rain"
+  ],
+  "blurb": "A sea held overhead, ships and fish drifting in it, above a harbour in a canyon.",
+  "map": {
+    "x": 784,
+    "y": 522
+  },
+  "label": "t",
+  "showFromZoom": 1,
+  "art": [
+    {
+      "src": "/media/world-map/art/hanging-sea-v3-6a8ac65953.webp",
+      "thumbnail": "/media/world-map/art/hanging-sea-v3-6a8ac65953-thumb.webp",
+      "width": 1280,
+      "height": 720,
+      "sourceWidth": 1280,
+      "sourceHeight": 720,
+      "sha256": "6a8ac65953ef67ee8c8c48cb41987d95560aa33dd7b8c61e4767745cb6415ee2",
+      "kind": "concept",
+      "caption": "hanging sea v3, concept painting",
+      "approved": true
+    },
+    {
+      "src": "/media/world-map/art/01-hanging-sea-v2-7b13080929.webp",
+      "thumbnail": "/media/world-map/art/01-hanging-sea-v2-7b13080929-thumb.webp",
+      "width": 1672,
+      "height": 941,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "sha256": "7b1308092976d771fa080088730836301dc253e5a4f7a31feb1e23b63f85539f",
+      "kind": "concept",
+      "caption": "01 hanging sea v2, concept painting",
+      "approved": true
+    },
+    {
+      "src": "/media/world-map/art/world1-V3b-high-pass-back-915224a9ea.webp",
+      "thumbnail": "/media/world-map/art/world1-V3b-high-pass-back-915224a9ea-thumb.webp",
+      "width": 1672,
+      "height": 941,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "sha256": "915224a9eabc3caaeed514101a00a5c0568fea72aca4125d4278569f1464e3e2",
+      "kind": "in-game",
+      "caption": "Horizon only: distant look-back from High Pass",
+      "approved": true
+    }
+  ]
+}

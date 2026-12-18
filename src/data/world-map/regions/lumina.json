@@ -1,0 +1,104 @@
+{
+  "id": "lumina",
+  "name": "Lumina Estate",
+  "continent": "Aethelgard",
+  "status": "partial",
+  "basis": "canon",
+  "act": "Late game",
+  "weather": [
+    "Temperate"
+  ],
+  "blurb": "The estate on the hill above Havenwood, with Lumina’s still garden. Named in canon with no card yet; full access comes late in the game.",
+  "map": {
+    "x": 560,
+    "y": 670
+  },
+  "label": "t",
+  "showFromZoom": 1,
+  "art": [
+    {
+      "src": "/media/world-map/art/lumina-garden-753bdeb6e9.webp",
+      "thumbnail": "/media/world-map/art/lumina-garden-753bdeb6e9-thumb.webp",
+      "width": 1672,
+      "height": 941,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "sha256": "753bdeb6e9d8dcfd3b5ecc5888b9d3e1c0401e753f339559078de265948f39a5",
+      "kind": "concept",
+      "caption": "Lumina’s still garden, concept painting",
+      "approved": true
+    },
+    {
+      "src": "/media/world-map/art/lumina-garden-v1-eb6a08a8f6.webp",
+      "thumbnail": "/media/world-map/art/lumina-garden-v1-eb6a08a8f6-thumb.webp",
+      "width": 1672,
+      "height": 941,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "sha256": "eb6a08a8f6a6c7b70eeb55edd41cf9a7f6487632a586289c7b58a406034a7ca7",
+      "kind": "concept",
+      "caption": "Lumina garden, earlier painting",
+      "approved": true
+    },
+    {
+      "src": "/media/world-map/art/estate-approach-a-93292ef3ab.webp",
+      "thumbnail": "/media/world-map/art/estate-approach-a-93292ef3ab-thumb.webp",
+      "width": 1672,
+      "height": 941,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "sha256": "93292ef3ab34996d902d9fce5859a967cad7b31eaa4cefb765b5e99305e23240",
+      "kind": "concept",
+      "caption": "Estate approach, concept A",
+      "approved": true
+    },
+    {
+      "src": "/media/world-map/art/estate-approach-b-be85d76cae.webp",
+      "thumbnail": "/media/world-map/art/estate-approach-b-be85d76cae-thumb.webp",
+      "width": 1672,
+      "height": 941,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "sha256": "be85d76caed50badb41ecf09633e64406430d6a119c12cb283647175e3b23a12",
+      "kind": "concept",
+      "caption": "Estate approach, concept B",
+      "approved": true
+    },
+    {
+      "src": "/media/world-map/art/estate-approach-c-ed0d0a3626.webp",
+      "thumbnail": "/media/world-map/art/estate-approach-c-ed0d0a3626-thumb.webp",
+      "width": 1672,
+      "height": 941,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "sha256": "ed0d0a3626490aa7a908f60b6b07405f76d6a5d0c61c21c5451ea17b3e56ab71",
+      "kind": "concept",
+      "caption": "Estate approach, concept C",
+      "approved": true
+    },
+    {
+      "src": "/media/world-map/art/garden-kai-acb5e309bc.webp",
+      "thumbnail": "/media/world-map/art/garden-kai-acb5e309bc-thumb.webp",
+      "width": 2048,
+      "height": 1152,
+      "sourceWidth": 2400,
+      "sourceHeight": 1350,
+      "sha256": "acb5e309bcfe920bb4dd3c8b3b38ec414fab020dfc0c7d85c96df94095980b41",
+      "kind": "in-game",
+      "caption": "Kai on the garden terrace",
+      "approved": true
+    },
+    {
+      "src": "/media/world-map/art/estate-gate-kai-1d55928e3c.webp",
+      "thumbnail": "/media/world-map/art/estate-gate-kai-1d55928e3c-thumb.webp",
+      "width": 2048,
+      "height": 1152,
+      "sourceWidth": 2400,
+      "sourceHeight": 1350,
+      "sha256": "1d55928e3c312dbab9d7e2132ee7d201a4c88d00536f0a4c25a736a73bdaeaf5",
+      "kind": "in-game",
+      "caption": "Kai at the estate gate",
+      "approved": true
+    }
+  ]
+}

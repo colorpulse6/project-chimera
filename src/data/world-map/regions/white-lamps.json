@@ -1,0 +1,20 @@
+{
+  "id": "white-lamps",
+  "name": "The White Lamps",
+  "continent": "Aethelgard",
+  "status": "idea",
+  "basis": "proposal",
+  "act": "Act II",
+  "weather": [
+    "Snow"
+  ],
+  "blurb": "The unnamed mountain settlements on the Spine whose amber glow is seen from the Archive Forest.",
+  "map": {
+    "x": 1339,
+    "y": 98
+  },
+  "label": "b",
+  "showFromZoom": 1,
+  "art": [],
+  "note": "The name and placement are proposals; no detailed concept painting has been found."
+}

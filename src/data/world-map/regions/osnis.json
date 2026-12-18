@@ -1,0 +1,59 @@
+{
+  "id": "osnis",
+  "name": "Osnis",
+  "continent": "Aethelgard",
+  "status": "unbuilt",
+  "basis": "proposal",
+  "act": "Act II",
+  "weather": [
+    "Snow",
+    "Cold"
+  ],
+  "blurb": "The snow region beyond Aethelburg, on the far side of the Spine, with its own pass. Six zones of one buried machine. Named by Nic on 17 Dec.",
+  "map": {
+    "x": 480,
+    "y": 324
+  },
+  "label": "t",
+  "showFromZoom": 1,
+  "art": [
+    {
+      "src": "/media/world-map/art/OS-V01-far-distance-f100f5fc28.webp",
+      "thumbnail": "/media/world-map/art/OS-V01-far-distance-f100f5fc28-thumb.webp",
+      "width": 1664,
+      "height": 936,
+      "sourceWidth": 1664,
+      "sourceHeight": 936,
+      "sha256": "f100f5fc28cfa65318fbc7e6a16bc974e511ee599ee0b002c735b92a98ba8a37",
+      "kind": "concept",
+      "caption": "OS V01 far distance, proposal",
+      "approved": true
+    },
+    {
+      "src": "/media/world-map/art/OS-V02-approach-675dd374bc.webp",
+      "thumbnail": "/media/world-map/art/OS-V02-approach-675dd374bc-thumb.webp",
+      "width": 1664,
+      "height": 936,
+      "sourceWidth": 1664,
+      "sourceHeight": 936,
+      "sha256": "675dd374bc2d19ab839625d6ed979e762426ab4577866e2c52680f0f2f1a1693",
+      "kind": "concept",
+      "caption": "OS V02 approach, proposal",
+      "approved": true
+    },
+    {
+      "src": "/media/world-map/art/OS-V03-breathing-mountain-9311dbffb9.webp",
+      "thumbnail": "/media/world-map/art/OS-V03-breathing-mountain-9311dbffb9-thumb.webp",
+      "width": 1664,
+      "height": 936,
+      "sourceWidth": 1664,
+      "sourceHeight": 936,
+      "sha256": "9311dbffb955dbd848573ed6451c19a6921c165bff5d7ebc232d05e8dea58e56",
+      "kind": "concept",
+      "caption": "OS V03 breathing mountain, proposal",
+      "approved": true
+    }
+  ],
+  "note": "Brainstorm proposal, not canon. Formerly the placeholder Stonehearth Post.",
+  "mobileLabel": "Osnis"
+}

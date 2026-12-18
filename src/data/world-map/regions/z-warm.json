@@ -1,0 +1,46 @@
+{
+  "id": "z-warm",
+  "name": "Warm Snow",
+  "weather": [
+    "Snow"
+  ],
+  "blurb": "Heat bleed, the entry. Quilted snow mounds and patches of snow that glow peach.",
+  "label": "l",
+  "parent": "osnis",
+  "continent": "Osnis",
+  "status": "unbuilt",
+  "basis": "proposal",
+  "act": "Act II",
+  "map": {
+    "x": 466,
+    "y": 340
+  },
+  "showFromZoom": 3.2,
+  "art": [
+    {
+      "src": "/media/world-map/art/OS-Z01-warm-snow-distance-a5852d9858.webp",
+      "thumbnail": "/media/world-map/art/OS-Z01-warm-snow-distance-a5852d9858-thumb.webp",
+      "width": 1664,
+      "height": 936,
+      "sourceWidth": 1664,
+      "sourceHeight": 936,
+      "sha256": "a5852d985889d72bd074a942b6f3a6a1c76ae4b682ec81f270f7f172ed76797e",
+      "kind": "concept",
+      "caption": "OS Z01 warm snow distance, zone proposal",
+      "approved": true
+    },
+    {
+      "src": "/media/world-map/art/OS-Z02-warm-snow-close-bda318aa5b.webp",
+      "thumbnail": "/media/world-map/art/OS-Z02-warm-snow-close-bda318aa5b-thumb.webp",
+      "width": 1664,
+      "height": 936,
+      "sourceWidth": 1664,
+      "sourceHeight": 936,
+      "sha256": "bda318aa5b577d00afa199f25a1fb37b14f8c698f0d26f19dd14c383b680c2f0",
+      "kind": "concept",
+      "caption": "OS Z02 warm snow close, zone proposal",
+      "approved": true
+    }
+  ],
+  "note": "Osnis zone proposal; not built."
+}

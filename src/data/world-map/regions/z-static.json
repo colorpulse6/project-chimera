@@ -1,0 +1,47 @@
+{
+  "id": "z-static",
+  "name": "Static Snowfield",
+  "weather": [
+    "Snow",
+    "Static"
+  ],
+  "blurb": "Signal, north-west. Frost grows in lines like a circuit board.",
+  "label": "l",
+  "parent": "osnis",
+  "continent": "Osnis",
+  "status": "unbuilt",
+  "basis": "proposal",
+  "act": "Act II",
+  "map": {
+    "x": 468,
+    "y": 308
+  },
+  "showFromZoom": 3.2,
+  "art": [
+    {
+      "src": "/media/world-map/art/OS-V06-static-snowfield-0b5c121275.webp",
+      "thumbnail": "/media/world-map/art/OS-V06-static-snowfield-0b5c121275-thumb.webp",
+      "width": 1664,
+      "height": 936,
+      "sourceWidth": 1664,
+      "sourceHeight": 936,
+      "sha256": "0b5c1212751d9ee1599997087ee674fc492bc8765cb94864c0d862344d548ed7",
+      "kind": "concept",
+      "caption": "OS V06 static snowfield, zone proposal",
+      "approved": true
+    },
+    {
+      "src": "/media/world-map/art/OS-Z07-static-snowfield-distance-b8790e06f8.webp",
+      "thumbnail": "/media/world-map/art/OS-Z07-static-snowfield-distance-b8790e06f8-thumb.webp",
+      "width": 1664,
+      "height": 936,
+      "sourceWidth": 1664,
+      "sourceHeight": 936,
+      "sha256": "b8790e06f8768c236981cd1047d1d76fdfedc0cc9813df51850d9c2699770cb6",
+      "kind": "concept",
+      "caption": "OS Z07 static snowfield distance, zone proposal",
+      "approved": true
+    }
+  ],
+  "note": "Osnis zone proposal; not built."
+}

@@ -1,0 +1,648 @@
+---
+import {regions,worldMap,statusLabels} from '../data/world-map';
+const base=import.meta.env.BASE_URL;
+const asset=(url:string)=>base+url.replace(/^\//,'');
+const main=regions.filter(r=>!r.parent);
+const data={...worldMap,baseMap:{...worldMap.baseMap,preview:asset(worldMap.baseMap.preview),src:asset(worldMap.baseMap.src)},regions:regions.map(r=>({...r,art:r.art.filter(a=>a.approved).map(a=>({...a,src:asset(a.src),thumbnail:asset(a.thumbnail)}))}))};
+---
+<div class="world-map" data-world-map data-haunt-stable>
+  <script type="application/json" data-map-data set:html={JSON.stringify(data).replace(/</g,'\\u003c')} />
+  <div class="wm-stage" data-map-stage tabindex="0" role="group" aria-label="Painted world map" aria-describedby="wm-help">
+    <div class="wm-painting" data-painting aria-hidden="true">
+      <img src={data.baseMap.preview} width="4096" height="3072" alt="" decoding="async" fetchpriority="high" draggable="false" />
+      <img data-full-map data-src={data.baseMap.src} width="4096" height="3072" alt="" decoding="async" draggable="false" hidden />
+    </div>
+    <div class="wm-pins" data-pins>
+      {regions.map(r=><button type="button" class={`wm-pin wm-${r.status} wm-basis-${r.basis} wm-label-${r.label}`} id={`map-${r.id}`} data-pin={r.id} data-zone={r.parent??undefined} data-overview-label={r.mobileLabel??undefined} aria-label={`${r.name}, ${statusLabels[r.status]}, ${r.basis==='canon'?'canon':r.basis+', not canon'}`} aria-pressed="false" hidden={Boolean(r.parent)} style={`left:${r.map.x/16}%;top:${r.map.y/12}%`}>
+        <span class="wm-label-leader" aria-hidden="true"></span><span class="wm-dot" aria-hidden="true"></span><span class="wm-pin-label">{r.name}{r.basis!=='canon'?' *':''}</span>
+      </button>)}
+    </div>
+    <div class="wm-controls" aria-label="Map controls">
+      <button type="button" data-zoom-in aria-label="Zoom in">+</button>
+      <button type="button" data-zoom-out aria-label="Zoom out">−</button>
+      <button type="button" data-fit aria-label="Show the whole world">⤢</button>
+    </div>
+    <span class="wm-zoom" data-zoom-label aria-live="off">1.0×</span>
+    <aside class="wm-panel" data-panel aria-labelledby="wm-region-title" tabindex="-1" hidden>
+      <header class="wm-panel-header"><div><p data-region-location class="wm-eyebrow"></p><h2 id="wm-region-title" data-region-title></h2></div><button type="button" data-close-panel aria-label="Close region details">×</button></header>
+      <div class="wm-panel-content" data-panel-content></div>
+    </aside>
+  </div>
+  <p id="wm-help" class="wm-help">Drag to explore. Scroll or pinch to zoom. With the map focused, use arrow keys to pan and + / − to zoom. Select a place to open its art.</p>
+  <div class="wm-legend" aria-label="Map legend">{Object.entries(statusLabels).map(([key,label])=><span class={`wm-${key}`}><i class="wm-dot" aria-hidden="true"></i>{label}</span>)}<span>Dashed outline or *: idea or proposal</span></div>
+  <nav class="wm-region-list" aria-label="Places on the map">{main.map(r=><button type="button" class="wm-chip" data-map-list={r.id} aria-pressed="false">{r.name}{r.basis!=='canon'?' *':''}</button>)}</nav>
+  <noscript><p>Enable JavaScript to pan and compare art. The region guide remains available below.</p>{regions.map(r=><section id={`guide-${r.id}`}><h3>{r.name}</h3><p>{statusLabels[r.status]} · {r.basis} · {r.continent}</p><p>{r.blurb}</p><ul>{r.art.filter(a=>a.approved).map(a=><li><a href={asset(a.src)}>{a.kind==='concept'?'Concept art':'In-game'}: {a.caption}</a></li>)}</ul></section>)}</noscript>
+  <dialog class="wm-lightbox" data-lightbox aria-labelledby="wm-lightbox-title">
+    <div class="wm-lightbox-inner">
+      <header><h2 id="wm-lightbox-title" data-lightbox-title></h2><button type="button" data-close-lightbox aria-label="Close image">×</button></header>
+      <figure><img data-lightbox-image alt="" /><figcaption><span class="wm-art-tag" data-lightbox-kind></span><span data-lightbox-caption></span></figcaption></figure>
+      <div class="wm-lightbox-controls"><button type="button" data-prev aria-label="Previous image">←</button><output data-lightbox-count aria-live="polite"></output><button type="button" data-next aria-label="Next image">→</button></div>
+      <div class="wm-lightbox-kinds" data-lightbox-kinds role="group" aria-label="Jump to art type"></div>
+    </div>
+  </dialog>
+</div>
+<script>import {initWorldMap} from '../scripts/world-map';initWorldMap();</script>
+<style is:global>
+.world-map {
+  --wm-paper: #e9dcc3;
+  --wm-raised: #f2e9d6;
+  --wm-ink: #1b1720;
+  --wm-lavender: #7e6c93;
+  --wm-ochre: #8c6a2c;
+  color: var(--wm-ink);
+  background: var(--wm-paper);
+  border: 1px solid var(--wm-ochre);
+  padding: clamp(0.65rem, 1.4vw, 1.2rem);
+  border-radius: 0.7rem;
+}
+.world-map * {
+  box-sizing: border-box;
+}
+.world-map [hidden] {
+  display: none !important;
+}
+.world-map button {
+  font: inherit;
+  color: inherit;
+}
+.world-map button {
+  cursor: pointer;
+}
+.world-map button:focus-visible,
+.wm-stage:focus-visible {
+  outline: 3px solid var(--wm-lavender);
+  outline-offset: 3px;
+}
+.world-map button {
+  touch-action: manipulation;
+}
+.wm-chip {
+  border: 1px solid #b7a688;
+  border-radius: 2rem;
+  padding: 0.3rem 0.65rem;
+  background: var(--wm-raised);
+  font-size: 0.76rem;
+  min-height: 32px;
+  line-height: 1.35;
+}
+.wm-chip[aria-pressed="true"],
+.wm-chip[aria-selected="true"] {
+  background: var(--wm-ink);
+  color: var(--wm-raised);
+  border-color: var(--wm-ink);
+}
+.wm-chip:hover {
+  border-color: var(--wm-ink);
+}
+.wm-stage {
+  position: relative;
+  overflow: clip;
+  height: 660px;
+  border: 1px solid var(--wm-ochre);
+  border-radius: 0.3rem;
+  background: #b8c5c2;
+  touch-action: none;
+  cursor: grab;
+  isolation: isolate;
+  overscroll-behavior: contain;
+}
+.wm-stage.is-dragging {
+  cursor: grabbing;
+}
+.wm-painting {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 1600px;
+  height: 1200px;
+  transform-origin: 0 0;
+  will-change: transform;
+  pointer-events: none;
+}
+.wm-painting img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: fill;
+  max-width: none;
+  user-select: none;
+}
+.wm-pins {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+.wm-pin {
+  position: absolute;
+  pointer-events: none;
+  background: none;
+  border: 0;
+  width: 40px;
+  height: 40px;
+  transform: translate(-50%, -50%);
+  padding: 0;
+  z-index: 1;
+}
+.wm-pin[aria-pressed="true"] {
+  z-index: 3;
+}
+.wm-pin:hover,
+.wm-pin:focus-visible {
+  z-index: 4;
+}
+.wm-dot {
+  display: inline-block;
+  width: 14px;
+  height: 14px;
+  border: 2px solid var(--wm-ink);
+  border-radius: 50%;
+  background: var(--wm-raised);
+  flex-shrink: 0;
+}
+.wm-pin .wm-dot {
+  pointer-events: auto;
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  box-shadow: 0 0 0 2px var(--wm-paper);
+}
+.wm-built .wm-dot {
+  background: var(--wm-ink);
+}
+.wm-partial .wm-dot {
+  background: linear-gradient(90deg, var(--wm-ink) 50%, var(--wm-raised) 50%);
+}
+.wm-horizon .wm-dot {
+  background: var(--wm-raised);
+}
+.wm-unbuilt .wm-dot {
+  border-radius: 1px;
+  border-style: dashed;
+  transform: rotate(45deg);
+}
+.wm-pin.wm-unbuilt .wm-dot {
+  transform: translate(-50%, -50%) rotate(45deg);
+}
+.wm-idea .wm-dot {
+  border-style: dotted;
+}
+.wm-basis-proposal .wm-dot,
+.wm-basis-idea .wm-dot {
+  outline: 1px dashed var(--wm-ink);
+  outline-offset: 3px;
+}
+.wm-pin[aria-pressed="true"] .wm-dot,
+.wm-pin:hover .wm-dot {
+  box-shadow: 0 0 0 5px #bfb0cf;
+}
+.wm-label-leader {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  height: 1px;
+  background: #1b172070;
+  transform-origin: 0 0;
+  pointer-events: none;
+}
+.wm-pin-label {
+  pointer-events: auto;
+  position: absolute;
+  white-space: nowrap;
+  background: #f2e9d6eb;
+  border-radius: 2px;
+  padding: 1px 5px;
+  font:
+    500 14px/1.35 var(--font-display),
+    Georgia,
+    serif;
+  box-shadow: 0 1px 3px #1b172025;
+}
+.wm-basis-proposal .wm-pin-label,
+.wm-basis-idea .wm-pin-label {
+  pointer-events: auto;
+  font-style: italic;
+}
+.wm-label-l .wm-pin-label {
+  pointer-events: auto;
+  right: 30px;
+  top: 10px;
+}
+.wm-label-r .wm-pin-label {
+  pointer-events: auto;
+  left: 30px;
+  top: 10px;
+}
+.wm-label-t .wm-pin-label {
+  pointer-events: auto;
+  left: 50%;
+  bottom: 30px;
+  transform: translateX(-50%);
+}
+.wm-label-b .wm-pin-label {
+  pointer-events: auto;
+  left: 50%;
+  top: 30px;
+  transform: translateX(-50%);
+}
+.wm-pin[data-zone] .wm-dot {
+  width: 10px;
+  height: 10px;
+}
+.wm-pin[data-zone] .wm-pin-label {
+  pointer-events: auto;
+  font-size: 12px;
+}
+.wm-stage.is-deep .wm-pin[data-pin="osnis"] {
+  z-index: 0;
+}
+.wm-stage.is-deep
+  .wm-pin[data-pin="osnis"]:not([aria-pressed="true"])
+  .wm-pin-label {
+  pointer-events: auto;
+  display: none;
+}
+.wm-controls {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  display: grid;
+  gap: 5px;
+  z-index: 5;
+}
+.wm-controls button,
+.wm-panel-header > button,
+.wm-lightbox button {
+  border: 1px solid var(--wm-ochre);
+  background: var(--wm-raised);
+  border-radius: 5px;
+  min-width: 40px;
+  min-height: 40px;
+  line-height: 1;
+  font-size: 1.2rem;
+}
+.wm-zoom {
+  position: absolute;
+  right: 12px;
+  top: 12px;
+  background: var(--wm-raised);
+  padding: 3px 7px;
+  font-size: 0.7rem;
+  border-radius: 3px;
+  pointer-events: none;
+}
+.wm-help {
+  font-size: 0.76rem;
+  line-height: 1.5;
+  margin: 0.65rem 0;
+}
+.wm-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.15rem;
+  font-size: 0.7rem;
+  padding: 0.4rem 0 0.8rem;
+}
+.wm-legend > span {
+  display: flex;
+  gap: 0.45rem;
+  align-items: center;
+}
+.wm-legend .wm-dot {
+  width: 11px;
+  height: 11px;
+}
+.wm-region-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+.wm-panel {
+  position: absolute;
+  z-index: 6;
+  right: 10px;
+  top: 10px;
+  bottom: 10px;
+  width: 365px;
+  background: var(--wm-raised);
+  border: 1px solid var(--wm-ochre);
+  border-radius: 0.4rem;
+  cursor: default;
+  overflow: auto;
+  touch-action: pan-y;
+  overscroll-behavior: contain;
+  box-shadow: 0 8px 26px #1b17202b;
+}
+.wm-panel-header {
+  position: sticky;
+  top: 0;
+  background: var(--wm-raised);
+  z-index: 2;
+  display: flex;
+  align-items: flex-start;
+  gap: 0.5rem;
+  justify-content: space-between;
+  padding: 1rem 1rem 0.7rem;
+  border-bottom: 1px solid #8c6a2c33;
+}
+.wm-panel-header h2 {
+  color: var(--wm-ink);
+  font:
+    500 1.65rem/1.15 var(--font-display),
+    Georgia,
+    serif;
+  margin: 0;
+}
+.wm-eyebrow {
+  font-size: 0.68rem;
+  letter-spacing: 0.03em;
+  margin: 0 0 0.25rem;
+}
+.wm-panel-header > button {
+  flex-shrink: 0;
+  min-width: 34px;
+  min-height: 34px;
+}
+.wm-panel-content {
+  padding: 0.8rem 1rem 1rem;
+  font-size: 0.84rem;
+  line-height: 1.5;
+}
+.wm-panel-content p {
+  margin: 0.65rem 0;
+}
+.wm-badges {
+  display: flex;
+  gap: 0.4rem;
+  flex-wrap: wrap;
+  margin-bottom: 0.45rem;
+}
+.wm-art-description {
+  width: 100%;
+  overflow-wrap: anywhere;
+}
+.wm-art-caption .wm-art-tag,
+.wm-lightbox figcaption .wm-art-tag {
+  margin: 0;
+}
+.wm-badge,
+.wm-art-tag {
+  display: inline-block;
+  padding: 2px 6px;
+  border: 1px solid #7e6c9366;
+  border-radius: 3px;
+  font-size: 0.62rem;
+  line-height: 1.5;
+}
+.wm-badge-proposal,
+.wm-badge-idea {
+  border-style: dashed;
+  font-style: italic;
+}
+.wm-weather {
+  font-size: 0.72rem;
+  color: #4a4052;
+}
+.wm-art-tabs {
+  display: flex;
+  gap: 0.25rem;
+  flex-wrap: wrap;
+  margin: 0.8rem 0;
+}
+.wm-art-tabs button {
+  font-size: 0.7rem;
+  padding: 0.35rem 0.5rem;
+}
+.wm-gallery {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.55rem;
+}
+.wm-gallery .wm-comparison-heading,
+.wm-gallery .wm-empty {
+  grid-column: 1/-1;
+}
+.wm-comparison-heading {
+  font-size: 0.72rem;
+  margin: 0.25rem 0 0;
+}
+.wm-art-button {
+  padding: 0;
+  border: 1px solid #8c6a2c66;
+  background: var(--wm-paper);
+  text-align: left;
+  border-radius: 3px;
+  overflow: hidden;
+  align-self: start;
+  color: var(--wm-ink);
+  cursor: zoom-in !important;
+}
+.wm-art-button img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16/10;
+  object-fit: contain;
+  display: block;
+  background: #d9cbae;
+}
+.wm-art-caption {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.25rem;
+  padding: 0.4rem;
+  font-size: 0.65rem;
+  line-height: 1.4;
+}
+.wm-art-tag {
+  background: #bfb0cf;
+  color: var(--wm-ink);
+  border: 0;
+  margin: 0 0.25rem 0.25rem 0;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+.wm-art-tag[data-kind="in-game"] {
+  color: var(--wm-raised);
+  background: var(--wm-ink);
+}
+.wm-empty {
+  border: 1px dashed var(--wm-lavender);
+  border-radius: 4px;
+  padding: 0.7rem;
+  font-size: 0.78rem;
+  color: #4a4052;
+}
+.wm-note {
+  font-size: 0.73rem;
+  font-style: italic;
+  color: #4a4052;
+}
+.wm-panel-actions,
+.wm-zones {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-top: 0.75rem;
+}
+.wm-panel-actions a {
+  color: var(--wm-ink);
+  font-size: 0.74rem;
+  align-self: center;
+}
+.wm-zones-label {
+  width: 100%;
+  margin-bottom: 0;
+  font-size: 0.75rem;
+}
+.wm-lightbox {
+  padding: 0;
+  width: min(1140px, 96vw);
+  max-width: 96vw;
+  max-height: 94dvh;
+  color: var(--wm-raised);
+  background: #1b1720;
+  border: 1px solid var(--wm-ochre);
+  border-radius: 0.5rem;
+  overflow: auto;
+  box-shadow: 0 20px 90px #0008;
+}
+.wm-lightbox::backdrop {
+  background: #1b1720e6;
+}
+.wm-lightbox-inner {
+  padding: 1rem;
+}
+.wm-lightbox header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.8rem;
+}
+.wm-lightbox h2 {
+  font:
+    500 1.4rem/1.2 var(--font-display),
+    Georgia,
+    serif;
+  color: var(--wm-raised);
+  margin: 0;
+}
+.wm-lightbox button {
+  color: var(--wm-ink);
+  padding: 0.5rem;
+  font-size: 0.85rem;
+}
+.wm-lightbox figure {
+  margin: 0.8rem 0;
+}
+.wm-lightbox figure img {
+  display: block;
+  width: 100%;
+  max-height: 66dvh;
+  object-fit: contain;
+  background: #151219;
+  min-height: 120px;
+}
+.wm-lightbox figcaption {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.35rem;
+  font-size: 0.8rem;
+  line-height: 1.5;
+  color: var(--wm-raised);
+  margin-top: 0.7rem;
+}
+.wm-lightbox-controls,
+.wm-lightbox-kinds {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.7rem;
+  margin-top: 0.7rem;
+}
+.wm-lightbox-kinds button[aria-pressed="true"] {
+  background: #bfb0cf;
+}
+.wm-lightbox-controls output {
+  font-size: 0.8rem;
+}
+@media (max-width: 719px) {
+  .wm-stage {
+    height: auto;
+    aspect-ratio: 4/3;
+  }
+  .wm-stage.has-selection {
+    height: 640px;
+    aspect-ratio: auto;
+  }
+  .wm-stage .wm-controls {
+    display: flex;
+    top: auto;
+    left: auto;
+    right: 6px;
+    bottom: 6px;
+  }
+  .wm-stage .wm-zoom {
+    top: auto;
+    right: auto;
+    bottom: 6px;
+    left: 6px;
+  }
+  .wm-stage.has-selection .wm-controls,
+  .wm-stage.has-selection .wm-zoom {
+    bottom: calc(56% + 6px);
+  }
+  .wm-stage.is-mobile-overview .wm-pin-label {
+    font-size: 12px;
+    line-height: 1.2;
+    padding: 1px 4px;
+  }
+  .wm-stage.is-mobile-overview
+    .wm-pin:not([data-overview-label])
+    .wm-pin-label {
+    display: none;
+  }
+
+  .wm-panel {
+    top: auto;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    width: auto;
+    height: 56%;
+    border-radius: 0.8rem 0.8rem 0 0;
+    border-bottom: 0;
+  }
+  .wm-pin {
+    width: 44px;
+    height: 44px;
+  }
+  .wm-panel-header {
+    padding: 0.7rem 0.8rem 0.5rem;
+  }
+  .wm-panel-content {
+    padding: 0.65rem 0.8rem;
+  }
+  .wm-panel-header h2 {
+    font-size: 1.4rem;
+  }
+  .wm-help {
+    font-size: 0.7rem;
+  }
+  .wm-lightbox-inner {
+    padding: 0.7rem;
+  }
+  .wm-lightbox h2 {
+    font-size: 1.1rem;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .world-map * {
+    scroll-behavior: auto !important;
+    transition: none !important;
+    animation: none !important;
+  }
+}
+</style>

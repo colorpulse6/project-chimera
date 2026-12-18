@@ -1,0 +1,58 @@
+{
+  "id": "neo-veridia",
+  "name": "Neo-Veridia",
+  "continent": "Ferrus Magna",
+  "status": "unbuilt",
+  "basis": "proposal",
+  "act": "Act III",
+  "weather": [
+    "Ash haze",
+    "Smog drizzle"
+  ],
+  "blurb": "The layered city built inside precursor industrial ruins: Upper City, Undercity, the Broken Spire.",
+  "map": {
+    "x": 1328,
+    "y": 756
+  },
+  "label": "r",
+  "showFromZoom": 1,
+  "art": [
+    {
+      "src": "/media/world-map/art/rex-ferrus-magna-v2-8c43bf2c78.webp",
+      "thumbnail": "/media/world-map/art/rex-ferrus-magna-v2-8c43bf2c78-thumb.webp",
+      "width": 1536,
+      "height": 1024,
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sha256": "8c43bf2c7801fd0c0c8783a09374c2ed99309d9311191139a0227f10b11de24f",
+      "kind": "concept",
+      "caption": "Rex in Ferrus Magna, concept v2",
+      "approved": true
+    },
+    {
+      "src": "/media/world-map/art/rex-ferrus-magna-v1-4d654a6897.webp",
+      "thumbnail": "/media/world-map/art/rex-ferrus-magna-v1-4d654a6897-thumb.webp",
+      "width": 1536,
+      "height": 1024,
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sha256": "4d654a6897979fe6ee079207c6f6188f2583aea22f5e2fe07053f07724868934",
+      "kind": "concept",
+      "caption": "Rex in Ferrus Magna, concept v1",
+      "approved": true
+    },
+    {
+      "src": "/media/world-map/art/four-regions-ferrus-magna-neo-veridia-2ff095ec46.webp",
+      "thumbnail": "/media/world-map/art/four-regions-ferrus-magna-neo-veridia-2ff095ec46-thumb.webp",
+      "width": 756,
+      "height": 442,
+      "sourceWidth": 756,
+      "sourceHeight": 442,
+      "sha256": "2ff095ec467de08bbc0fae61d888ec98a465b233e8e4131c0f35ac907cc0cf65",
+      "kind": "concept",
+      "caption": "Early four-regions panel: Ferrus Magna / Neo-Veridia, industrial harbour",
+      "approved": true
+    }
+  ],
+  "note": "From the 2025 drafts; not canon. On the lower Ferrus Magna landmass in the approved Option A map."
+}

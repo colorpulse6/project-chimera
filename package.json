@@ -11,7 +11,8 @@
     "check": "astro check",
     "test": "node tools/test-seo.mjs && python3 tools/test-discovery.py && node tools/test-record-links.mjs && node tools/test-record-pages.mjs",
     "test:browser": "node tools/test-seo-browser.mjs",
-    "test:update": "node tools/test-update-lifecycle.mjs"
+    "test:update": "node tools/test-update-lifecycle.mjs",
+    "test:world-map": "node tools/test-world-map.mjs"
   },
   "dependencies": {
     "@astrojs/rss": "^4.0.19",

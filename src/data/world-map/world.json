@@ -1,0 +1,46 @@
+{
+  "baseMap": {
+    "preview": "/media/world-map/world-v3-preview.webp",
+    "src": "/media/world-map/world-v3-full.webp",
+    "size": [
+      4096,
+      3072
+    ],
+    "grid": [
+      1600,
+      1200
+    ],
+    "layout": "A",
+    "approved": true,
+    "approvedBy": "Nic, 17 Dec 2026, 19:27 CET",
+    "sha256": "3c40bc4c6864231e11a5964135d9c5bf9b848cbb7821a33f016dad59c9473819"
+  },
+  "visibility": "local-preview",
+  "regions": [
+    "havenwood",
+    "lumina",
+    "spillway",
+    "cove",
+    "long-road",
+    "high-pass",
+    "desert",
+    "salt-road",
+    "kesler-pi",
+    "zephyr",
+    "aethelburg",
+    "osnis",
+    "white-lamps",
+    "hanging-sea",
+    "archive",
+    "shadow",
+    "colossus",
+    "hush",
+    "rustwater",
+    "neo-veridia",
+    "sylvandell",
+    "whisperwind",
+    "krystallos",
+    "shifting-wastes"
+  ],
+  "approvalScope": "Selected for Nic-approved local map build, 17 Dec 2026; not permission to publish or final game/art acceptance"
+}

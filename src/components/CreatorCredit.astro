@@ -19,6 +19,12 @@
   .by { color: var(--fg-soft); font-family: var(--font-body); font-size: 0.7rem; }
   .coffee { gap: 0.4rem; padding-left: 0.75rem; border-left: var(--rule); }
   .coffee svg { flex: none; color: var(--ochre); }
+  /* The world map owns the viewport. Keep its credit in the page footer flow. */
+  :global(body:has([data-world-map])) .creator-credit {
+    position: static;
+    width: fit-content;
+    margin: 0.5rem auto 2rem;
+  }
   @media (max-width: 30rem) {
     .creator-credit { right: calc(0.65rem + env(safe-area-inset-right, 0px)); gap: 0.5rem; max-width: calc(100% - 1.3rem); padding-inline: 0.5rem; font-size: 0.72rem; }
     .creator { font-size: 0.85rem; }

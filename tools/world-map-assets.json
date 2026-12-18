@@ -1,0 +1,1161 @@
+{
+  "approval": "Selected for Nic-approved local map build, 17 Dec 2026; not permission to publish or final game/art acceptance",
+  "baseMap": {
+    "root": "project",
+    "source": "fresh-game/concepts/2026-12-17-world-map/candidates/WM-A1-world-base-map-v3.png"
+  },
+  "art": [
+    {
+      "region": "havenwood",
+      "kind": "concept",
+      "root": "project",
+      "source": "canon/havenwood-town/art/havenwood-town-v3.png",
+      "caption": "Havenwood, v3 painting",
+      "approved": true
+    },
+    {
+      "region": "havenwood",
+      "kind": "concept",
+      "root": "site",
+      "source": "src/assets/media/painting-courtyard-concept.jpg",
+      "caption": "The Havenwood courtyard, concept painting",
+      "approved": true
+    },
+    {
+      "region": "havenwood",
+      "kind": "concept",
+      "root": "project",
+      "source": "fresh-game/concepts/2026-12-17-havenwood-canal-quarter/01-canal-market-establishing.png",
+      "caption": "Canal market, establishing candidate",
+      "approved": true
+    },
+    {
+      "region": "havenwood",
+      "kind": "concept",
+      "root": "project",
+      "source": "fresh-game/concepts/2026-12-17-havenwood-canal-quarter/02-bridge-street-market-eyelevel.png",
+      "caption": "Bridge street market, candidate",
+      "approved": true
+    },
+    {
+      "region": "havenwood",
+      "kind": "concept",
+      "root": "project",
+      "source": "fresh-game/concepts/2026-12-17-havenwood-canal-quarter/03-canal-toll-gate-lock.png",
+      "caption": "Canal toll gate and lock, candidate",
+      "approved": true
+    },
+    {
+      "region": "havenwood",
+      "kind": "concept",
+      "root": "project",
+      "source": "docs/concepts/2026-09-06-havenwood-3d-direction.png",
+      "caption": "Havenwood, earlier 3D direction",
+      "approved": true
+    },
+    {
+      "region": "havenwood",
+      "kind": "in-game",
+      "root": "site",
+      "source": "src/assets/media/courtyard-kai-cape.jpg",
+      "caption": "Courtyard with Kai, the Shopkeeper and Child",
+      "approved": true
+    },
+    {
+      "region": "havenwood",
+      "kind": "in-game",
+      "root": "site",
+      "source": "src/assets/media/harbour-kai.jpg",
+      "caption": "Kai on the harbour quay",
+      "approved": true
+    },
+    {
+      "region": "havenwood",
+      "kind": "in-game",
+      "root": "evidence",
+      "source": "r13-weather-daynight-20261217/run-r13b/daynight-user/Saved/Screenshots/MacEditor/HighresScreenshot00000.png",
+      "caption": "Trail arch at rose-gold dawn, 05:55; 17 Dec r13 (editor-game capture)",
+      "approved": true
+    },
+    {
+      "region": "havenwood",
+      "kind": "in-game",
+      "root": "evidence",
+      "source": "r13-weather-daynight-20261217/run-r13b/daynight-user/Saved/Screenshots/MacEditor/HighresScreenshot00001.png",
+      "caption": "Havenwood Gate Veranda at sunset; 17 Dec r13 (editor-game capture)",
+      "approved": true
+    },
+    {
+      "region": "havenwood",
+      "kind": "in-game",
+      "root": "evidence",
+      "source": "r13-weather-daynight-20261217/run-r13b/daynight-user/Saved/Screenshots/MacEditor/HighresScreenshot00002.png",
+      "caption": "Moonlit night with stars; 17 Dec r13 (editor-game capture)",
+      "approved": true
+    },
+    {
+      "region": "havenwood",
+      "kind": "in-game",
+      "root": "evidence",
+      "source": "r13-weather-daynight-20261217/run-r13b/daynight-user/Saved/Screenshots/MacEditor/HighresScreenshot00003.png",
+      "caption": "Harbour in rain; 17 Dec r13 (editor-game capture)",
+      "approved": true
+    },
+    {
+      "region": "havenwood",
+      "kind": "in-game",
+      "root": "evidence",
+      "source": "r14-morrowind-rain-road-20261217/run-r14c/visual-user/Saved/Screenshots/MacEditor/HighresScreenshot00000.png",
+      "caption": "Rain across the veranda; 17 Dec r14c (editor-game capture)",
+      "approved": true
+    },
+    {
+      "region": "havenwood",
+      "kind": "in-game",
+      "root": "evidence",
+      "source": "r14-morrowind-rain-road-20261217/run-r14c/visual-user/Saved/Screenshots/MacEditor/HighresScreenshot00001.png",
+      "caption": "Veranda at night in rain; lanterns remain dim; 17 Dec r14c (editor-game capture)",
+      "approved": true
+    },
+    {
+      "region": "havenwood",
+      "kind": "in-game",
+      "root": "evidence",
+      "source": "r14-morrowind-rain-road-20261217/run-r14c/visual-user/Saved/Screenshots/MacEditor/HighresScreenshot00002.png",
+      "caption": "Valley stairs in afternoon light; 17 Dec r14c (editor-game capture)",
+      "approved": true
+    },
+    {
+      "region": "havenwood",
+      "kind": "in-game",
+      "root": "evidence",
+      "source": "r14-morrowind-rain-road-20261217/run-r14c/visual-user/Saved/Screenshots/MacEditor/HighresScreenshot00003.png",
+      "caption": "Trail arch and coastal viaduct by day; 17 Dec r14c (editor-game capture)",
+      "approved": true
+    },
+    {
+      "region": "havenwood",
+      "kind": "in-game",
+      "root": "evidence",
+      "source": "r14-morrowind-rain-road-20261217/run-r14c/visual-user/Saved/Screenshots/MacEditor/HighresScreenshot00004.png",
+      "caption": "Coastal viaduct at sunset; rough road finish; 17 Dec r14c (editor-game capture)",
+      "approved": true
+    },
+    {
+      "region": "havenwood",
+      "kind": "in-game",
+      "root": "evidence",
+      "source": "r14-morrowind-rain-road-20261217/run-r14c/visual-user/Saved/Screenshots/MacEditor/HighresScreenshot00005.png",
+      "caption": "Trail arch at night; lanterns remain dim; 17 Dec r14c (editor-game capture)",
+      "approved": true
+    },
+    {
+      "region": "havenwood",
+      "kind": "in-game",
+      "root": "evidence",
+      "source": "r15-world-pop-20261217/run-r15d/visual-user/Saved/Screenshots/MacEditor/HighresScreenshot00000.png",
+      "caption": "Courtyard at indigo night; windows still dark; 17 Dec r15d (editor-game capture)",
+      "approved": true
+    },
+    {
+      "region": "havenwood",
+      "kind": "in-game",
+      "root": "evidence",
+      "source": "r15-world-pop-20261217/run-r15d/visual-user/Saved/Screenshots/MacEditor/HighresScreenshot00005.png",
+      "caption": "Veranda caravan camp; 17 Dec r15d (editor-game capture)",
+      "approved": true
+    },
+    {
+      "region": "lumina",
+      "kind": "concept",
+      "root": "project",
+      "source": "studies/painted-slice/world-design/town/lumina-garden.png",
+      "caption": "Lumina’s still garden, concept painting",
+      "approved": true
+    },
+    {
+      "region": "lumina",
+      "kind": "concept",
+      "root": "project",
+      "source": "studies/painted-slice/world-design/town/lumina-garden-v1.png",
+      "caption": "Lumina garden, earlier painting",
+      "approved": true
+    },
+    {
+      "region": "lumina",
+      "kind": "concept",
+      "root": "project",
+      "source": "fresh-game/briefs/2026-10-22-scale-up/estate/estate-approach-a.png",
+      "caption": "Estate approach, concept A",
+      "approved": true
+    },
+    {
+      "region": "lumina",
+      "kind": "concept",
+      "root": "project",
+      "source": "fresh-game/briefs/2026-10-22-scale-up/estate/estate-approach-b.png",
+      "caption": "Estate approach, concept B",
+      "approved": true
+    },
+    {
+      "region": "lumina",
+      "kind": "concept",
+      "root": "project",
+      "source": "fresh-game/briefs/2026-10-22-scale-up/estate/estate-approach-c.png",
+      "caption": "Estate approach, concept C",
+      "approved": true
+    },
+    {
+      "region": "lumina",
+      "kind": "in-game",
+      "root": "site",
+      "source": "src/assets/media/garden-kai.jpg",
+      "caption": "Kai on the garden terrace",
+      "approved": true
+    },
+    {
+      "region": "lumina",
+      "kind": "in-game",
+      "root": "site",
+      "source": "src/assets/media/estate-gate-kai.jpg",
+      "caption": "Kai at the estate gate",
+      "approved": true
+    },
+    {
+      "region": "spillway",
+      "kind": "concept",
+      "root": "drive",
+      "source": "spillway/01-establishing-stacked-bowl.jpg",
+      "caption": "Spillway idea, not canon: 01 establishing stacked bowl",
+      "approved": true
+    },
+    {
+      "region": "spillway",
+      "kind": "concept",
+      "root": "drive",
+      "source": "spillway/01-alt-establishing-rooftops.jpg",
+      "caption": "Spillway idea, not canon: 01 alt establishing rooftops",
+      "approved": true
+    },
+    {
+      "region": "spillway",
+      "kind": "concept",
+      "root": "drive",
+      "source": "spillway/02-street-crush.jpg",
+      "caption": "Spillway idea, not canon: 02 street crush",
+      "approved": true
+    },
+    {
+      "region": "spillway",
+      "kind": "concept",
+      "root": "drive",
+      "source": "spillway/02-alt-street-with-rats.jpg",
+      "caption": "Spillway idea, not canon: 02 alt street with rats",
+      "approved": true
+    },
+    {
+      "region": "spillway",
+      "kind": "concept",
+      "root": "drive",
+      "source": "spillway/03-the-source-well.jpg",
+      "caption": "Spillway idea, not canon: 03 the source well",
+      "approved": true
+    },
+    {
+      "region": "spillway",
+      "kind": "concept",
+      "root": "drive",
+      "source": "spillway/04-market.jpg",
+      "caption": "Spillway idea, not canon: 04 market",
+      "approved": true
+    },
+    {
+      "region": "spillway",
+      "kind": "concept",
+      "root": "drive",
+      "source": "spillway/r2-01-night-bowl.jpg",
+      "caption": "Spillway idea, not canon: r2 01 night bowl",
+      "approved": true
+    },
+    {
+      "region": "spillway",
+      "kind": "concept",
+      "root": "drive",
+      "source": "spillway/r2-02-rat-king-knot.jpg",
+      "caption": "Spillway idea, not canon: r2 02 rat king knot",
+      "approved": true
+    },
+    {
+      "region": "spillway",
+      "kind": "concept",
+      "root": "drive",
+      "source": "spillway/r2-03-fused-doorway.jpg",
+      "caption": "Spillway idea, not canon: r2 03 fused doorway",
+      "approved": true
+    },
+    {
+      "region": "spillway",
+      "kind": "concept",
+      "root": "drive",
+      "source": "spillway/r2-04-feeding-cellar.jpg",
+      "caption": "Spillway idea, not canon: r2 04 feeding cellar",
+      "approved": true
+    },
+    {
+      "region": "spillway",
+      "kind": "concept",
+      "root": "drive",
+      "source": "spillway/r2-05-birth-pit.jpg",
+      "caption": "Spillway idea, not canon: r2 05 birth pit",
+      "approved": true
+    },
+    {
+      "region": "cove",
+      "kind": "concept",
+      "root": "project",
+      "source": "fresh-game/concepts/2026-12-08-round-6-art/waiting-settlement/WS-A1-causeway.png",
+      "caption": "WS-A1-causeway; 8 Dec concept candidate, not canon acceptance",
+      "approved": true
+    },
+    {
+      "region": "cove",
+      "kind": "concept",
+      "root": "project",
+      "source": "fresh-game/concepts/2026-12-08-round-6-art/waiting-settlement/WS-A2-causeway.png",
+      "caption": "WS-A2-causeway; 8 Dec concept candidate, not canon acceptance",
+      "approved": true
+    },
+    {
+      "region": "cove",
+      "kind": "concept",
+      "root": "project",
+      "source": "fresh-game/concepts/2026-12-08-round-6-art/waiting-settlement/WS-A3-causeway-wide.png",
+      "caption": "WS-A3-causeway-wide; 8 Dec concept candidate, not canon acceptance",
+      "approved": true
+    },
+    {
+      "region": "cove",
+      "kind": "in-game",
+      "root": "site",
+      "source": "src/assets/media/cove-dec12-square.jpg",
+      "caption": "Keepers’ Cove square; 12 Dec internal build",
+      "approved": true
+    },
+    {
+      "region": "cove",
+      "kind": "in-game",
+      "root": "site",
+      "source": "src/assets/media/combined-dec14-laundry.jpg",
+      "caption": "Laundry beside a cottage door; internal build",
+      "approved": true
+    },
+    {
+      "region": "long-road",
+      "kind": "concept",
+      "root": "project",
+      "source": "canon/long-road/art/long-road-v3.png",
+      "caption": "long road v3, concept painting",
+      "approved": true
+    },
+    {
+      "region": "long-road",
+      "kind": "concept",
+      "root": "project",
+      "source": "canon/long-road/art/01-the-long-road.png",
+      "caption": "01 the long road, concept painting",
+      "approved": true
+    },
+    {
+      "region": "long-road",
+      "kind": "concept",
+      "root": "project",
+      "source": "canon/long-road/art/01-the-river-crossing.png",
+      "caption": "01 the river crossing, concept painting",
+      "approved": true
+    },
+    {
+      "region": "long-road",
+      "kind": "concept",
+      "root": "project",
+      "source": "canon/long-road/art/02-the-hidden-hollow.png",
+      "caption": "02 the hidden hollow, concept painting",
+      "approved": true
+    },
+    {
+      "region": "long-road",
+      "kind": "concept",
+      "root": "project",
+      "source": "canon/long-road/art/03-beneath-the-ring.png",
+      "caption": "03 beneath the ring, concept painting",
+      "approved": true
+    },
+    {
+      "region": "long-road",
+      "kind": "concept",
+      "root": "project",
+      "source": "canon/long-road/art/04-the-roadside-repair-v1.png",
+      "caption": "04 the roadside repair v1, concept painting",
+      "approved": true
+    },
+    {
+      "region": "long-road",
+      "kind": "concept",
+      "root": "project",
+      "source": "canon/long-road/art/04-the-roadside-repair-v2.png",
+      "caption": "04 the roadside repair v2, concept painting",
+      "approved": true
+    },
+    {
+      "region": "long-road",
+      "kind": "in-game",
+      "root": "site",
+      "source": "src/assets/media/longroad6-river.jpg",
+      "caption": "Long Road: river",
+      "approved": true
+    },
+    {
+      "region": "long-road",
+      "kind": "in-game",
+      "root": "site",
+      "source": "src/assets/media/longroad6-arrival.jpg",
+      "caption": "Long Road: arrival",
+      "approved": true
+    },
+    {
+      "region": "long-road",
+      "kind": "in-game",
+      "root": "site",
+      "source": "src/assets/media/longroad6-hollow.jpg",
+      "caption": "Long Road: hollow",
+      "approved": true
+    },
+    {
+      "region": "long-road",
+      "kind": "in-game",
+      "root": "site",
+      "source": "src/assets/media/longroad6-repair.jpg",
+      "caption": "Long Road: repair",
+      "approved": true
+    },
+    {
+      "region": "high-pass",
+      "kind": "concept",
+      "root": "project",
+      "source": "canon/high-pass/art/high-pass-v3.png",
+      "caption": "high pass v3, concept painting",
+      "approved": true
+    },
+    {
+      "region": "high-pass",
+      "kind": "concept",
+      "root": "project",
+      "source": "canon/high-pass/art/02-the-high-pass.png",
+      "caption": "02 the high pass, concept painting",
+      "approved": true
+    },
+    {
+      "region": "high-pass",
+      "kind": "concept",
+      "root": "project",
+      "source": "canon/high-pass/art/route/route-01-cove-farms.jpg",
+      "caption": "route 01 cove farms, route painting",
+      "approved": true
+    },
+    {
+      "region": "high-pass",
+      "kind": "concept",
+      "root": "project",
+      "source": "canon/high-pass/art/route/route-02-ridge-road.jpg",
+      "caption": "route 02 ridge road, route painting",
+      "approved": true
+    },
+    {
+      "region": "high-pass",
+      "kind": "concept",
+      "root": "project",
+      "source": "canon/high-pass/art/route/route-03-lakeshore.jpg",
+      "caption": "route 03 lakeshore, route painting",
+      "approved": true
+    },
+    {
+      "region": "high-pass",
+      "kind": "concept",
+      "root": "project",
+      "source": "canon/high-pass/art/route/route-04-final-climb.jpg",
+      "caption": "route 04 final climb, route painting",
+      "approved": true
+    },
+    {
+      "region": "high-pass",
+      "kind": "in-game",
+      "root": "site",
+      "source": "src/assets/media/par14-highpass-lake.jpg",
+      "caption": "Kai and Rex beside the High Pass lake and arch",
+      "approved": true
+    },
+    {
+      "region": "high-pass",
+      "kind": "in-game",
+      "root": "site",
+      "source": "src/assets/media/olive-nov22-clear-lake.jpg",
+      "caption": "Clear lake view; 22 Nov",
+      "approved": true
+    },
+    {
+      "region": "high-pass",
+      "kind": "in-game",
+      "root": "site",
+      "source": "src/assets/media/r12-dec17-climb.jpg",
+      "caption": "Grounded mountain climb; 17 Dec r12",
+      "approved": true
+    },
+    {
+      "region": "high-pass",
+      "kind": "in-game",
+      "root": "evidence",
+      "source": "world-polish-20261211/run-r5/shots-user/Saved/Screenshots/MacEditor/HighresScreenshot00008.png",
+      "caption": "Lakeshore dock; 11 Dec editor-game capture",
+      "approved": true
+    },
+    {
+      "region": "desert",
+      "kind": "concept",
+      "root": "project",
+      "source": "backgrounds/desert_wastes.png",
+      "caption": "Older desert illustration; not a dedicated Opening desert painting",
+      "approved": true
+    },
+    {
+      "region": "desert",
+      "kind": "concept",
+      "root": "project",
+      "source": "characters/desert_plateau.png",
+      "caption": "Older desert plateau illustration; not a dedicated Opening desert painting",
+      "approved": true
+    },
+    {
+      "region": "desert",
+      "kind": "in-game",
+      "root": "site",
+      "source": "src/assets/media/desert-arrival.jpg",
+      "caption": "Opening desert arrival",
+      "approved": true
+    },
+    {
+      "region": "desert",
+      "kind": "in-game",
+      "root": "site",
+      "source": "src/assets/media/par12-desert-arrival.jpg",
+      "caption": "Opening desert arrival (par12)",
+      "approved": true
+    },
+    {
+      "region": "salt-road",
+      "kind": "concept",
+      "root": "project",
+      "source": "canon/salt-road/art/salt-road-v3.png",
+      "caption": "salt road v3, concept painting",
+      "approved": true
+    },
+    {
+      "region": "salt-road",
+      "kind": "concept",
+      "root": "project",
+      "source": "canon/salt-road/art/04-the-salt-road.png",
+      "caption": "04 the salt road, concept painting",
+      "approved": true
+    },
+    {
+      "region": "salt-road",
+      "kind": "concept",
+      "root": "project",
+      "source": "fresh-game/concepts/2026-11-04-round-1-desert/candidates/C1-salt-road-walkup.png",
+      "caption": "Salt Road walkup C1, concept candidate",
+      "approved": true
+    },
+    {
+      "region": "salt-road",
+      "kind": "concept",
+      "root": "project",
+      "source": "fresh-game/concepts/2026-11-04-round-1-desert/candidates/C2-salt-road-walkup.png",
+      "caption": "Salt Road walkup C2, concept candidate",
+      "approved": true
+    },
+    {
+      "region": "salt-road",
+      "kind": "concept",
+      "root": "project",
+      "source": "fresh-game/concepts/2026-11-04-round-1-desert/candidates/C3-salt-road-walkup.png",
+      "caption": "Salt Road walkup C3, concept candidate",
+      "approved": true
+    },
+    {
+      "region": "salt-road",
+      "kind": "in-game",
+      "root": "site",
+      "source": "src/assets/media/salt-road-cp2-spurs.jpg",
+      "caption": "Salt Road trail with buried hull spurs",
+      "approved": true
+    },
+    {
+      "region": "salt-road",
+      "kind": "in-game",
+      "root": "evidence",
+      "source": "r15-world-pop-20261217/run-r15d/visual-user/Saved/Screenshots/MacEditor/HighresScreenshot00004.png",
+      "caption": "Silent Guard on the salt flats; 17 Dec r15d editor-game capture",
+      "approved": true
+    },
+    {
+      "region": "kesler-pi",
+      "kind": "concept",
+      "root": "project",
+      "source": "fresh-game/concepts/2026-11-04-round-1-desert/candidates/A12-city-exterior.png",
+      "caption": "Kesler Pi, A12 city exterior; Nic’s pick, 5 Nov",
+      "approved": true
+    },
+    {
+      "region": "kesler-pi",
+      "kind": "concept",
+      "root": "project",
+      "source": "fresh-game/concepts/2026-11-04-round-1-desert/candidates/A1-city-exterior.png",
+      "caption": "A1 city exterior, concept candidate",
+      "approved": true
+    },
+    {
+      "region": "kesler-pi",
+      "kind": "concept",
+      "root": "project",
+      "source": "fresh-game/concepts/2026-11-04-round-1-desert/candidates/B1-deck-market.png",
+      "caption": "B1 deck market, concept candidate",
+      "approved": true
+    },
+    {
+      "region": "kesler-pi",
+      "kind": "concept",
+      "root": "project",
+      "source": "fresh-game/concepts/2026-10-25-desert-corsairs/01-desert-dreadnought-city.png",
+      "caption": "01 desert dreadnought city, earlier concept",
+      "approved": true
+    },
+    {
+      "region": "kesler-pi",
+      "kind": "concept",
+      "root": "project",
+      "source": "fresh-game/concepts/2026-10-25-desert-corsairs/02-the-bilge-undercity.png",
+      "caption": "02 the bilge undercity, earlier concept",
+      "approved": true
+    },
+    {
+      "region": "kesler-pi",
+      "kind": "concept",
+      "root": "project",
+      "source": "fresh-game/concepts/2026-11-05-round-2-salt-road-exterior/KP-E2-spurs-ref.png",
+      "caption": "KP-E2-spurs-ref, exterior concept reference",
+      "approved": true
+    },
+    {
+      "region": "kesler-pi",
+      "kind": "concept",
+      "root": "project",
+      "source": "fresh-game/concepts/2026-11-05-round-2-salt-road-exterior/KP-E3-threshold-ref.png",
+      "caption": "KP-E3-threshold-ref, exterior concept reference",
+      "approved": true
+    },
+    {
+      "region": "kesler-pi",
+      "kind": "concept",
+      "root": "project",
+      "source": "fresh-game/concepts/2026-12-08-round-6-art/kesler-pi/KP-I1-threshold-stack.png",
+      "caption": "KP-I1-threshold-stack, interior concept candidate",
+      "approved": true
+    },
+    {
+      "region": "kesler-pi",
+      "kind": "concept",
+      "root": "project",
+      "source": "fresh-game/concepts/2026-12-08-round-6-art/kesler-pi/KP-I2-bilge-descent.png",
+      "caption": "KP-I2-bilge-descent, interior concept candidate",
+      "approved": true
+    },
+    {
+      "region": "kesler-pi",
+      "kind": "concept",
+      "root": "project",
+      "source": "fresh-game/concepts/2026-12-11-round-6-art/cities/DPC-01.png",
+      "caption": "DPC-01, city concept candidate",
+      "approved": true
+    },
+    {
+      "region": "kesler-pi",
+      "kind": "concept",
+      "root": "project",
+      "source": "fresh-game/concepts/2026-12-11-round-6-art/cities/DPC-02.png",
+      "caption": "DPC-02, city concept candidate",
+      "approved": true
+    },
+    {
+      "region": "kesler-pi",
+      "kind": "in-game",
+      "root": "evidence",
+      "source": "kesler-pi-20261211/run-r2/shots-user/Saved/Screenshots/MacEditor/HighresScreenshot00001.png",
+      "caption": "Kai facing Kesler Pi; 11 Dec full-size capture; development overlay retained",
+      "approved": true
+    },
+    {
+      "region": "kesler-pi",
+      "kind": "in-game",
+      "root": "evidence",
+      "source": "r11-polish-20261214/run-final-r11/world-user/Saved/Screenshots/MacEditor/HighresScreenshot00003.png",
+      "caption": "Kesler Pi looking toward the shrouded Colossus; 14 Dec (editor-game capture)",
+      "approved": true
+    },
+    {
+      "region": "kesler-pi",
+      "kind": "in-game",
+      "root": "evidence",
+      "source": "m2ws-citizens-20261211/run-r8/shots-user/Saved/Screenshots/MacEditor/HighresScreenshot00007.png",
+      "caption": "Bazaar Deck interior; 11 Dec internal capture",
+      "approved": true
+    },
+    {
+      "region": "kesler-pi",
+      "kind": "in-game",
+      "root": "evidence",
+      "source": "r11-polish-20261214/run-final-r11/world-user/Saved/Screenshots/MacEditor/HighresScreenshot00002.png",
+      "caption": "Kesler Pi hull ribs and sails; 14 Dec wide horizon view (editor-game capture)",
+      "approved": true
+    },
+    {
+      "region": "zephyr",
+      "kind": "concept",
+      "root": "drive",
+      "source": "four-regions/crops/four-regions-shifting-wastes-zephyr.png",
+      "caption": "Early four-regions panel: Shifting Wastes / Zephyr; shared concept, not a dedicated set",
+      "approved": true
+    },
+    {
+      "region": "shifting-wastes",
+      "kind": "concept",
+      "root": "drive",
+      "source": "four-regions/crops/four-regions-shifting-wastes-zephyr.png",
+      "caption": "Early four-regions panel: Shifting Wastes / Zephyr; shared concept",
+      "approved": true
+    },
+    {
+      "region": "sylvandell",
+      "kind": "concept",
+      "root": "drive",
+      "source": "four-regions/crops/four-regions-sylvandell-krystallos.png",
+      "caption": "Early four-regions panel: Sylvandell / Krystallos; shared concept",
+      "approved": true
+    },
+    {
+      "region": "krystallos",
+      "kind": "concept",
+      "root": "drive",
+      "source": "four-regions/crops/four-regions-sylvandell-krystallos.png",
+      "caption": "Early four-regions panel: Sylvandell / Krystallos; no separate Krystallos painting found",
+      "approved": true
+    },
+    {
+      "region": "aethelburg",
+      "kind": "concept",
+      "root": "project",
+      "source": "fresh-game/concepts/2026-12-08-round-6-art/aethelburg/AE-A2-morning-tables.png",
+      "caption": "AE-A2-morning-tables; Nic selected 8 Dec",
+      "approved": true
+    },
+    {
+      "region": "aethelburg",
+      "kind": "concept",
+      "root": "project",
+      "source": "fresh-game/concepts/2026-12-08-round-6-art/aethelburg/AE-A1-gateway-spire.png",
+      "caption": "AE-A1-gateway-spire, concept candidate",
+      "approved": true
+    },
+    {
+      "region": "aethelburg",
+      "kind": "concept",
+      "root": "project",
+      "source": "fresh-game/concepts/2026-12-11-round-6-art/cities/AB-01.png",
+      "caption": "AB-01, city concept candidate",
+      "approved": true
+    },
+    {
+      "region": "aethelburg",
+      "kind": "concept",
+      "root": "project",
+      "source": "fresh-game/concepts/2026-12-11-round-6-art/cities/AB-02.png",
+      "caption": "AB-02, city concept candidate",
+      "approved": true
+    },
+    {
+      "region": "aethelburg",
+      "kind": "concept",
+      "root": "project",
+      "source": "fresh-game/concepts/2026-12-11-round-6-art/cities/AB-SQUARE-01.png",
+      "caption": "AB-SQUARE-01, city concept candidate",
+      "approved": true
+    },
+    {
+      "region": "aethelburg",
+      "kind": "in-game",
+      "root": "evidence",
+      "source": "kesler-pi-20261211/run-r2/shots-user/Saved/Screenshots/MacEditor/HighresScreenshot00005.png",
+      "caption": "Aethelburg valley approach, full-size hero; 11 Dec editor-game capture",
+      "approved": true
+    },
+    {
+      "region": "aethelburg",
+      "kind": "in-game",
+      "root": "evidence",
+      "source": "kesler-pi-20261211/run-r2/shots-user/Saved/Screenshots/MacEditor/HighresScreenshot00004.png",
+      "caption": "Morning tables, full-size capture; 11 Dec editor-game capture",
+      "approved": true
+    },
+    {
+      "region": "aethelburg",
+      "kind": "in-game",
+      "root": "evidence",
+      "source": "r11-polish-20261214/run-final-r11/world-user/Saved/Screenshots/MacEditor/HighresScreenshot00000.png",
+      "caption": "Veranda arch toward Aethelburg; 14 Dec editor-game capture",
+      "approved": true
+    },
+    {
+      "region": "osnis",
+      "kind": "concept",
+      "root": "project",
+      "source": "fresh-game/concepts/2026-12-17-osnis/candidates/OS-V01-far-distance.png",
+      "caption": "OS V01 far distance, proposal",
+      "approved": true
+    },
+    {
+      "region": "osnis",
+      "kind": "concept",
+      "root": "project",
+      "source": "fresh-game/concepts/2026-12-17-osnis/candidates/OS-V02-approach.png",
+      "caption": "OS V02 approach, proposal",
+      "approved": true
+    },
+    {
+      "region": "osnis",
+      "kind": "concept",
+      "root": "project",
+      "source": "fresh-game/concepts/2026-12-17-osnis/candidates/OS-V03-breathing-mountain.png",
+      "caption": "OS V03 breathing mountain, proposal",
+      "approved": true
+    },
+    {
+      "region": "z-warm",
+      "kind": "concept",
+      "root": "project",
+      "source": "fresh-game/concepts/2026-12-17-osnis/candidates/OS-Z01-warm-snow-distance.png",
+      "caption": "OS Z01 warm snow distance, zone proposal",
+      "approved": true
+    },
+    {
+      "region": "z-warm",
+      "kind": "concept",
+      "root": "project",
+      "source": "fresh-game/concepts/2026-12-17-osnis/candidates/OS-Z02-warm-snow-close.png",
+      "caption": "OS Z02 warm snow close, zone proposal",
+      "approved": true
+    },
+    {
+      "region": "z-breath",
+      "kind": "concept",
+      "root": "project",
+      "source": "fresh-game/concepts/2026-12-17-osnis/candidates/OS-V03-breathing-mountain.png",
+      "caption": "OS V03 breathing mountain, zone proposal",
+      "approved": true
+    },
+    {
+      "region": "z-breath",
+      "kind": "concept",
+      "root": "project",
+      "source": "fresh-game/concepts/2026-12-17-osnis/candidates/OS-Z03-breathing-mountain-distance.png",
+      "caption": "OS Z03 breathing mountain distance, zone proposal",
+      "approved": true
+    },
+    {
+      "region": "z-breath",
+      "kind": "concept",
+      "root": "project",
+      "source": "fresh-game/concepts/2026-12-17-osnis/candidates/OS-Z04-breath-court-close.png",
+      "caption": "OS Z04 breath court close, zone proposal",
+      "approved": true
+    },
+    {
+      "region": "z-coolant",
+      "kind": "concept",
+      "root": "project",
+      "source": "fresh-game/concepts/2026-12-17-osnis/candidates/OS-V04-coolant-organ.png",
+      "caption": "OS V04 coolant organ, zone proposal",
+      "approved": true
+    },
+    {
+      "region": "z-coolant",
+      "kind": "concept",
+      "root": "project",
+      "source": "fresh-game/concepts/2026-12-17-osnis/candidates/OS-V04b-coolant-organ-surface.png",
+      "caption": "OS V04b coolant organ surface, zone proposal",
+      "approved": true
+    },
+    {
+      "region": "z-coolant",
+      "kind": "concept",
+      "root": "project",
+      "source": "fresh-game/concepts/2026-12-17-osnis/candidates/OS-V04c-coolant-organ-surface-huts.png",
+      "caption": "OS V04c coolant organ surface huts, zone proposal",
+      "approved": true
+    },
+    {
+      "region": "z-coolant",
+      "kind": "concept",
+      "root": "project",
+      "source": "fresh-game/concepts/2026-12-17-osnis/candidates/OS-V09-coolant-organ-interior.png",
+      "caption": "OS V09 coolant organ interior, zone proposal",
+      "approved": true
+    },
+    {
+      "region": "z-ash",
+      "kind": "concept",
+      "root": "project",
+      "source": "fresh-game/concepts/2026-12-17-osnis/candidates/OS-V05-ash-snow-bowl.png",
+      "caption": "OS V05 ash snow bowl, zone proposal",
+      "approved": true
+    },
+    {
+      "region": "z-ash",
+      "kind": "concept",
+      "root": "project",
+      "source": "fresh-game/concepts/2026-12-17-osnis/candidates/OS-Z05-ash-snow-bowl-distance.png",
+      "caption": "OS Z05 ash snow bowl distance, zone proposal",
+      "approved": true
+    },
+    {
+      "region": "z-ash",
+      "kind": "concept",
+      "root": "project",
+      "source": "fresh-game/concepts/2026-12-17-osnis/candidates/OS-Z06-ash-snow-bowl-close.png",
+      "caption": "OS Z06 ash snow bowl close, zone proposal",
+      "approved": true
+    },
+    {
+      "region": "z-static",
+      "kind": "concept",
+      "root": "project",
+      "source": "fresh-game/concepts/2026-12-17-osnis/candidates/OS-V06-static-snowfield.png",
+      "caption": "OS V06 static snowfield, zone proposal",
+      "approved": true
+    },
+    {
+      "region": "z-static",
+      "kind": "concept",
+      "root": "project",
+      "source": "fresh-game/concepts/2026-12-17-osnis/candidates/OS-Z07-static-snowfield-distance.png",
+      "caption": "OS Z07 static snowfield distance, zone proposal",
+      "approved": true
+    },
+    {
+      "region": "z-held",
+      "kind": "concept",
+      "root": "project",
+      "source": "fresh-game/concepts/2026-12-17-osnis/candidates/OS-V07-held-breath.png",
+      "caption": "OS V07 held breath, zone proposal",
+      "approved": true
+    },
+    {
+      "region": "z-held",
+      "kind": "concept",
+      "root": "project",
+      "source": "fresh-game/concepts/2026-12-17-osnis/candidates/OS-Z08-held-breath-distance.png",
+      "caption": "OS Z08 held breath distance, zone proposal",
+      "approved": true
+    },
+    {
+      "region": "hanging-sea",
+      "kind": "concept",
+      "root": "project",
+      "source": "canon/hanging-sea/art/hanging-sea-v3.png",
+      "caption": "hanging sea v3, concept painting",
+      "approved": true
+    },
+    {
+      "region": "hanging-sea",
+      "kind": "concept",
+      "root": "project",
+      "source": "canon/hanging-sea/art/01-hanging-sea-v2.png",
+      "caption": "01 hanging sea v2, concept painting",
+      "approved": true
+    },
+    {
+      "region": "archive",
+      "kind": "concept",
+      "root": "project",
+      "source": "canon/archive-forest/art/archive-forest-v3.png",
+      "caption": "archive forest v3, concept painting",
+      "approved": true
+    },
+    {
+      "region": "archive",
+      "kind": "concept",
+      "root": "project",
+      "source": "canon/archive-forest/art/02-archive-forest-v2.png",
+      "caption": "02 archive forest v2, concept painting",
+      "approved": true
+    },
+    {
+      "region": "shadow",
+      "kind": "concept",
+      "root": "project",
+      "source": "canon/shadow-country/art/shadow-country-v3.png",
+      "caption": "shadow country v3 (older sunny painting; twilight repaint pending)",
+      "approved": true
+    },
+    {
+      "region": "shadow",
+      "kind": "concept",
+      "root": "project",
+      "source": "canon/shadow-country/art/03-the-shadow-country.png",
+      "caption": "03 the shadow country (older sunny painting; twilight repaint pending)",
+      "approved": true
+    },
+    {
+      "region": "colossus",
+      "kind": "concept",
+      "root": "project",
+      "source": "canon/weeping-colossus/art/weeping-colossus-v3.png",
+      "caption": "weeping colossus v3, concept painting",
+      "approved": true
+    },
+    {
+      "region": "colossus",
+      "kind": "concept",
+      "root": "project",
+      "source": "canon/weeping-colossus/art/03-weeping-colossus-open-world-v2.png",
+      "caption": "03 weeping colossus open world v2, concept painting",
+      "approved": true
+    },
+    {
+      "region": "hanging-sea",
+      "kind": "in-game",
+      "root": "project",
+      "source": "canon/hanging-sea/ingame/world1-V3b-high-pass-back.png",
+      "caption": "Horizon only: distant look-back from High Pass",
+      "approved": true
+    },
+    {
+      "region": "archive",
+      "kind": "in-game",
+      "root": "project",
+      "source": "canon/archive-forest/ingame/world1-V2-road-valley.png",
+      "caption": "Horizon only: distant Long Road valley view",
+      "approved": true
+    },
+    {
+      "region": "shadow",
+      "kind": "in-game",
+      "root": "site",
+      "source": "src/assets/media/sc-w4-wide-water.jpg",
+      "caption": "Shadow Country, wide water channels",
+      "approved": true
+    },
+    {
+      "region": "shadow",
+      "kind": "in-game",
+      "root": "site",
+      "source": "src/assets/media/sc-w4-ferry-across.jpg",
+      "caption": "Kai on the far bank after the ferry",
+      "approved": true
+    },
+    {
+      "region": "colossus",
+      "kind": "in-game",
+      "root": "evidence",
+      "source": "openworld-sky-20261211/run-r2/shots-a-user/Saved/Screenshots/MacEditor/HighresScreenshot00001.png",
+      "caption": "Horizon only: shrouded Colossus; full-size internal editor-game view",
+      "approved": true
+    },
+    {
+      "region": "hush",
+      "kind": "concept",
+      "root": "project",
+      "source": "fresh-game/concepts/2026-12-17-the-hush/candidates/HU-T01-distance.png",
+      "caption": "HU T01 distance, twilight concept proposal",
+      "approved": true
+    },
+    {
+      "region": "hush",
+      "kind": "concept",
+      "root": "project",
+      "source": "fresh-game/concepts/2026-12-17-the-hush/candidates/HU-T02-coolant-falls.png",
+      "caption": "HU T02 coolant falls, twilight concept proposal",
+      "approved": true
+    },
+    {
+      "region": "hush",
+      "kind": "concept",
+      "root": "project",
+      "source": "fresh-game/concepts/2026-12-17-the-hush/candidates/HU-T03-scaffolding.png",
+      "caption": "HU T03 scaffolding, twilight concept proposal",
+      "approved": true
+    },
+    {
+      "region": "hush",
+      "kind": "concept",
+      "root": "project",
+      "source": "fresh-game/concepts/2026-12-17-the-hush/candidates/HU-T04-data-storm.png",
+      "caption": "HU T04 data storm, twilight concept proposal",
+      "approved": true
+    },
+    {
+      "region": "rustwater",
+      "kind": "concept",
+      "root": "project",
+      "source": "studies/painted-slice/world-design/settlements/2026-10-25-pass-01/rustwater-fishery.png",
+      "caption": "Rustwater Fishery, 25 Oct draft concept",
+      "approved": true
+    },
+    {
+      "region": "neo-veridia",
+      "kind": "concept",
+      "root": "project",
+      "source": "fresh-game/concepts/2026-10-26-rex/rex-ferrus-magna-v2.png",
+      "caption": "Rex in Ferrus Magna, concept v2",
+      "approved": true
+    },
+    {
+      "region": "neo-veridia",
+      "kind": "concept",
+      "root": "project",
+      "source": "fresh-game/concepts/2026-10-26-rex/rex-ferrus-magna-v1.png",
+      "caption": "Rex in Ferrus Magna, concept v1",
+      "approved": true
+    },
+    {
+      "region": "neo-veridia",
+      "kind": "concept",
+      "root": "drive",
+      "source": "four-regions/crops/four-regions-ferrus-magna-neo-veridia.png",
+      "caption": "Early four-regions panel: Ferrus Magna / Neo-Veridia, industrial harbour",
+      "approved": true
+    },
+    {
+      "region": "whisperwind",
+      "kind": "concept",
+      "root": "project",
+      "source": "studies/painted-slice/world-design/settlements/2026-10-25-pass-01/whisperwind-hermitage.png",
+      "caption": "Whisperwind Hermitage, 25 Oct draft concept",
+      "approved": true
+    },
+    {
+      "region": "shifting-wastes",
+      "kind": "concept",
+      "root": "project",
+      "source": "backgrounds/desert_wastes.png",
+      "caption": "Older desert illustration, shared reference",
+      "approved": true
+    }
+  ]
+}

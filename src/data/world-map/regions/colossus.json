@@ -1,0 +1,59 @@
+{
+  "id": "colossus",
+  "name": "The Weeping Colossus",
+  "continent": "The Colossus island",
+  "status": "horizon",
+  "basis": "canon",
+  "act": "All acts",
+  "weather": [
+    "Mist",
+    "Static"
+  ],
+  "blurb": "The faceless titan straddling two ranges, the horizon anchor seen from every region.",
+  "map": {
+    "x": 800,
+    "y": 132
+  },
+  "label": "t",
+  "showFromZoom": 1,
+  "art": [
+    {
+      "src": "/media/world-map/art/weeping-colossus-v3-579c43a3e2.webp",
+      "thumbnail": "/media/world-map/art/weeping-colossus-v3-579c43a3e2-thumb.webp",
+      "width": 1280,
+      "height": 720,
+      "sourceWidth": 1280,
+      "sourceHeight": 720,
+      "sha256": "579c43a3e2805005f03a74318c1025d503149684196724d6b7697a9030978068",
+      "kind": "concept",
+      "caption": "weeping colossus v3, concept painting",
+      "approved": true
+    },
+    {
+      "src": "/media/world-map/art/03-weeping-colossus-open-world-v2-3c9fcd573f.webp",
+      "thumbnail": "/media/world-map/art/03-weeping-colossus-open-world-v2-3c9fcd573f-thumb.webp",
+      "width": 1672,
+      "height": 941,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "sha256": "3c9fcd573f1147fe558cfcd9a1161dbe04cc0069709b4254d7aff0e730bd3a76",
+      "kind": "concept",
+      "caption": "03 weeping colossus open world v2, concept painting",
+      "approved": true
+    },
+    {
+      "src": "/media/world-map/art/HighresScreenshot00001-149717f551.webp",
+      "thumbnail": "/media/world-map/art/HighresScreenshot00001-149717f551-thumb.webp",
+      "width": 1280,
+      "height": 720,
+      "sourceWidth": 1280,
+      "sourceHeight": 720,
+      "sha256": "149717f5510750492eeedf345e753e411a636d3432e334aafa3d64bcd22bbb5a",
+      "kind": "in-game",
+      "caption": "Horizon only: shrouded Colossus; full-size internal editor-game view",
+      "approved": true
+    }
+  ],
+  "note": "Option A places the Colossus on the cold island north of Aethelgard. Its current game sightline is east-south-east of Havenwood; the painted map is the approved direction, not a survey of the build.",
+  "mobileLabel": "Colossus"
+}

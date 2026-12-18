@@ -1,0 +1,69 @@
+{
+  "id": "shadow",
+  "name": "Shadow Country",
+  "continent": "Aethelgard",
+  "status": "partial",
+  "basis": "canon",
+  "act": "Act II",
+  "weather": [
+    "Twilight haze"
+  ],
+  "blurb": "Braided channels, a ferry, sluice gates and an aqueduct, under a perpetual twilight haze. Nic decided on 17 Dec that it goes dark, using Gemini’s twilight haze.",
+  "map": {
+    "x": 912,
+    "y": 540
+  },
+  "label": "r",
+  "showFromZoom": 1,
+  "art": [
+    {
+      "src": "/media/world-map/art/shadow-country-v3-9604c859c7.webp",
+      "thumbnail": "/media/world-map/art/shadow-country-v3-9604c859c7-thumb.webp",
+      "width": 1280,
+      "height": 720,
+      "sourceWidth": 1280,
+      "sourceHeight": 720,
+      "sha256": "9604c859c76dcecf51c1cb7826e78d4d3ee9c2dc4b7b2a399b3806fde0e9b3dc",
+      "kind": "concept",
+      "caption": "shadow country v3 (older sunny painting; twilight repaint pending)",
+      "approved": true
+    },
+    {
+      "src": "/media/world-map/art/03-the-shadow-country-3cef0d6bcd.webp",
+      "thumbnail": "/media/world-map/art/03-the-shadow-country-3cef0d6bcd-thumb.webp",
+      "width": 1672,
+      "height": 941,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "sha256": "3cef0d6bcd5f86945cb4bb2c60a754427299c07c23161050894cbb6ebdfc379e",
+      "kind": "concept",
+      "caption": "03 the shadow country (older sunny painting; twilight repaint pending)",
+      "approved": true
+    },
+    {
+      "src": "/media/world-map/art/sc-w4-wide-water-7bce5a3cf5.webp",
+      "thumbnail": "/media/world-map/art/sc-w4-wide-water-7bce5a3cf5-thumb.webp",
+      "width": 1600,
+      "height": 900,
+      "sourceWidth": 1600,
+      "sourceHeight": 900,
+      "sha256": "7bce5a3cf5b83c10cf93df394ec262234fec27974b2b9b660c56c33ee6127a0c",
+      "kind": "in-game",
+      "caption": "Shadow Country, wide water channels",
+      "approved": true
+    },
+    {
+      "src": "/media/world-map/art/sc-w4-ferry-across-7a196fa4aa.webp",
+      "thumbnail": "/media/world-map/art/sc-w4-ferry-across-7a196fa4aa-thumb.webp",
+      "width": 1600,
+      "height": 900,
+      "sourceWidth": 1600,
+      "sourceHeight": 900,
+      "sha256": "7a196fa4aad14e62d19e21f0b21e23c6b1155f4a00e2675a2ab91418d1f83357",
+      "kind": "in-game",
+      "caption": "Kai on the far bank after the ferry",
+      "approved": true
+    }
+  ],
+  "note": "The painting shown is the older sunny one; the twilight repaint is still to come."
+}

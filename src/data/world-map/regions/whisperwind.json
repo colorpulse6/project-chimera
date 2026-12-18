@@ -1,0 +1,33 @@
+{
+  "id": "whisperwind",
+  "name": "Whisperwind Hermitage",
+  "continent": "Sylvandell",
+  "status": "unbuilt",
+  "basis": "proposal",
+  "act": "Act III",
+  "weather": [
+    "Tropical rain"
+  ],
+  "blurb": "A canopy community of scholar-mystics in dwellings woven into giant light-producing trees.",
+  "map": {
+    "x": 184,
+    "y": 1002
+  },
+  "label": "l",
+  "showFromZoom": 1,
+  "art": [
+    {
+      "src": "/media/world-map/art/whisperwind-hermitage-be7c26f33e.webp",
+      "thumbnail": "/media/world-map/art/whisperwind-hermitage-be7c26f33e-thumb.webp",
+      "width": 1672,
+      "height": 941,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "sha256": "be7c26f33e510c2997cb6bead9c58ae955f5a148e06025f488f3c228641d6c0e",
+      "kind": "concept",
+      "caption": "Whisperwind Hermitage, 25 Oct draft concept",
+      "approved": true
+    }
+  ],
+  "note": "From the 2025 drafts; not canon."
+}

@@ -1,0 +1,58 @@
+{
+  "id": "z-breath",
+  "name": "Breathing Mountain",
+  "weather": [
+    "Snow"
+  ],
+  "blurb": "Engine core. Main settlement and the disguised Keeper, beside the Great Lung.",
+  "label": "t",
+  "parent": "osnis",
+  "continent": "Osnis",
+  "status": "unbuilt",
+  "basis": "proposal",
+  "act": "Act II",
+  "map": {
+    "x": 480,
+    "y": 323
+  },
+  "showFromZoom": 3.2,
+  "art": [
+    {
+      "src": "/media/world-map/art/OS-V03-breathing-mountain-9311dbffb9.webp",
+      "thumbnail": "/media/world-map/art/OS-V03-breathing-mountain-9311dbffb9-thumb.webp",
+      "width": 1664,
+      "height": 936,
+      "sourceWidth": 1664,
+      "sourceHeight": 936,
+      "sha256": "9311dbffb955dbd848573ed6451c19a6921c165bff5d7ebc232d05e8dea58e56",
+      "kind": "concept",
+      "caption": "OS V03 breathing mountain, zone proposal",
+      "approved": true
+    },
+    {
+      "src": "/media/world-map/art/OS-Z03-breathing-mountain-distance-2a6c02e62d.webp",
+      "thumbnail": "/media/world-map/art/OS-Z03-breathing-mountain-distance-2a6c02e62d-thumb.webp",
+      "width": 1664,
+      "height": 936,
+      "sourceWidth": 1664,
+      "sourceHeight": 936,
+      "sha256": "2a6c02e62d0be943fd6b05b696b371ed27865246598b3231a44fac50a503e571",
+      "kind": "concept",
+      "caption": "OS Z03 breathing mountain distance, zone proposal",
+      "approved": true
+    },
+    {
+      "src": "/media/world-map/art/OS-Z04-breath-court-close-2d1f57df87.webp",
+      "thumbnail": "/media/world-map/art/OS-Z04-breath-court-close-2d1f57df87-thumb.webp",
+      "width": 1664,
+      "height": 936,
+      "sourceWidth": 1664,
+      "sourceHeight": 936,
+      "sha256": "2d1f57df877cdcc55bae0f6bc60db1b589eece4b4055bd48701b468c425c0dba",
+      "kind": "concept",
+      "caption": "OS Z04 breath court close, zone proposal",
+      "approved": true
+    }
+  ],
+  "note": "Osnis zone proposal; not built."
+}

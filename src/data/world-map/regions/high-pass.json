@@ -1,0 +1,141 @@
+{
+  "id": "high-pass",
+  "name": "The High Pass",
+  "continent": "Aethelgard",
+  "status": "built",
+  "basis": "canon",
+  "act": "Act I",
+  "weather": [
+    "Alpine",
+    "Snow"
+  ],
+  "blurb": "A plaster refuge on a cliff path above a blue glacial lake, with a stone arch in the snow across the water. End of the 15.4 km climb from the Cove.",
+  "map": {
+    "x": 352,
+    "y": 432
+  },
+  "label": "l",
+  "showFromZoom": 1,
+  "art": [
+    {
+      "src": "/media/world-map/art/high-pass-v3-6e7067d8c2.webp",
+      "thumbnail": "/media/world-map/art/high-pass-v3-6e7067d8c2-thumb.webp",
+      "width": 1672,
+      "height": 941,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "sha256": "6e7067d8c2db91cf02c22022beb3633b5784287aaf3280de97f11be06b85544a",
+      "kind": "concept",
+      "caption": "high pass v3, concept painting",
+      "approved": true
+    },
+    {
+      "src": "/media/world-map/art/02-the-high-pass-3ffb7fa8be.webp",
+      "thumbnail": "/media/world-map/art/02-the-high-pass-3ffb7fa8be-thumb.webp",
+      "width": 1672,
+      "height": 941,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "sha256": "3ffb7fa8beb2445b6e1814ad82cd78e972f47d246e6ad9e46931f53c32f46e91",
+      "kind": "concept",
+      "caption": "02 the high pass, concept painting",
+      "approved": true
+    },
+    {
+      "src": "/media/world-map/art/route-01-cove-farms-23439749a6.webp",
+      "thumbnail": "/media/world-map/art/route-01-cove-farms-23439749a6-thumb.webp",
+      "width": 1280,
+      "height": 720,
+      "sourceWidth": 1280,
+      "sourceHeight": 720,
+      "sha256": "23439749a68de5f02faeccc69727bb2665edce5eed069cfdbdaab1b490c84f42",
+      "kind": "concept",
+      "caption": "route 01 cove farms, route painting",
+      "approved": true
+    },
+    {
+      "src": "/media/world-map/art/route-02-ridge-road-f2a1f6d51b.webp",
+      "thumbnail": "/media/world-map/art/route-02-ridge-road-f2a1f6d51b-thumb.webp",
+      "width": 1280,
+      "height": 720,
+      "sourceWidth": 1280,
+      "sourceHeight": 720,
+      "sha256": "f2a1f6d51b83afc8cdc5ae03a7cd828d21865a91c9f9e035c0f2f625b977e6c5",
+      "kind": "concept",
+      "caption": "route 02 ridge road, route painting",
+      "approved": true
+    },
+    {
+      "src": "/media/world-map/art/route-03-lakeshore-55a46b1c86.webp",
+      "thumbnail": "/media/world-map/art/route-03-lakeshore-55a46b1c86-thumb.webp",
+      "width": 1280,
+      "height": 720,
+      "sourceWidth": 1280,
+      "sourceHeight": 720,
+      "sha256": "55a46b1c8631f0305d8c1d669c356dcace0953f1cd91167e545cc2397c249b07",
+      "kind": "concept",
+      "caption": "route 03 lakeshore, route painting",
+      "approved": true
+    },
+    {
+      "src": "/media/world-map/art/route-04-final-climb-16aefbbbbc.webp",
+      "thumbnail": "/media/world-map/art/route-04-final-climb-16aefbbbbc-thumb.webp",
+      "width": 1280,
+      "height": 720,
+      "sourceWidth": 1280,
+      "sourceHeight": 720,
+      "sha256": "16aefbbbbc908d7e223aa3e92aef6b67acde26ca19f0e132b819e0906aa8f2fd",
+      "kind": "concept",
+      "caption": "route 04 final climb, route painting",
+      "approved": true
+    },
+    {
+      "src": "/media/world-map/art/par14-highpass-lake-ed722a40bf.webp",
+      "thumbnail": "/media/world-map/art/par14-highpass-lake-ed722a40bf-thumb.webp",
+      "width": 1600,
+      "height": 900,
+      "sourceWidth": 1600,
+      "sourceHeight": 900,
+      "sha256": "ed722a40bf16320f1ba63649a0f556ee953b3bb9ed16d56d31767e72767c0630",
+      "kind": "in-game",
+      "caption": "Kai and Rex beside the High Pass lake and arch",
+      "approved": true
+    },
+    {
+      "src": "/media/world-map/art/olive-nov22-clear-lake-32e77be759.webp",
+      "thumbnail": "/media/world-map/art/olive-nov22-clear-lake-32e77be759-thumb.webp",
+      "width": 1600,
+      "height": 900,
+      "sourceWidth": 1600,
+      "sourceHeight": 900,
+      "sha256": "32e77be75948c8e2ab14ba8698db91026303bc3039521e80376ea47f14bd41d8",
+      "kind": "in-game",
+      "caption": "Clear lake view; 22 Nov",
+      "approved": true
+    },
+    {
+      "src": "/media/world-map/art/r12-dec17-climb-3eec483130.webp",
+      "thumbnail": "/media/world-map/art/r12-dec17-climb-3eec483130-thumb.webp",
+      "width": 1280,
+      "height": 720,
+      "sourceWidth": 1280,
+      "sourceHeight": 720,
+      "sha256": "3eec483130648f3ccff7567a8d4d175b384fe2b711ca0f6c320e568b2d61b566",
+      "kind": "in-game",
+      "caption": "Grounded mountain climb; 17 Dec r12",
+      "approved": true
+    },
+    {
+      "src": "/media/world-map/art/HighresScreenshot00008-63c35d083b.webp",
+      "thumbnail": "/media/world-map/art/HighresScreenshot00008-63c35d083b-thumb.webp",
+      "width": 1280,
+      "height": 720,
+      "sourceWidth": 1280,
+      "sourceHeight": 720,
+      "sha256": "63c35d083be9b76649ab8896a6074a12ea3ad7fad95dfb75a6df510f0f054172",
+      "kind": "in-game",
+      "caption": "Lakeshore dock; 11 Dec editor-game capture",
+      "approved": true
+    }
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "id": "long-road",
+  "name": "The Long Road",
+  "continent": "Aethelgard",
+  "status": "built",
+  "basis": "canon",
+  "act": "Act I",
+  "weather": [
+    "Temperate",
+    "Wind"
+  ],
+  "blurb": "A dirt road through golden hills, down to a river, a stone bridge and a village by the water, out to the bay.",
+  "map": {
+    "x": 696,
+    "y": 684
+  },
+  "label": "r",
+  "showFromZoom": 1,
+  "art": [
+    {
+      "src": "/media/world-map/art/long-road-v3-4c0e47503e.webp",
+      "thumbnail": "/media/world-map/art/long-road-v3-4c0e47503e-thumb.webp",
+      "width": 1280,
+      "height": 720,
+      "sourceWidth": 1280,
+      "sourceHeight": 720,
+      "sha256": "4c0e47503e60077a00a8799be5c19450b34c567829eb959edf5d4beff7c43ff6",
+      "kind": "concept",
+      "caption": "long road v3, concept painting",
+      "approved": true
+    },
+    {
+      "src": "/media/world-map/art/01-the-long-road-df260fb5bd.webp",
+      "thumbnail": "/media/world-map/art/01-the-long-road-df260fb5bd-thumb.webp",
+      "width": 1672,
+      "height": 941,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "sha256": "df260fb5bd9d331a3eef76b0f498351ecdc91c7f966c658eeeef134266a81985",
+      "kind": "concept",
+      "caption": "01 the long road, concept painting",
+      "approved": true
+    },
+    {
+      "src": "/media/world-map/art/01-the-river-crossing-50fd698339.webp",
+      "thumbnail": "/media/world-map/art/01-the-river-crossing-50fd698339-thumb.webp",
+      "width": 1672,
+      "height": 941,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "sha256": "50fd698339fdf32b794848c75d6d67f53314643257e09d3a367582869d67a2d0",
+      "kind": "concept",
+      "caption": "01 the river crossing, concept painting",
+      "approved": true
+    },
+    {
+      "src": "/media/world-map/art/02-the-hidden-hollow-5f14b55620.webp",
+      "thumbnail": "/media/world-map/art/02-the-hidden-hollow-5f14b55620-thumb.webp",
+      "width": 1672,
+      "height": 941,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "sha256": "5f14b556202285b0882e79f265027c620d35d4b68e7bfb96589ea808ea8abbca",
+      "kind": "concept",
+      "caption": "02 the hidden hollow, concept painting",
+      "approved": true
+    },
+    {
+      "src": "/media/world-map/art/03-beneath-the-ring-aa8658a4d9.webp",
+      "thumbnail": "/media/world-map/art/03-beneath-the-ring-aa8658a4d9-thumb.webp",
+      "width": 1672,
+      "height": 941,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "sha256": "aa8658a4d9637018f06ce832462303f6525bc53501fbfa24503ee6f44a691b86",
+      "kind": "concept",
+      "caption": "03 beneath the ring, concept painting",
+      "approved": true
+    },
+    {
+      "src": "/media/world-map/art/04-the-roadside-repair-v1-bb93dc8f99.webp",
+      "thumbnail": "/media/world-map/art/04-the-roadside-repair-v1-bb93dc8f99-thumb.webp",
+      "width": 1672,
+      "height": 941,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "sha256": "bb93dc8f99dc783f0c15994a9ff26bae93c0a0b6a9effbf828fcb7ef569b1a5f",
+      "kind": "concept",
+      "caption": "04 the roadside repair v1, concept painting",
+      "approved": true
+    },
+    {
+      "src": "/media/world-map/art/04-the-roadside-repair-v2-8f46dc6f25.webp",
+      "thumbnail": "/media/world-map/art/04-the-roadside-repair-v2-8f46dc6f25-thumb.webp",
+      "width": 1672,
+      "height": 941,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "sha256": "8f46dc6f25322ef97fde6d16f2e676ff0776ea8a4b56ca630ff88021886c4ec3",
+      "kind": "concept",
+      "caption": "04 the roadside repair v2, concept painting",
+      "approved": true
+    },
+    {
+      "src": "/media/world-map/art/longroad6-river-b8187579eb.webp",
+      "thumbnail": "/media/world-map/art/longroad6-river-b8187579eb-thumb.webp",
+      "width": 1672,
+      "height": 941,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "sha256": "b8187579ebbd99af56282293d3fe5bda177429261ed928286312283c9e15f388",
+      "kind": "in-game",
+      "caption": "Long Road: river",
+      "approved": true
+    },
+    {
+      "src": "/media/world-map/art/longroad6-arrival-f0b6eae551.webp",
+      "thumbnail": "/media/world-map/art/longroad6-arrival-f0b6eae551-thumb.webp",
+      "width": 1672,
+      "height": 941,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "sha256": "f0b6eae55179404fb625dd73baf4b423232f6689d92a5f356bf0e72907259a4b",
+      "kind": "in-game",
+      "caption": "Long Road: arrival",
+      "approved": true
+    },
+    {
+      "src": "/media/world-map/art/longroad6-hollow-14ba1414f2.webp",
+      "thumbnail": "/media/world-map/art/longroad6-hollow-14ba1414f2-thumb.webp",
+      "width": 1672,
+      "height": 941,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "sha256": "14ba1414f22b635838b5b4f61f70c4aa9e7b9d4dff79af5e43ab45ae644fee49",
+      "kind": "in-game",
+      "caption": "Long Road: hollow",
+      "approved": true
+    },
+    {
+      "src": "/media/world-map/art/longroad6-repair-97d49a338d.webp",
+      "thumbnail": "/media/world-map/art/longroad6-repair-97d49a338d-thumb.webp",
+      "width": 1672,
+      "height": 941,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "sha256": "97d49a338d2d05dda188481e78d15b3660110bdb89f9838a9ffe3b57f8ef3b98",
+      "kind": "in-game",
+      "caption": "Long Road: repair",
+      "approved": true
+    }
+  ]
+}

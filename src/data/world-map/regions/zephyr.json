@@ -1,0 +1,34 @@
+{
+  "id": "zephyr",
+  "name": "Zephyr",
+  "continent": "Aethelgard",
+  "status": "unbuilt",
+  "basis": "proposal",
+  "act": "Late game",
+  "weather": [
+    "Desert",
+    "Temporal storm"
+  ],
+  "blurb": "A small moving refuge convoy beside Kesler Pi. Nic kept it on 17 Dec.",
+  "map": {
+    "x": 320,
+    "y": 736
+  },
+  "label": "b",
+  "showFromZoom": 1,
+  "art": [
+    {
+      "src": "/media/world-map/art/four-regions-shifting-wastes-zephyr-d612f0a07a.webp",
+      "thumbnail": "/media/world-map/art/four-regions-shifting-wastes-zephyr-d612f0a07a-thumb.webp",
+      "width": 756,
+      "height": 446,
+      "sourceWidth": 756,
+      "sourceHeight": 446,
+      "sha256": "d612f0a07aa91ffdf14c4cf4592cc31d1479357654ac4a782cf83c50c448a3df",
+      "kind": "concept",
+      "caption": "Early four-regions panel: Shifting Wastes / Zephyr; shared concept, not a dedicated set",
+      "approved": true
+    }
+  ],
+  "note": "Placement beside Kesler Pi decided 17 Dec; the convoy itself is from the drafts."
+}

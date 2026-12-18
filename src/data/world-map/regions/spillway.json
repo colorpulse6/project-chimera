@@ -1,0 +1,154 @@
+{
+  "id": "spillway",
+  "name": "The Spillway",
+  "continent": "Under Havenwood",
+  "status": "idea",
+  "basis": "idea",
+  "act": "Unplaced",
+  "weather": [
+    "Wet",
+    "Underground"
+  ],
+  "blurb": "A dark, wet glitch town of hooded strangers under the Havenwood well hatch.",
+  "map": {
+    "x": 549,
+    "y": 726
+  },
+  "label": "l",
+  "showFromZoom": 1,
+  "art": [
+    {
+      "src": "/media/world-map/art/01-establishing-stacked-bowl-c63ef24f5e.webp",
+      "thumbnail": "/media/world-map/art/01-establishing-stacked-bowl-c63ef24f5e-thumb.webp",
+      "width": 1280,
+      "height": 720,
+      "sourceWidth": 1280,
+      "sourceHeight": 720,
+      "sha256": "c63ef24f5ec364e65128bbc8493e9dd250af3b286c466391023e3a935c8f377f",
+      "kind": "concept",
+      "caption": "Spillway idea, not canon: 01 establishing stacked bowl",
+      "approved": true
+    },
+    {
+      "src": "/media/world-map/art/01-alt-establishing-rooftops-6692597124.webp",
+      "thumbnail": "/media/world-map/art/01-alt-establishing-rooftops-6692597124-thumb.webp",
+      "width": 1280,
+      "height": 720,
+      "sourceWidth": 1280,
+      "sourceHeight": 720,
+      "sha256": "6692597124ed56ee1a071cb306492f787d701640382c1ed4ac22618fbf1893a4",
+      "kind": "concept",
+      "caption": "Spillway idea, not canon: 01 alt establishing rooftops",
+      "approved": true
+    },
+    {
+      "src": "/media/world-map/art/02-street-crush-cf5bc17b5a.webp",
+      "thumbnail": "/media/world-map/art/02-street-crush-cf5bc17b5a-thumb.webp",
+      "width": 1280,
+      "height": 720,
+      "sourceWidth": 1280,
+      "sourceHeight": 720,
+      "sha256": "cf5bc17b5a3e27fb635e9d5d29686e1ea5cac9469b8532aea46fd33399f863fd",
+      "kind": "concept",
+      "caption": "Spillway idea, not canon: 02 street crush",
+      "approved": true
+    },
+    {
+      "src": "/media/world-map/art/02-alt-street-with-rats-bc9b49a672.webp",
+      "thumbnail": "/media/world-map/art/02-alt-street-with-rats-bc9b49a672-thumb.webp",
+      "width": 1280,
+      "height": 720,
+      "sourceWidth": 1280,
+      "sourceHeight": 720,
+      "sha256": "bc9b49a672fac34ebd53da94be6bd87b72dc4a5c6a5b14ee445f206e6477f05f",
+      "kind": "concept",
+      "caption": "Spillway idea, not canon: 02 alt street with rats",
+      "approved": true
+    },
+    {
+      "src": "/media/world-map/art/03-the-source-well-feb323a0bb.webp",
+      "thumbnail": "/media/world-map/art/03-the-source-well-feb323a0bb-thumb.webp",
+      "width": 1280,
+      "height": 720,
+      "sourceWidth": 1280,
+      "sourceHeight": 720,
+      "sha256": "feb323a0bb49f5f9f6343681157b7e79394ece837f1f23a9095cc4d977855e05",
+      "kind": "concept",
+      "caption": "Spillway idea, not canon: 03 the source well",
+      "approved": true
+    },
+    {
+      "src": "/media/world-map/art/04-market-2ced5a87e1.webp",
+      "thumbnail": "/media/world-map/art/04-market-2ced5a87e1-thumb.webp",
+      "width": 1280,
+      "height": 720,
+      "sourceWidth": 1280,
+      "sourceHeight": 720,
+      "sha256": "2ced5a87e111663471469342ae48df0d6ce926844664f7486da906fcdb88da52",
+      "kind": "concept",
+      "caption": "Spillway idea, not canon: 04 market",
+      "approved": true
+    },
+    {
+      "src": "/media/world-map/art/r2-01-night-bowl-38f5e3e752.webp",
+      "thumbnail": "/media/world-map/art/r2-01-night-bowl-38f5e3e752-thumb.webp",
+      "width": 1280,
+      "height": 720,
+      "sourceWidth": 1280,
+      "sourceHeight": 720,
+      "sha256": "38f5e3e7522bbdacc96675e0f73a441d8238e91ad807fe788f96e8c7a5494d05",
+      "kind": "concept",
+      "caption": "Spillway idea, not canon: r2 01 night bowl",
+      "approved": true
+    },
+    {
+      "src": "/media/world-map/art/r2-02-rat-king-knot-be842b9a35.webp",
+      "thumbnail": "/media/world-map/art/r2-02-rat-king-knot-be842b9a35-thumb.webp",
+      "width": 1280,
+      "height": 720,
+      "sourceWidth": 1280,
+      "sourceHeight": 720,
+      "sha256": "be842b9a356de7808aa3f425fd0a6efafb06f0230047bc258669d99ed0c7b89e",
+      "kind": "concept",
+      "caption": "Spillway idea, not canon: r2 02 rat king knot",
+      "approved": true
+    },
+    {
+      "src": "/media/world-map/art/r2-03-fused-doorway-5e35f99841.webp",
+      "thumbnail": "/media/world-map/art/r2-03-fused-doorway-5e35f99841-thumb.webp",
+      "width": 1280,
+      "height": 720,
+      "sourceWidth": 1280,
+      "sourceHeight": 720,
+      "sha256": "5e35f998417600b3e6c593c42f19453f2eec7ada9e9d895f93c447f226919774",
+      "kind": "concept",
+      "caption": "Spillway idea, not canon: r2 03 fused doorway",
+      "approved": true
+    },
+    {
+      "src": "/media/world-map/art/r2-04-feeding-cellar-345c1caab6.webp",
+      "thumbnail": "/media/world-map/art/r2-04-feeding-cellar-345c1caab6-thumb.webp",
+      "width": 1280,
+      "height": 720,
+      "sourceWidth": 1280,
+      "sourceHeight": 720,
+      "sha256": "345c1caab69b59a9168ecd57601a1dc44d8ba02efb47911bdbde2a56d5661a7a",
+      "kind": "concept",
+      "caption": "Spillway idea, not canon: r2 04 feeding cellar",
+      "approved": true
+    },
+    {
+      "src": "/media/world-map/art/r2-05-birth-pit-96d6b0b671.webp",
+      "thumbnail": "/media/world-map/art/r2-05-birth-pit-96d6b0b671-thumb.webp",
+      "width": 1280,
+      "height": 720,
+      "sourceWidth": 1280,
+      "sourceHeight": 720,
+      "sha256": "96d6b0b671afc54f856b7d1629e82454acce5988dc55501cb59bb9d4959cfaf9",
+      "kind": "concept",
+      "caption": "Spillway idea, not canon: r2 05 birth pit",
+      "approved": true
+    }
+  ],
+  "note": "Idea, not canon (Drive doc, 8 Dec). Drawn below ground, so it sits beside Havenwood with a dotted marker."
+}

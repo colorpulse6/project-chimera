@@ -1,0 +1,56 @@
+{
+  "id": "archive",
+  "name": "The Archive Forest",
+  "continent": "Aethelgard",
+  "status": "horizon",
+  "basis": "canon",
+  "act": "Act I",
+  "weather": [
+    "Twilight"
+  ],
+  "blurb": "Trunks as wide as towers, amber and quartz with turquoise veins, and the shapes of people inside them.",
+  "map": {
+    "x": 848,
+    "y": 678
+  },
+  "label": "r",
+  "showFromZoom": 1,
+  "art": [
+    {
+      "src": "/media/world-map/art/archive-forest-v3-7784a9cfef.webp",
+      "thumbnail": "/media/world-map/art/archive-forest-v3-7784a9cfef-thumb.webp",
+      "width": 1280,
+      "height": 720,
+      "sourceWidth": 1280,
+      "sourceHeight": 720,
+      "sha256": "7784a9cfef1a34fbff0b59741fcc7d684164dfbcf60cd33d045aa62d44bd2527",
+      "kind": "concept",
+      "caption": "archive forest v3, concept painting",
+      "approved": true
+    },
+    {
+      "src": "/media/world-map/art/02-archive-forest-v2-05ab091b7b.webp",
+      "thumbnail": "/media/world-map/art/02-archive-forest-v2-05ab091b7b-thumb.webp",
+      "width": 1672,
+      "height": 941,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "sha256": "05ab091b7b1bd1dac0f7f05c9740f181fa791434a4668bc3fe222139812e681b",
+      "kind": "concept",
+      "caption": "02 archive forest v2, concept painting",
+      "approved": true
+    },
+    {
+      "src": "/media/world-map/art/world1-V2-road-valley-e03e7ca313.webp",
+      "thumbnail": "/media/world-map/art/world1-V2-road-valley-e03e7ca313-thumb.webp",
+      "width": 1672,
+      "height": 941,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "sha256": "e03e7ca313eba63e03e7301c942b31654858d77d36491223f004d14efb81b815",
+      "kind": "in-game",
+      "caption": "Horizon only: distant Long Road valley view",
+      "approved": true
+    }
+  ]
+}

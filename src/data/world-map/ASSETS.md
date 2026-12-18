@@ -1,0 +1,305 @@
+# World map asset inventory
+
+Local map build, 17 December 2026. Source art is copied, never moved or modified. `approved` means selected for this local preview; it does not grant publication permission or final art/game acceptance.
+
+Roots: `project` = Chimera repo; `site` = site repo; `drive` = staged `Freelance/.coop-shots/world-map-design/drive-art`; `evidence` = external `Chimera/evidence/round6`. Exact source paths, captions and generated checksums are retained in `tools/world-map-assets.json` and the region JSON records.
+
+Base: `project/fresh-game/concepts/2026-12-17-world-map/candidates/WM-A1-world-base-map-v3.png` (4096 × 3072), SHA-256 `3c40bc4c6864231e11a5964135d9c5bf9b848cbb7821a33f016dad59c9473819`. Web preview 1200 px, zoom image 4096 px.
+
+144 region selections from 140 unique sources. Each source has a 720 px thumbnail and a lightbox copy at up to 2048 px without enlargement. The map and art add about 37 MiB. Initial map request is about 198 KB; the 1.6 MB full map loads after zoom passes 1.3×. Gallery art loads when its panel opens.
+
+## Havenwood (`havenwood`)
+
+6 concept / 14 in-game. built; canon.
+
+- **concept**: `project/canon/havenwood-town/art/havenwood-town-v3.png` — Havenwood, v3 painting
+- **concept**: `site/src/assets/media/painting-courtyard-concept.jpg` — The Havenwood courtyard, concept painting
+- **concept**: `project/fresh-game/concepts/2026-12-17-havenwood-canal-quarter/01-canal-market-establishing.png` — Canal market, establishing candidate
+- **concept**: `project/fresh-game/concepts/2026-12-17-havenwood-canal-quarter/02-bridge-street-market-eyelevel.png` — Bridge street market, candidate
+- **concept**: `project/fresh-game/concepts/2026-12-17-havenwood-canal-quarter/03-canal-toll-gate-lock.png` — Canal toll gate and lock, candidate
+- **concept**: `project/docs/concepts/2026-09-06-havenwood-3d-direction.png` — Havenwood, earlier 3D direction
+- **in-game**: `site/src/assets/media/courtyard-kai-cape.jpg` — Courtyard with Kai, the Shopkeeper and Child
+- **in-game**: `site/src/assets/media/harbour-kai.jpg` — Kai on the harbour quay
+- **in-game**: `evidence/r13-weather-daynight-20261217/run-r13b/daynight-user/Saved/Screenshots/MacEditor/HighresScreenshot00000.png` — Trail arch at rose-gold dawn, 05:55; 17 Dec r13 (editor-game capture)
+- **in-game**: `evidence/r13-weather-daynight-20261217/run-r13b/daynight-user/Saved/Screenshots/MacEditor/HighresScreenshot00001.png` — Havenwood Gate Veranda at sunset; 17 Dec r13 (editor-game capture)
+- **in-game**: `evidence/r13-weather-daynight-20261217/run-r13b/daynight-user/Saved/Screenshots/MacEditor/HighresScreenshot00002.png` — Moonlit night with stars; 17 Dec r13 (editor-game capture)
+- **in-game**: `evidence/r13-weather-daynight-20261217/run-r13b/daynight-user/Saved/Screenshots/MacEditor/HighresScreenshot00003.png` — Harbour in rain; 17 Dec r13 (editor-game capture)
+- **in-game**: `evidence/r14-morrowind-rain-road-20261217/run-r14c/visual-user/Saved/Screenshots/MacEditor/HighresScreenshot00000.png` — Rain across the veranda; 17 Dec r14c (editor-game capture)
+- **in-game**: `evidence/r14-morrowind-rain-road-20261217/run-r14c/visual-user/Saved/Screenshots/MacEditor/HighresScreenshot00001.png` — Veranda at night in rain; lanterns remain dim; 17 Dec r14c (editor-game capture)
+- **in-game**: `evidence/r14-morrowind-rain-road-20261217/run-r14c/visual-user/Saved/Screenshots/MacEditor/HighresScreenshot00002.png` — Valley stairs in afternoon light; 17 Dec r14c (editor-game capture)
+- **in-game**: `evidence/r14-morrowind-rain-road-20261217/run-r14c/visual-user/Saved/Screenshots/MacEditor/HighresScreenshot00003.png` — Trail arch and coastal viaduct by day; 17 Dec r14c (editor-game capture)
+- **in-game**: `evidence/r14-morrowind-rain-road-20261217/run-r14c/visual-user/Saved/Screenshots/MacEditor/HighresScreenshot00004.png` — Coastal viaduct at sunset; rough road finish; 17 Dec r14c (editor-game capture)
+- **in-game**: `evidence/r14-morrowind-rain-road-20261217/run-r14c/visual-user/Saved/Screenshots/MacEditor/HighresScreenshot00005.png` — Trail arch at night; lanterns remain dim; 17 Dec r14c (editor-game capture)
+- **in-game**: `evidence/r15-world-pop-20261217/run-r15d/visual-user/Saved/Screenshots/MacEditor/HighresScreenshot00000.png` — Courtyard at indigo night; windows still dark; 17 Dec r15d (editor-game capture)
+- **in-game**: `evidence/r15-world-pop-20261217/run-r15d/visual-user/Saved/Screenshots/MacEditor/HighresScreenshot00005.png` — Veranda caravan camp; 17 Dec r15d (editor-game capture)
+
+## Lumina Estate (`lumina`)
+
+5 concept / 2 in-game. partial; canon.
+
+- **concept**: `project/studies/painted-slice/world-design/town/lumina-garden.png` — Lumina’s still garden, concept painting
+- **concept**: `project/studies/painted-slice/world-design/town/lumina-garden-v1.png` — Lumina garden, earlier painting
+- **concept**: `project/fresh-game/briefs/2026-10-22-scale-up/estate/estate-approach-a.png` — Estate approach, concept A
+- **concept**: `project/fresh-game/briefs/2026-10-22-scale-up/estate/estate-approach-b.png` — Estate approach, concept B
+- **concept**: `project/fresh-game/briefs/2026-10-22-scale-up/estate/estate-approach-c.png` — Estate approach, concept C
+- **in-game**: `site/src/assets/media/garden-kai.jpg` — Kai on the garden terrace
+- **in-game**: `site/src/assets/media/estate-gate-kai.jpg` — Kai at the estate gate
+
+## The Spillway (`spillway`)
+
+11 concept / 0 in-game. idea; idea.
+
+- **concept**: `drive/spillway/01-establishing-stacked-bowl.jpg` — Spillway idea, not canon: 01 establishing stacked bowl
+- **concept**: `drive/spillway/01-alt-establishing-rooftops.jpg` — Spillway idea, not canon: 01 alt establishing rooftops
+- **concept**: `drive/spillway/02-street-crush.jpg` — Spillway idea, not canon: 02 street crush
+- **concept**: `drive/spillway/02-alt-street-with-rats.jpg` — Spillway idea, not canon: 02 alt street with rats
+- **concept**: `drive/spillway/03-the-source-well.jpg` — Spillway idea, not canon: 03 the source well
+- **concept**: `drive/spillway/04-market.jpg` — Spillway idea, not canon: 04 market
+- **concept**: `drive/spillway/r2-01-night-bowl.jpg` — Spillway idea, not canon: r2 01 night bowl
+- **concept**: `drive/spillway/r2-02-rat-king-knot.jpg` — Spillway idea, not canon: r2 02 rat king knot
+- **concept**: `drive/spillway/r2-03-fused-doorway.jpg` — Spillway idea, not canon: r2 03 fused doorway
+- **concept**: `drive/spillway/r2-04-feeding-cellar.jpg` — Spillway idea, not canon: r2 04 feeding cellar
+- **concept**: `drive/spillway/r2-05-birth-pit.jpg` — Spillway idea, not canon: r2 05 birth pit
+
+## Keepers’ Cove (`cove`)
+
+3 concept / 2 in-game. built; canon.
+
+- **concept**: `project/fresh-game/concepts/2026-12-08-round-6-art/waiting-settlement/WS-A1-causeway.png` — WS-A1-causeway; 8 Dec concept candidate, not canon acceptance
+- **concept**: `project/fresh-game/concepts/2026-12-08-round-6-art/waiting-settlement/WS-A2-causeway.png` — WS-A2-causeway; 8 Dec concept candidate, not canon acceptance
+- **concept**: `project/fresh-game/concepts/2026-12-08-round-6-art/waiting-settlement/WS-A3-causeway-wide.png` — WS-A3-causeway-wide; 8 Dec concept candidate, not canon acceptance
+- **in-game**: `site/src/assets/media/cove-dec12-square.jpg` — Keepers’ Cove square; 12 Dec internal build
+- **in-game**: `site/src/assets/media/combined-dec14-laundry.jpg` — Laundry beside a cottage door; internal build
+
+## The Long Road (`long-road`)
+
+7 concept / 4 in-game. built; canon.
+
+- **concept**: `project/canon/long-road/art/long-road-v3.png` — long road v3, concept painting
+- **concept**: `project/canon/long-road/art/01-the-long-road.png` — 01 the long road, concept painting
+- **concept**: `project/canon/long-road/art/01-the-river-crossing.png` — 01 the river crossing, concept painting
+- **concept**: `project/canon/long-road/art/02-the-hidden-hollow.png` — 02 the hidden hollow, concept painting
+- **concept**: `project/canon/long-road/art/03-beneath-the-ring.png` — 03 beneath the ring, concept painting
+- **concept**: `project/canon/long-road/art/04-the-roadside-repair-v1.png` — 04 the roadside repair v1, concept painting
+- **concept**: `project/canon/long-road/art/04-the-roadside-repair-v2.png` — 04 the roadside repair v2, concept painting
+- **in-game**: `site/src/assets/media/longroad6-river.jpg` — Long Road: river
+- **in-game**: `site/src/assets/media/longroad6-arrival.jpg` — Long Road: arrival
+- **in-game**: `site/src/assets/media/longroad6-hollow.jpg` — Long Road: hollow
+- **in-game**: `site/src/assets/media/longroad6-repair.jpg` — Long Road: repair
+
+## The High Pass (`high-pass`)
+
+6 concept / 4 in-game. built; canon.
+
+- **concept**: `project/canon/high-pass/art/high-pass-v3.png` — high pass v3, concept painting
+- **concept**: `project/canon/high-pass/art/02-the-high-pass.png` — 02 the high pass, concept painting
+- **concept**: `project/canon/high-pass/art/route/route-01-cove-farms.jpg` — route 01 cove farms, route painting
+- **concept**: `project/canon/high-pass/art/route/route-02-ridge-road.jpg` — route 02 ridge road, route painting
+- **concept**: `project/canon/high-pass/art/route/route-03-lakeshore.jpg` — route 03 lakeshore, route painting
+- **concept**: `project/canon/high-pass/art/route/route-04-final-climb.jpg` — route 04 final climb, route painting
+- **in-game**: `site/src/assets/media/par14-highpass-lake.jpg` — Kai and Rex beside the High Pass lake and arch
+- **in-game**: `site/src/assets/media/olive-nov22-clear-lake.jpg` — Clear lake view; 22 Nov
+- **in-game**: `site/src/assets/media/r12-dec17-climb.jpg` — Grounded mountain climb; 17 Dec r12
+- **in-game**: `evidence/world-polish-20261211/run-r5/shots-user/Saved/Screenshots/MacEditor/HighresScreenshot00008.png` — Lakeshore dock; 11 Dec editor-game capture
+
+## Opening desert (`desert`)
+
+2 concept / 2 in-game. built; canon.
+
+- **concept**: `project/backgrounds/desert_wastes.png` — Older desert illustration; not a dedicated Opening desert painting
+- **concept**: `project/characters/desert_plateau.png` — Older desert plateau illustration; not a dedicated Opening desert painting
+- **in-game**: `site/src/assets/media/desert-arrival.jpg` — Opening desert arrival
+- **in-game**: `site/src/assets/media/par12-desert-arrival.jpg` — Opening desert arrival (par12)
+
+## The Salt Road (`salt-road`)
+
+5 concept / 2 in-game. partial; canon.
+
+- **concept**: `project/canon/salt-road/art/salt-road-v3.png` — salt road v3, concept painting
+- **concept**: `project/canon/salt-road/art/04-the-salt-road.png` — 04 the salt road, concept painting
+- **concept**: `project/fresh-game/concepts/2026-11-04-round-1-desert/candidates/C1-salt-road-walkup.png` — Salt Road walkup C1, concept candidate
+- **concept**: `project/fresh-game/concepts/2026-11-04-round-1-desert/candidates/C2-salt-road-walkup.png` — Salt Road walkup C2, concept candidate
+- **concept**: `project/fresh-game/concepts/2026-11-04-round-1-desert/candidates/C3-salt-road-walkup.png` — Salt Road walkup C3, concept candidate
+- **in-game**: `site/src/assets/media/salt-road-cp2-spurs.jpg` — Salt Road trail with buried hull spurs
+- **in-game**: `evidence/r15-world-pop-20261217/run-r15d/visual-user/Saved/Screenshots/MacEditor/HighresScreenshot00004.png` — Silent Guard on the salt flats; 17 Dec r15d editor-game capture
+
+## Kesler Pi (`kesler-pi`)
+
+11 concept / 4 in-game. partial; canon.
+
+- **concept**: `project/fresh-game/concepts/2026-11-04-round-1-desert/candidates/A12-city-exterior.png` — Kesler Pi, A12 city exterior; Nic’s pick, 5 Nov
+- **concept**: `project/fresh-game/concepts/2026-11-04-round-1-desert/candidates/A1-city-exterior.png` — A1 city exterior, concept candidate
+- **concept**: `project/fresh-game/concepts/2026-11-04-round-1-desert/candidates/B1-deck-market.png` — B1 deck market, concept candidate
+- **concept**: `project/fresh-game/concepts/2026-10-25-desert-corsairs/01-desert-dreadnought-city.png` — 01 desert dreadnought city, earlier concept
+- **concept**: `project/fresh-game/concepts/2026-10-25-desert-corsairs/02-the-bilge-undercity.png` — 02 the bilge undercity, earlier concept
+- **concept**: `project/fresh-game/concepts/2026-11-05-round-2-salt-road-exterior/KP-E2-spurs-ref.png` — KP-E2-spurs-ref, exterior concept reference
+- **concept**: `project/fresh-game/concepts/2026-11-05-round-2-salt-road-exterior/KP-E3-threshold-ref.png` — KP-E3-threshold-ref, exterior concept reference
+- **concept**: `project/fresh-game/concepts/2026-12-08-round-6-art/kesler-pi/KP-I1-threshold-stack.png` — KP-I1-threshold-stack, interior concept candidate
+- **concept**: `project/fresh-game/concepts/2026-12-08-round-6-art/kesler-pi/KP-I2-bilge-descent.png` — KP-I2-bilge-descent, interior concept candidate
+- **concept**: `project/fresh-game/concepts/2026-12-11-round-6-art/cities/DPC-01.png` — DPC-01, city concept candidate
+- **concept**: `project/fresh-game/concepts/2026-12-11-round-6-art/cities/DPC-02.png` — DPC-02, city concept candidate
+- **in-game**: `evidence/kesler-pi-20261211/run-r2/shots-user/Saved/Screenshots/MacEditor/HighresScreenshot00001.png` — Kai facing Kesler Pi; 11 Dec full-size capture; development overlay retained
+- **in-game**: `evidence/r11-polish-20261214/run-final-r11/world-user/Saved/Screenshots/MacEditor/HighresScreenshot00003.png` — Kesler Pi looking toward the shrouded Colossus; 14 Dec (editor-game capture)
+- **in-game**: `evidence/m2ws-citizens-20261211/run-r8/shots-user/Saved/Screenshots/MacEditor/HighresScreenshot00007.png` — Bazaar Deck interior; 11 Dec internal capture
+- **in-game**: `evidence/r11-polish-20261214/run-final-r11/world-user/Saved/Screenshots/MacEditor/HighresScreenshot00002.png` — Kesler Pi hull ribs and sails; 14 Dec wide horizon view (editor-game capture)
+
+## Zephyr (`zephyr`)
+
+1 concept / 0 in-game. unbuilt; proposal.
+
+- **concept**: `drive/four-regions/crops/four-regions-shifting-wastes-zephyr.png` — Early four-regions panel: Shifting Wastes / Zephyr; shared concept, not a dedicated set
+
+## Aethelburg (`aethelburg`)
+
+5 concept / 3 in-game. partial; canon.
+
+- **concept**: `project/fresh-game/concepts/2026-12-08-round-6-art/aethelburg/AE-A2-morning-tables.png` — AE-A2-morning-tables; Nic selected 8 Dec
+- **concept**: `project/fresh-game/concepts/2026-12-08-round-6-art/aethelburg/AE-A1-gateway-spire.png` — AE-A1-gateway-spire, concept candidate
+- **concept**: `project/fresh-game/concepts/2026-12-11-round-6-art/cities/AB-01.png` — AB-01, city concept candidate
+- **concept**: `project/fresh-game/concepts/2026-12-11-round-6-art/cities/AB-02.png` — AB-02, city concept candidate
+- **concept**: `project/fresh-game/concepts/2026-12-11-round-6-art/cities/AB-SQUARE-01.png` — AB-SQUARE-01, city concept candidate
+- **in-game**: `evidence/kesler-pi-20261211/run-r2/shots-user/Saved/Screenshots/MacEditor/HighresScreenshot00005.png` — Aethelburg valley approach, full-size hero; 11 Dec editor-game capture
+- **in-game**: `evidence/kesler-pi-20261211/run-r2/shots-user/Saved/Screenshots/MacEditor/HighresScreenshot00004.png` — Morning tables, full-size capture; 11 Dec editor-game capture
+- **in-game**: `evidence/r11-polish-20261214/run-final-r11/world-user/Saved/Screenshots/MacEditor/HighresScreenshot00000.png` — Veranda arch toward Aethelburg; 14 Dec editor-game capture
+
+## Osnis (`osnis`)
+
+3 concept / 0 in-game. unbuilt; proposal.
+
+- **concept**: `project/fresh-game/concepts/2026-12-17-osnis/candidates/OS-V01-far-distance.png` — OS V01 far distance, proposal
+- **concept**: `project/fresh-game/concepts/2026-12-17-osnis/candidates/OS-V02-approach.png` — OS V02 approach, proposal
+- **concept**: `project/fresh-game/concepts/2026-12-17-osnis/candidates/OS-V03-breathing-mountain.png` — OS V03 breathing mountain, proposal
+
+## The White Lamps (`white-lamps`)
+
+0 concept / 0 in-game. idea; proposal.
+
+No art found. The panel says so explicitly.
+
+
+## The Hanging Sea (`hanging-sea`)
+
+2 concept / 1 in-game. horizon; canon.
+
+- **concept**: `project/canon/hanging-sea/art/hanging-sea-v3.png` — hanging sea v3, concept painting
+- **concept**: `project/canon/hanging-sea/art/01-hanging-sea-v2.png` — 01 hanging sea v2, concept painting
+- **in-game**: `project/canon/hanging-sea/ingame/world1-V3b-high-pass-back.png` — Horizon only: distant look-back from High Pass
+
+## The Archive Forest (`archive`)
+
+2 concept / 1 in-game. horizon; canon.
+
+- **concept**: `project/canon/archive-forest/art/archive-forest-v3.png` — archive forest v3, concept painting
+- **concept**: `project/canon/archive-forest/art/02-archive-forest-v2.png` — 02 archive forest v2, concept painting
+- **in-game**: `project/canon/archive-forest/ingame/world1-V2-road-valley.png` — Horizon only: distant Long Road valley view
+
+## Shadow Country (`shadow`)
+
+2 concept / 2 in-game. partial; canon.
+
+- **concept**: `project/canon/shadow-country/art/shadow-country-v3.png` — shadow country v3 (older sunny painting; twilight repaint pending)
+- **concept**: `project/canon/shadow-country/art/03-the-shadow-country.png` — 03 the shadow country (older sunny painting; twilight repaint pending)
+- **in-game**: `site/src/assets/media/sc-w4-wide-water.jpg` — Shadow Country, wide water channels
+- **in-game**: `site/src/assets/media/sc-w4-ferry-across.jpg` — Kai on the far bank after the ferry
+
+## The Weeping Colossus (`colossus`)
+
+2 concept / 1 in-game. horizon; canon.
+
+- **concept**: `project/canon/weeping-colossus/art/weeping-colossus-v3.png` — weeping colossus v3, concept painting
+- **concept**: `project/canon/weeping-colossus/art/03-weeping-colossus-open-world-v2.png` — 03 weeping colossus open world v2, concept painting
+- **in-game**: `evidence/openworld-sky-20261211/run-r2/shots-a-user/Saved/Screenshots/MacEditor/HighresScreenshot00001.png` — Horizon only: shrouded Colossus; full-size internal editor-game view
+
+## The Hush (`hush`)
+
+4 concept / 0 in-game. idea; proposal.
+
+- **concept**: `project/fresh-game/concepts/2026-12-17-the-hush/candidates/HU-T01-distance.png` — HU T01 distance, twilight concept proposal
+- **concept**: `project/fresh-game/concepts/2026-12-17-the-hush/candidates/HU-T02-coolant-falls.png` — HU T02 coolant falls, twilight concept proposal
+- **concept**: `project/fresh-game/concepts/2026-12-17-the-hush/candidates/HU-T03-scaffolding.png` — HU T03 scaffolding, twilight concept proposal
+- **concept**: `project/fresh-game/concepts/2026-12-17-the-hush/candidates/HU-T04-data-storm.png` — HU T04 data storm, twilight concept proposal
+
+## Rustwater Fishery (`rustwater`)
+
+1 concept / 0 in-game. unbuilt; proposal.
+
+- **concept**: `project/studies/painted-slice/world-design/settlements/2026-10-25-pass-01/rustwater-fishery.png` — Rustwater Fishery, 25 Oct draft concept
+
+## Neo-Veridia (`neo-veridia`)
+
+3 concept / 0 in-game. unbuilt; proposal.
+
+- **concept**: `project/fresh-game/concepts/2026-10-26-rex/rex-ferrus-magna-v2.png` — Rex in Ferrus Magna, concept v2
+- **concept**: `project/fresh-game/concepts/2026-10-26-rex/rex-ferrus-magna-v1.png` — Rex in Ferrus Magna, concept v1
+- **concept**: `drive/four-regions/crops/four-regions-ferrus-magna-neo-veridia.png` — Early four-regions panel: Ferrus Magna / Neo-Veridia, industrial harbour
+
+## Sylvandell (`sylvandell`)
+
+1 concept / 0 in-game. unbuilt; proposal.
+
+- **concept**: `drive/four-regions/crops/four-regions-sylvandell-krystallos.png` — Early four-regions panel: Sylvandell / Krystallos; shared concept
+
+## Whisperwind Hermitage (`whisperwind`)
+
+1 concept / 0 in-game. unbuilt; proposal.
+
+- **concept**: `project/studies/painted-slice/world-design/settlements/2026-10-25-pass-01/whisperwind-hermitage.png` — Whisperwind Hermitage, 25 Oct draft concept
+
+## Krystallos (`krystallos`)
+
+1 concept / 0 in-game. unbuilt; proposal.
+
+- **concept**: `drive/four-regions/crops/four-regions-sylvandell-krystallos.png` — Early four-regions panel: Sylvandell / Krystallos; no separate Krystallos painting found
+
+## The Shifting Wastes (`shifting-wastes`)
+
+2 concept / 0 in-game. idea; proposal.
+
+- **concept**: `drive/four-regions/crops/four-regions-shifting-wastes-zephyr.png` — Early four-regions panel: Shifting Wastes / Zephyr; shared concept
+- **concept**: `project/backgrounds/desert_wastes.png` — Older desert illustration, shared reference
+
+## Ash-Snow Bowl (`z-ash`)
+
+3 concept / 0 in-game. unbuilt; proposal.
+
+- **concept**: `project/fresh-game/concepts/2026-12-17-osnis/candidates/OS-V05-ash-snow-bowl.png` — OS V05 ash snow bowl, zone proposal
+- **concept**: `project/fresh-game/concepts/2026-12-17-osnis/candidates/OS-Z05-ash-snow-bowl-distance.png` — OS Z05 ash snow bowl distance, zone proposal
+- **concept**: `project/fresh-game/concepts/2026-12-17-osnis/candidates/OS-Z06-ash-snow-bowl-close.png` — OS Z06 ash snow bowl close, zone proposal
+
+## Breathing Mountain (`z-breath`)
+
+3 concept / 0 in-game. unbuilt; proposal.
+
+- **concept**: `project/fresh-game/concepts/2026-12-17-osnis/candidates/OS-V03-breathing-mountain.png` — OS V03 breathing mountain, zone proposal
+- **concept**: `project/fresh-game/concepts/2026-12-17-osnis/candidates/OS-Z03-breathing-mountain-distance.png` — OS Z03 breathing mountain distance, zone proposal
+- **concept**: `project/fresh-game/concepts/2026-12-17-osnis/candidates/OS-Z04-breath-court-close.png` — OS Z04 breath court close, zone proposal
+
+## Coolant Organ (`z-coolant`)
+
+4 concept / 0 in-game. unbuilt; proposal.
+
+- **concept**: `project/fresh-game/concepts/2026-12-17-osnis/candidates/OS-V04-coolant-organ.png` — OS V04 coolant organ, zone proposal
+- **concept**: `project/fresh-game/concepts/2026-12-17-osnis/candidates/OS-V04b-coolant-organ-surface.png` — OS V04b coolant organ surface, zone proposal
+- **concept**: `project/fresh-game/concepts/2026-12-17-osnis/candidates/OS-V04c-coolant-organ-surface-huts.png` — OS V04c coolant organ surface huts, zone proposal
+- **concept**: `project/fresh-game/concepts/2026-12-17-osnis/candidates/OS-V09-coolant-organ-interior.png` — OS V09 coolant organ interior, zone proposal
+
+## Held Breath (`z-held`)
+
+2 concept / 0 in-game. unbuilt; proposal.
+
+- **concept**: `project/fresh-game/concepts/2026-12-17-osnis/candidates/OS-V07-held-breath.png` — OS V07 held breath, zone proposal
+- **concept**: `project/fresh-game/concepts/2026-12-17-osnis/candidates/OS-Z08-held-breath-distance.png` — OS Z08 held breath distance, zone proposal
+
+## Static Snowfield (`z-static`)
+
+2 concept / 0 in-game. unbuilt; proposal.
+
+- **concept**: `project/fresh-game/concepts/2026-12-17-osnis/candidates/OS-V06-static-snowfield.png` — OS V06 static snowfield, zone proposal
+- **concept**: `project/fresh-game/concepts/2026-12-17-osnis/candidates/OS-Z07-static-snowfield-distance.png` — OS Z07 static snowfield distance, zone proposal
+
+## Warm Snow (`z-warm`)
+
+2 concept / 0 in-game. unbuilt; proposal.
+
+- **concept**: `project/fresh-game/concepts/2026-12-17-osnis/candidates/OS-Z01-warm-snow-distance.png` — OS Z01 warm snow distance, zone proposal
+- **concept**: `project/fresh-game/concepts/2026-12-17-osnis/candidates/OS-Z02-warm-snow-close.png` — OS Z02 warm snow close, zone proposal

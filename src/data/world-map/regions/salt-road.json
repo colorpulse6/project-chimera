@@ -1,0 +1,105 @@
+{
+  "id": "salt-road",
+  "name": "The Salt Road",
+  "continent": "Aethelgard",
+  "status": "partial",
+  "basis": "canon",
+  "act": "Act I",
+  "weather": [
+    "Salt flats",
+    "Dust storm"
+  ],
+  "blurb": "Sandstone steps, a salt basin between dunes, great white ribs half buried, and a city on the far horizon.",
+  "map": {
+    "x": 368,
+    "y": 696
+  },
+  "label": "r",
+  "showFromZoom": 1,
+  "art": [
+    {
+      "src": "/media/world-map/art/salt-road-v3-ff0ab56217.webp",
+      "thumbnail": "/media/world-map/art/salt-road-v3-ff0ab56217-thumb.webp",
+      "width": 1280,
+      "height": 720,
+      "sourceWidth": 1280,
+      "sourceHeight": 720,
+      "sha256": "ff0ab5621756137441b201245f0bd87f04261583399da183d83b279954710002",
+      "kind": "concept",
+      "caption": "salt road v3, concept painting",
+      "approved": true
+    },
+    {
+      "src": "/media/world-map/art/04-the-salt-road-bc8f61f324.webp",
+      "thumbnail": "/media/world-map/art/04-the-salt-road-bc8f61f324-thumb.webp",
+      "width": 1672,
+      "height": 941,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "sha256": "bc8f61f324a8013540be53a8b009278d9835796cf04057f4a3c86e3088776044",
+      "kind": "concept",
+      "caption": "04 the salt road, concept painting",
+      "approved": true
+    },
+    {
+      "src": "/media/world-map/art/C1-salt-road-walkup-ef53d8c35c.webp",
+      "thumbnail": "/media/world-map/art/C1-salt-road-walkup-ef53d8c35c-thumb.webp",
+      "width": 1376,
+      "height": 768,
+      "sourceWidth": 1376,
+      "sourceHeight": 768,
+      "sha256": "ef53d8c35c69ad59e5207323f553452f251147cd7ed3c41c81b31401fc547e5d",
+      "kind": "concept",
+      "caption": "Salt Road walkup C1, concept candidate",
+      "approved": true
+    },
+    {
+      "src": "/media/world-map/art/C2-salt-road-walkup-1d09756194.webp",
+      "thumbnail": "/media/world-map/art/C2-salt-road-walkup-1d09756194-thumb.webp",
+      "width": 1376,
+      "height": 768,
+      "sourceWidth": 1376,
+      "sourceHeight": 768,
+      "sha256": "1d09756194c0e99bdce79f07b48fbc6565989c8498a3ff0819b3f77867805af2",
+      "kind": "concept",
+      "caption": "Salt Road walkup C2, concept candidate",
+      "approved": true
+    },
+    {
+      "src": "/media/world-map/art/C3-salt-road-walkup-bb02f22f7e.webp",
+      "thumbnail": "/media/world-map/art/C3-salt-road-walkup-bb02f22f7e-thumb.webp",
+      "width": 1376,
+      "height": 768,
+      "sourceWidth": 1376,
+      "sourceHeight": 768,
+      "sha256": "bb02f22f7e09d8673f0dd97a20229b2d1847afd5f87401733f0b322b011ae646",
+      "kind": "concept",
+      "caption": "Salt Road walkup C3, concept candidate",
+      "approved": true
+    },
+    {
+      "src": "/media/world-map/art/salt-road-cp2-spurs-65463c1249.webp",
+      "thumbnail": "/media/world-map/art/salt-road-cp2-spurs-65463c1249-thumb.webp",
+      "width": 1600,
+      "height": 900,
+      "sourceWidth": 1600,
+      "sourceHeight": 900,
+      "sha256": "65463c1249c5d2c10373b4dbdbd94fd9ae9fc4ea7c9ccde73045c425023527b0",
+      "kind": "in-game",
+      "caption": "Salt Road trail with buried hull spurs",
+      "approved": true
+    },
+    {
+      "src": "/media/world-map/art/HighresScreenshot00004-f0580cf001.webp",
+      "thumbnail": "/media/world-map/art/HighresScreenshot00004-f0580cf001-thumb.webp",
+      "width": 1280,
+      "height": 720,
+      "sourceWidth": 1280,
+      "sourceHeight": 720,
+      "sha256": "f0580cf001bbb29ce0d534396ed604db39d0f740b54776d672e72e61a92f20d1",
+      "kind": "in-game",
+      "caption": "Silent Guard on the salt flats; 17 Dec r15d editor-game capture",
+      "approved": true
+    }
+  ]
+}

@@ -2,7 +2,7 @@
 import Base from '../layouts/Base.astro';
 import PlaceRecordBody from '../components/PlaceRecordBody.astro';
 import RecordCollectionData from '../components/RecordCollectionData.astro';
-import Chart from '../components/Chart.astro';
+import WorldMap from '../components/WorldMap.astro';
 import { Image } from 'astro:assets';
 import { places } from '../data/places';
 import firstMap from '../assets/media/orig-world-map.jpg';
@@ -49,7 +49,7 @@ const changes = [
   ['The estate', 'Kai reaches its gate in Act I and finds it shut. Full access comes late.'],
 ];
 ---
-<Base title="World" description="A chart of the world as the build knows it, drawn from the game’s own provisional positions; how far out it gets stranger; and every place in Havenwood, one tile each, with its full record a click away.">
+<Base title="World" description="Explore Chimera’s painted world map, from Havenwood to the far continents. Open each region’s concept paintings and in-game views, with ideas and proposals clearly marked.">
   <RecordCollectionData
     slot="head"
     name="World places"
@@ -59,21 +59,21 @@ const changes = [
     <div class="wrap">
       <div class="section-head">
         <h1>The world</h1>
-        <p>There is no finished map. There is the build, which keeps a number for where everything stands, and there are the paintings, which are right. This chart is the numbers. The paintings are a click away.</p>
+        <p>A painted world, and the places it is becoming. Explore the continents, open a region’s paintings and compare them with the game. A star marks an idea or proposal; built places can still be unfinished.</p>
       </div>
-      <Chart />
+      <WorldMap />
     </div>
   </section>
 
   <section class="section">
     <div class="wrap maps">
       <div class="maps-text">
-        <h2>Three maps were drawn. None is the geography.</h2>
+        <h2>The maps that came before.</h2>
         <dl class="ledger">
           <div><dt>27 May 2025</dt><dd>The first map, painted before there was a game: four continents, sea creatures, labels that do not quite spell. Kept as it was, on <a href={base + 'timeline/'}>the timeline</a>. Its continents survive as names.</dd></div>
           <div><dt>19 October 2026</dt><dd>A study of Havenwood and the near coast: a south-facing bay, ruins inland to the north-west, a marsh on the eastern shore, a beacon on an island. A proposal, and the build went another way: past the first kilometre, the town’s own ground is sea.</dd></div>
           <div><dt>25 October 2026</dt><dd>A world map in the manner of the first one, with roads. Nic set it aside as too generic, and asked for stranger places instead. The stranger places are below.</dd></div>
-          <div><dt>Now</dt><dd>The chart above is drawn from the pins the build places its far silhouettes by. Nic moves a pin by editing a file. The map will exist when the regions do; until then the record charts what is there.</dd></div>
+          <div><dt>Now</dt><dd>The painted map above follows the separate-continent direction chosen on 17 December. It includes ideas alongside built places, clearly labelled. The game’s current distances and sightlines can differ; this is a direction for the world, not a survey of its present ground.</dd></div>
         </dl>
       </div>
       <figure class="frame maps-first">

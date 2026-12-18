@@ -26,7 +26,8 @@ const thumbnails = new Map();
 async function thumbnail(path) {
   if (!thumbnails.has(path)) {
     thumbnails.set(path, await sharp(path)
-      .resize(thumbnailSize.width, thumbnailSize.height, { fit: 'cover' })
+      // Decode both formats fully: JPEG decoder shrinking can shift this small crop.
+      .resize(thumbnailSize.width, thumbnailSize.height, { fit: 'cover', fastShrinkOnLoad: false })
       .removeAlpha().toColourspace('srgb').raw().toBuffer());
   }
   return thumbnails.get(path);

@@ -1,0 +1,71 @@
+{
+  "id": "z-coolant",
+  "name": "Coolant Organ",
+  "weather": [
+    "Snow",
+    "Ice"
+  ],
+  "blurb": "Cooling loop, west. A fishing camp of huts on the ice above a hidden under-ice city.",
+  "label": "l",
+  "parent": "osnis",
+  "continent": "Osnis",
+  "status": "unbuilt",
+  "basis": "proposal",
+  "act": "Act II",
+  "map": {
+    "x": 464,
+    "y": 320
+  },
+  "showFromZoom": 3.2,
+  "art": [
+    {
+      "src": "/media/world-map/art/OS-V04-coolant-organ-ec46af2742.webp",
+      "thumbnail": "/media/world-map/art/OS-V04-coolant-organ-ec46af2742-thumb.webp",
+      "width": 1664,
+      "height": 936,
+      "sourceWidth": 1664,
+      "sourceHeight": 936,
+      "sha256": "ec46af2742a0a8d3e35b0ee8f292192ce0be11d37ac25cdc8e155a9f2aae5505",
+      "kind": "concept",
+      "caption": "OS V04 coolant organ, zone proposal",
+      "approved": true
+    },
+    {
+      "src": "/media/world-map/art/OS-V04b-coolant-organ-surface-c3e4501865.webp",
+      "thumbnail": "/media/world-map/art/OS-V04b-coolant-organ-surface-c3e4501865-thumb.webp",
+      "width": 1664,
+      "height": 936,
+      "sourceWidth": 1664,
+      "sourceHeight": 936,
+      "sha256": "c3e45018654b1606fb9ed9483bb41297e4fb58f05432fca14f7d572d79efaf03",
+      "kind": "concept",
+      "caption": "OS V04b coolant organ surface, zone proposal",
+      "approved": true
+    },
+    {
+      "src": "/media/world-map/art/OS-V04c-coolant-organ-surface-huts-4de70b27c4.webp",
+      "thumbnail": "/media/world-map/art/OS-V04c-coolant-organ-surface-huts-4de70b27c4-thumb.webp",
+      "width": 1664,
+      "height": 936,
+      "sourceWidth": 1664,
+      "sourceHeight": 936,
+      "sha256": "4de70b27c471f84f6034839dc7a0edc106e12ac50a620181e2c9cea44f6146e1",
+      "kind": "concept",
+      "caption": "OS V04c coolant organ surface huts, zone proposal",
+      "approved": true
+    },
+    {
+      "src": "/media/world-map/art/OS-V09-coolant-organ-interior-c7d75109de.webp",
+      "thumbnail": "/media/world-map/art/OS-V09-coolant-organ-interior-c7d75109de-thumb.webp",
+      "width": 1664,
+      "height": 936,
+      "sourceWidth": 1664,
+      "sourceHeight": 936,
+      "sha256": "c7d75109decf498d946888f41925ff9ffae8f45428369ad35dae53e3bc498a8f",
+      "kind": "concept",
+      "caption": "OS V09 coolant organ interior, zone proposal",
+      "approved": true
+    }
+  ],
+  "note": "Osnis zone proposal; not built."
+}

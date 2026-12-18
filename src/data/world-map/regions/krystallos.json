@@ -1,0 +1,34 @@
+{
+  "id": "krystallos",
+  "name": "Krystallos",
+  "continent": "Sylvandell",
+  "status": "unbuilt",
+  "basis": "proposal",
+  "act": "Act III",
+  "weather": [
+    "Tropical rain",
+    "Mist"
+  ],
+  "blurb": "The secluded crystal city hidden in Sylvandell’s crystal network, whose people depend on that ancient infrastructure.",
+  "map": {
+    "x": 368,
+    "y": 1062
+  },
+  "label": "r",
+  "showFromZoom": 1,
+  "art": [
+    {
+      "src": "/media/world-map/art/four-regions-sylvandell-krystallos-34e774932d.webp",
+      "thumbnail": "/media/world-map/art/four-regions-sylvandell-krystallos-34e774932d-thumb.webp",
+      "width": 755,
+      "height": 446,
+      "sourceWidth": 755,
+      "sourceHeight": 446,
+      "sha256": "34e774932db25a05d53251c606830e8d9f1fb914812fa0ecc33f428b29a37d67",
+      "kind": "concept",
+      "caption": "Early four-regions panel: Sylvandell / Krystallos; no separate Krystallos painting found",
+      "approved": true
+    }
+  ],
+  "note": "From the 2025 drafts; not canon."
+}

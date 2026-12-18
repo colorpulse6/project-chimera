@@ -1,0 +1,59 @@
+{
+  "id": "z-ash",
+  "name": "Ash-Snow Bowl",
+  "weather": [
+    "Snow",
+    "Ash"
+  ],
+  "blurb": "Exhaust, east. A crater with honeycomb homes in its walls.",
+  "label": "r",
+  "parent": "osnis",
+  "continent": "Osnis",
+  "status": "unbuilt",
+  "basis": "proposal",
+  "act": "Act II",
+  "map": {
+    "x": 496,
+    "y": 327
+  },
+  "showFromZoom": 3.2,
+  "art": [
+    {
+      "src": "/media/world-map/art/OS-V05-ash-snow-bowl-6b19e26fe0.webp",
+      "thumbnail": "/media/world-map/art/OS-V05-ash-snow-bowl-6b19e26fe0-thumb.webp",
+      "width": 1664,
+      "height": 936,
+      "sourceWidth": 1664,
+      "sourceHeight": 936,
+      "sha256": "6b19e26fe0bf9dc018f55647c73aace654bd2749e593910f2ad96e07c8255a60",
+      "kind": "concept",
+      "caption": "OS V05 ash snow bowl, zone proposal",
+      "approved": true
+    },
+    {
+      "src": "/media/world-map/art/OS-Z05-ash-snow-bowl-distance-f3193167ee.webp",
+      "thumbnail": "/media/world-map/art/OS-Z05-ash-snow-bowl-distance-f3193167ee-thumb.webp",
+      "width": 1664,
+      "height": 936,
+      "sourceWidth": 1664,
+      "sourceHeight": 936,
+      "sha256": "f3193167eef3184803f93a9cc8ad03a77439844664aef00035b352e7f5e2ed0f",
+      "kind": "concept",
+      "caption": "OS Z05 ash snow bowl distance, zone proposal",
+      "approved": true
+    },
+    {
+      "src": "/media/world-map/art/OS-Z06-ash-snow-bowl-close-bd0935c781.webp",
+      "thumbnail": "/media/world-map/art/OS-Z06-ash-snow-bowl-close-bd0935c781-thumb.webp",
+      "width": 1664,
+      "height": 936,
+      "sourceWidth": 1664,
+      "sourceHeight": 936,
+      "sha256": "bd0935c781a3d1334dce7243a8404c2fbbd64299914476b3263a8ebb8d4c6835",
+      "kind": "concept",
+      "caption": "OS Z06 ash snow bowl close, zone proposal",
+      "approved": true
+    }
+  ],
+  "note": "Osnis zone proposal; not built."
+}

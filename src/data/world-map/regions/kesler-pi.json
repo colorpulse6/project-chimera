@@ -1,0 +1,201 @@
+{
+  "id": "kesler-pi",
+  "name": "Kesler Pi",
+  "continent": "Aethelgard",
+  "status": "partial",
+  "basis": "canon",
+  "act": "Act I",
+  "weather": [
+    "Salt flats",
+    "Haze"
+  ],
+  "blurb": "The sand-swallowed city at the west end of the Salt Road, formerly the desert pirate dreadnought. Exterior built; the interior is planned as its own map.",
+  "map": {
+    "x": 232,
+    "y": 714
+  },
+  "label": "l",
+  "showFromZoom": 1,
+  "art": [
+    {
+      "src": "/media/world-map/art/A12-city-exterior-6cd7380cae.webp",
+      "thumbnail": "/media/world-map/art/A12-city-exterior-6cd7380cae-thumb.webp",
+      "width": 1664,
+      "height": 936,
+      "sourceWidth": 1664,
+      "sourceHeight": 936,
+      "sha256": "6cd7380caecf988d410c0f9c175bbecfc73e8475e57c5438e2565c0e841a75e1",
+      "kind": "concept",
+      "caption": "Kesler Pi, A12 city exterior; Nic’s pick, 5 Nov",
+      "approved": true
+    },
+    {
+      "src": "/media/world-map/art/A1-city-exterior-6b40832c3a.webp",
+      "thumbnail": "/media/world-map/art/A1-city-exterior-6b40832c3a-thumb.webp",
+      "width": 1376,
+      "height": 768,
+      "sourceWidth": 1376,
+      "sourceHeight": 768,
+      "sha256": "6b40832c3ad89ddb5ded62fcbf6fe7be6b05cc2f68861cbf7a0c712d6f747569",
+      "kind": "concept",
+      "caption": "A1 city exterior, concept candidate",
+      "approved": true
+    },
+    {
+      "src": "/media/world-map/art/B1-deck-market-7908a08e73.webp",
+      "thumbnail": "/media/world-map/art/B1-deck-market-7908a08e73-thumb.webp",
+      "width": 1376,
+      "height": 768,
+      "sourceWidth": 1376,
+      "sourceHeight": 768,
+      "sha256": "7908a08e737451418edb4ffe0aa9e1e4deb70041ebae7d82d9165836487dfe31",
+      "kind": "concept",
+      "caption": "B1 deck market, concept candidate",
+      "approved": true
+    },
+    {
+      "src": "/media/world-map/art/01-desert-dreadnought-city-8ecb72033c.webp",
+      "thumbnail": "/media/world-map/art/01-desert-dreadnought-city-8ecb72033c-thumb.webp",
+      "width": 1672,
+      "height": 941,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "sha256": "8ecb72033c6415d321f0dcce7e723a690248472e64e52c79d94ba36fab201dcd",
+      "kind": "concept",
+      "caption": "01 desert dreadnought city, earlier concept",
+      "approved": true
+    },
+    {
+      "src": "/media/world-map/art/02-the-bilge-undercity-12c7158cee.webp",
+      "thumbnail": "/media/world-map/art/02-the-bilge-undercity-12c7158cee-thumb.webp",
+      "width": 1536,
+      "height": 1024,
+      "sourceWidth": 1536,
+      "sourceHeight": 1024,
+      "sha256": "12c7158cee86faf7cc4c23e31fb3207e98a03a2e26b30334e3ef74bd5160ff7b",
+      "kind": "concept",
+      "caption": "02 the bilge undercity, earlier concept",
+      "approved": true
+    },
+    {
+      "src": "/media/world-map/art/KP-E2-spurs-ref-4b28f83905.webp",
+      "thumbnail": "/media/world-map/art/KP-E2-spurs-ref-4b28f83905-thumb.webp",
+      "width": 1672,
+      "height": 941,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "sha256": "4b28f83905b91c1148e4a1922077b48244e6a223f64cf235e7cb48de7b40b15b",
+      "kind": "concept",
+      "caption": "KP-E2-spurs-ref, exterior concept reference",
+      "approved": true
+    },
+    {
+      "src": "/media/world-map/art/KP-E3-threshold-ref-4c6794c238.webp",
+      "thumbnail": "/media/world-map/art/KP-E3-threshold-ref-4c6794c238-thumb.webp",
+      "width": 1672,
+      "height": 941,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "sha256": "4c6794c238548ab0f64db9659a2d35bd2377ae5908cf21a54b72597575163f40",
+      "kind": "concept",
+      "caption": "KP-E3-threshold-ref, exterior concept reference",
+      "approved": true
+    },
+    {
+      "src": "/media/world-map/art/KP-I1-threshold-stack-33fb71f5ba.webp",
+      "thumbnail": "/media/world-map/art/KP-I1-threshold-stack-33fb71f5ba-thumb.webp",
+      "width": 1672,
+      "height": 941,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "sha256": "33fb71f5ba5e503344f54c38492c04e38beb89fc2f0acfc62c1ff3f01fd411b4",
+      "kind": "concept",
+      "caption": "KP-I1-threshold-stack, interior concept candidate",
+      "approved": true
+    },
+    {
+      "src": "/media/world-map/art/KP-I2-bilge-descent-c1d609cd69.webp",
+      "thumbnail": "/media/world-map/art/KP-I2-bilge-descent-c1d609cd69-thumb.webp",
+      "width": 1672,
+      "height": 941,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "sha256": "c1d609cd696890df971844a0d3cb26874477fa15fe40b5d761a1b295fe38fb11",
+      "kind": "concept",
+      "caption": "KP-I2-bilge-descent, interior concept candidate",
+      "approved": true
+    },
+    {
+      "src": "/media/world-map/art/DPC-01-684304e58d.webp",
+      "thumbnail": "/media/world-map/art/DPC-01-684304e58d-thumb.webp",
+      "width": 1672,
+      "height": 941,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "sha256": "684304e58d890c36a03b480419c70c03f3091bb818e380fe46448e2b37b5bb32",
+      "kind": "concept",
+      "caption": "DPC-01, city concept candidate",
+      "approved": true
+    },
+    {
+      "src": "/media/world-map/art/DPC-02-a324218de9.webp",
+      "thumbnail": "/media/world-map/art/DPC-02-a324218de9-thumb.webp",
+      "width": 1672,
+      "height": 941,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "sha256": "a324218de95a1a95c7726b0d19b940f21642a1e05a0e4885ebd4d07e33b76ed5",
+      "kind": "concept",
+      "caption": "DPC-02, city concept candidate",
+      "approved": true
+    },
+    {
+      "src": "/media/world-map/art/HighresScreenshot00001-b48fd95081.webp",
+      "thumbnail": "/media/world-map/art/HighresScreenshot00001-b48fd95081-thumb.webp",
+      "width": 1280,
+      "height": 720,
+      "sourceWidth": 1280,
+      "sourceHeight": 720,
+      "sha256": "b48fd950813deeb77586b994918c98e6207f661a92fb8ed418fc9266fffbdbfe",
+      "kind": "in-game",
+      "caption": "Kai facing Kesler Pi; 11 Dec full-size capture; development overlay retained",
+      "approved": true
+    },
+    {
+      "src": "/media/world-map/art/HighresScreenshot00003-b369a7a18b.webp",
+      "thumbnail": "/media/world-map/art/HighresScreenshot00003-b369a7a18b-thumb.webp",
+      "width": 1280,
+      "height": 720,
+      "sourceWidth": 1280,
+      "sourceHeight": 720,
+      "sha256": "b369a7a18b641da0e8fb6fec34d6e466eb600adf61bcaae446f31c476674ce26",
+      "kind": "in-game",
+      "caption": "Kesler Pi looking toward the shrouded Colossus; 14 Dec (editor-game capture)",
+      "approved": true
+    },
+    {
+      "src": "/media/world-map/art/HighresScreenshot00007-2e7b9fff10.webp",
+      "thumbnail": "/media/world-map/art/HighresScreenshot00007-2e7b9fff10-thumb.webp",
+      "width": 1280,
+      "height": 720,
+      "sourceWidth": 1280,
+      "sourceHeight": 720,
+      "sha256": "2e7b9fff10aa7246b79a0b7a96136e20c3553a6315bf03406336c2b060ff4686",
+      "kind": "in-game",
+      "caption": "Bazaar Deck interior; 11 Dec internal capture",
+      "approved": true
+    },
+    {
+      "src": "/media/world-map/art/HighresScreenshot00002-b0a316b8e7.webp",
+      "thumbnail": "/media/world-map/art/HighresScreenshot00002-b0a316b8e7-thumb.webp",
+      "width": 1280,
+      "height": 720,
+      "sourceWidth": 1280,
+      "sourceHeight": 720,
+      "sha256": "b0a316b8e755c9f422ca3873c1df5cbff8dc41b312491c8d76d5947ca7b84277",
+      "kind": "in-game",
+      "caption": "Kesler Pi hull ribs and sails; 14 Dec wide horizon view (editor-game capture)",
+      "approved": true
+    }
+  ]
+}

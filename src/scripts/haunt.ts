@@ -119,12 +119,13 @@ function watchHeadings() {
   decoder = new IntersectionObserver((es) => {
     es.forEach((e) => { if (e.isIntersecting && !decoded.has(e.target)) { decoded.add(e.target); decode(e.target as HTMLElement); decoder!.unobserve(e.target); } });
   }, { threshold: 0.4 });
-  document.querySelectorAll('main h1, main h2').forEach((h) => decoder!.observe(h));
+  // Interactive records own their changing titles and captions.
+  document.querySelectorAll('main h1, main h2').forEach((h) => { if (!h.closest('[data-haunt-stable]')) decoder!.observe(h); });
 }
 
 /* ---------- a word loses its fill */
 function flickerWord() {
-  const paras = Array.from(document.querySelectorAll('main p, main li, main dd')).filter((p) => (p.textContent ?? '').split(' ').length > 6);
+  const paras = Array.from(document.querySelectorAll('main p, main li, main dd')).filter((p) => !p.closest('[data-haunt-stable]') && (p.textContent ?? '').split(' ').length > 6);
   if (!paras.length) return;
   const p = pick(paras);
   const walker = document.createTreeWalker(p, NodeFilter.SHOW_TEXT, { acceptNode: (t) => (t.parentElement?.closest('.correct, .phase') ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT) });
@@ -158,7 +159,7 @@ const DICT: [RegExp, string][] = [
 function correct() {
   const nodes: [Text, RegExp, string][] = [];
   const walker = document.createTreeWalker(document.querySelector('main')!, NodeFilter.SHOW_TEXT, {
-    acceptNode: (t) => (t.parentElement && /^(P|LI|DD|TD|FIGCAPTION)$/.test(t.parentElement.tagName) && (t.textContent ?? '').length > 30 ? NodeFilter.FILTER_ACCEPT : NodeFilter.FILTER_SKIP),
+    acceptNode: (t) => (t.parentElement && !t.parentElement.closest('[data-haunt-stable]') && /^(P|LI|DD|TD|FIGCAPTION)$/.test(t.parentElement.tagName) && (t.textContent ?? '').length > 30 ? NodeFilter.FILTER_ACCEPT : NodeFilter.FILTER_SKIP),
   });
   let t: Node | null;
   while ((t = walker.nextNode())) {
@@ -218,7 +219,7 @@ const strip = {
 let lastTear = 0;
 function tear(img: HTMLImageElement) {
   const layer = document.getElementById('haunt-layer');
-  if (!layer || reduced || !img.currentSrc || !img.complete) return;
+  if (!layer || reduced || img.closest('[data-haunt-stable]') || !img.currentSrc || !img.complete) return;
   const now = performance.now();
   if (now - lastTear < 900) return;
   lastTear = now;

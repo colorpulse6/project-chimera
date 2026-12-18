@@ -1,0 +1,35 @@
+{
+  "id": "rustwater",
+  "name": "Rustwater Fishery",
+  "continent": "Ferrus Magna",
+  "status": "unbuilt",
+  "basis": "proposal",
+  "act": "Act III",
+  "weather": [
+    "Rain",
+    "Storm"
+  ],
+  "blurb": "A grim fishing village on iron-stained cliffs over the stormy Iron Maelstrom, under rusting precursor megastructures.",
+  "map": {
+    "x": 1184,
+    "y": 474
+  },
+  "label": "l",
+  "showFromZoom": 1,
+  "art": [
+    {
+      "src": "/media/world-map/art/rustwater-fishery-ecd3a18439.webp",
+      "thumbnail": "/media/world-map/art/rustwater-fishery-ecd3a18439-thumb.webp",
+      "width": 1672,
+      "height": 941,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "sha256": "ecd3a18439ae64dc07f4a04c4a9e53bd85a96549fbf73de80bbf38c244c4ccdc",
+      "kind": "concept",
+      "caption": "Rustwater Fishery, 25 Oct draft concept",
+      "approved": true
+    }
+  ],
+  "note": "From the 2025 settlement drafts; not canon. Drawn on the coast facing the Maelstrom.",
+  "mobileLabel": "Rustwater"
+}

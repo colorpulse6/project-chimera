@@ -1,0 +1,47 @@
+{
+  "id": "shifting-wastes",
+  "name": "The Shifting Wastes",
+  "continent": "Shifting Wastes",
+  "status": "idea",
+  "basis": "proposal",
+  "act": "Act IV",
+  "weather": [
+    "Desert",
+    "Glitch mist"
+  ],
+  "blurb": "A vast arid land whose borders fade into a temporally distorted, misty region.",
+  "map": {
+    "x": 256,
+    "y": 156
+  },
+  "label": "b",
+  "showFromZoom": 1,
+  "art": [
+    {
+      "src": "/media/world-map/art/four-regions-shifting-wastes-zephyr-d612f0a07a.webp",
+      "thumbnail": "/media/world-map/art/four-regions-shifting-wastes-zephyr-d612f0a07a-thumb.webp",
+      "width": 756,
+      "height": 446,
+      "sourceWidth": 756,
+      "sourceHeight": 446,
+      "sha256": "d612f0a07aa91ffdf14c4cf4592cc31d1479357654ac4a782cf83c50c448a3df",
+      "kind": "concept",
+      "caption": "Early four-regions panel: Shifting Wastes / Zephyr; shared concept",
+      "approved": true
+    },
+    {
+      "src": "/media/world-map/art/desert-wastes-c708fbedde.webp",
+      "thumbnail": "/media/world-map/art/desert-wastes-c708fbedde-thumb.webp",
+      "width": 1024,
+      "height": 1536,
+      "sourceWidth": 1024,
+      "sourceHeight": 1536,
+      "sha256": "c708fbeddecd4bc58284b4986245efc4a61cbbfca9286a06f6e08f48eb2ef77a",
+      "kind": "concept",
+      "caption": "Older desert illustration, shared reference",
+      "approved": true
+    }
+  ],
+  "note": "From the 2025 drafts; not canon. Access unresolved.",
+  "mobileLabel": "Shifting Wastes"
+}

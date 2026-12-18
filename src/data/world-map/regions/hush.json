@@ -1,0 +1,70 @@
+{
+  "id": "hush",
+  "name": "The Hush",
+  "continent": "The Colossus island",
+  "status": "idea",
+  "basis": "proposal",
+  "act": "Act II",
+  "weather": [
+    "Mist",
+    "Static"
+  ],
+  "blurb": "The misty basin at the Colossus’s feet, with coolant-fall mist and crackling electrical flecks in the air. Working name kept by Nic.",
+  "map": {
+    "x": 800,
+    "y": 256
+  },
+  "label": "b",
+  "showFromZoom": 1,
+  "art": [
+    {
+      "src": "/media/world-map/art/HU-T01-distance-9ad44e3e53.webp",
+      "thumbnail": "/media/world-map/art/HU-T01-distance-9ad44e3e53-thumb.webp",
+      "width": 1664,
+      "height": 936,
+      "sourceWidth": 1664,
+      "sourceHeight": 936,
+      "sha256": "9ad44e3e53e02bb3dbe02d86babdcde379b2b6978cc91f37860a5c82ddbb9745",
+      "kind": "concept",
+      "caption": "HU T01 distance, twilight concept proposal",
+      "approved": true
+    },
+    {
+      "src": "/media/world-map/art/HU-T02-coolant-falls-cf9e37e8da.webp",
+      "thumbnail": "/media/world-map/art/HU-T02-coolant-falls-cf9e37e8da-thumb.webp",
+      "width": 1664,
+      "height": 936,
+      "sourceWidth": 1664,
+      "sourceHeight": 936,
+      "sha256": "cf9e37e8dafc6b6af2f69c64944bf806d057238b6b17de863cebd4b12d07dcea",
+      "kind": "concept",
+      "caption": "HU T02 coolant falls, twilight concept proposal",
+      "approved": true
+    },
+    {
+      "src": "/media/world-map/art/HU-T03-scaffolding-f6dad4829e.webp",
+      "thumbnail": "/media/world-map/art/HU-T03-scaffolding-f6dad4829e-thumb.webp",
+      "width": 1664,
+      "height": 936,
+      "sourceWidth": 1664,
+      "sourceHeight": 936,
+      "sha256": "f6dad4829eddcb4a1e007c45eb2453ee7b6185157e696b37b3d04ac6b047cc3b",
+      "kind": "concept",
+      "caption": "HU T03 scaffolding, twilight concept proposal",
+      "approved": true
+    },
+    {
+      "src": "/media/world-map/art/HU-T04-data-storm-459498a820.webp",
+      "thumbnail": "/media/world-map/art/HU-T04-data-storm-459498a820-thumb.webp",
+      "width": 1664,
+      "height": 936,
+      "sourceWidth": 1664,
+      "sourceHeight": 936,
+      "sha256": "459498a82095a36f518a903e6a05a91f1616565a54a067f3e1c8d61fb6480911",
+      "kind": "concept",
+      "caption": "HU T04 data storm, twilight concept proposal",
+      "approved": true
+    }
+  ],
+  "note": "Brainstorm proposal, not canon."
+}

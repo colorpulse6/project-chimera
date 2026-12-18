@@ -1,0 +1,47 @@
+{
+  "id": "z-held",
+  "name": "Held Breath",
+  "weather": [
+    "Snow",
+    "Still air"
+  ],
+  "blurb": "Clock, north-east. Clay houses stacked up a cliff; snow hangs in the air.",
+  "label": "r",
+  "parent": "osnis",
+  "continent": "Osnis",
+  "status": "unbuilt",
+  "basis": "proposal",
+  "act": "Act II",
+  "map": {
+    "x": 493,
+    "y": 307
+  },
+  "showFromZoom": 3.2,
+  "art": [
+    {
+      "src": "/media/world-map/art/OS-V07-held-breath-1f148f2faf.webp",
+      "thumbnail": "/media/world-map/art/OS-V07-held-breath-1f148f2faf-thumb.webp",
+      "width": 1664,
+      "height": 936,
+      "sourceWidth": 1664,
+      "sourceHeight": 936,
+      "sha256": "1f148f2faf776d54dc6111078840ef4a3961c01bf370a7f10c7441d82ea1b353",
+      "kind": "concept",
+      "caption": "OS V07 held breath, zone proposal",
+      "approved": true
+    },
+    {
+      "src": "/media/world-map/art/OS-Z08-held-breath-distance-c077191560.webp",
+      "thumbnail": "/media/world-map/art/OS-Z08-held-breath-distance-c077191560-thumb.webp",
+      "width": 1664,
+      "height": 936,
+      "sourceWidth": 1664,
+      "sourceHeight": 936,
+      "sha256": "c077191560a7b6680dce812ae70058d09841dc66c8f249d466324e780b238177",
+      "kind": "concept",
+      "caption": "OS Z08 held breath distance, zone proposal",
+      "approved": true
+    }
+  ],
+  "note": "Osnis zone proposal; not built."
+}

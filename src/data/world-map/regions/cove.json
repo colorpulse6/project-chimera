@@ -1,0 +1,81 @@
+{
+  "id": "cove",
+  "name": "Keepers’ Cove",
+  "continent": "Aethelgard",
+  "status": "built",
+  "basis": "canon",
+  "act": "Act I",
+  "weather": [
+    "Temperate",
+    "Coast"
+  ],
+  "blurb": "The ridge-foot cove settlement that prepared for Kai for generations: a jetty, terraced houses, a hall and a loom.",
+  "map": {
+    "x": 776,
+    "y": 766
+  },
+  "label": "b",
+  "showFromZoom": 1,
+  "art": [
+    {
+      "src": "/media/world-map/art/WS-A1-causeway-af0bed4a92.webp",
+      "thumbnail": "/media/world-map/art/WS-A1-causeway-af0bed4a92-thumb.webp",
+      "width": 1672,
+      "height": 941,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "sha256": "af0bed4a9226a590a09c76419962205988bbf00ab24cb65cd1ea08eb62f5cf1d",
+      "kind": "concept",
+      "caption": "WS-A1-causeway; 8 Dec concept candidate, not canon acceptance",
+      "approved": true
+    },
+    {
+      "src": "/media/world-map/art/WS-A2-causeway-a1730c47a0.webp",
+      "thumbnail": "/media/world-map/art/WS-A2-causeway-a1730c47a0-thumb.webp",
+      "width": 1672,
+      "height": 941,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "sha256": "a1730c47a049fbf8f8953d7a04353c1c45d461caa5cb48c5bf8a10e2359bc391",
+      "kind": "concept",
+      "caption": "WS-A2-causeway; 8 Dec concept candidate, not canon acceptance",
+      "approved": true
+    },
+    {
+      "src": "/media/world-map/art/WS-A3-causeway-wide-05cb83b226.webp",
+      "thumbnail": "/media/world-map/art/WS-A3-causeway-wide-05cb83b226-thumb.webp",
+      "width": 1672,
+      "height": 941,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "sha256": "05cb83b2268095ddf30f5608bc7030fea2e9077071e6d0c7bbd908e74b2437dd",
+      "kind": "concept",
+      "caption": "WS-A3-causeway-wide; 8 Dec concept candidate, not canon acceptance",
+      "approved": true
+    },
+    {
+      "src": "/media/world-map/art/cove-dec12-square-711bc3ecc3.webp",
+      "thumbnail": "/media/world-map/art/cove-dec12-square-711bc3ecc3-thumb.webp",
+      "width": 1280,
+      "height": 720,
+      "sourceWidth": 1280,
+      "sourceHeight": 720,
+      "sha256": "711bc3ecc31ce2336c690ae2f0611d7dba314d633c03d6d5bda0b14ce06de12a",
+      "kind": "in-game",
+      "caption": "Keepers’ Cove square; 12 Dec internal build",
+      "approved": true
+    },
+    {
+      "src": "/media/world-map/art/combined-dec14-laundry-0a06991c27.webp",
+      "thumbnail": "/media/world-map/art/combined-dec14-laundry-0a06991c27-thumb.webp",
+      "width": 1280,
+      "height": 720,
+      "sourceWidth": 1280,
+      "sourceHeight": 720,
+      "sha256": "0a06991c27ccda925f9494be5b1d65a56184ab5fe8abe2f058fc2866a5de3412",
+      "kind": "in-game",
+      "caption": "Laundry beside a cottage door; internal build",
+      "approved": true
+    }
+  ]
+}

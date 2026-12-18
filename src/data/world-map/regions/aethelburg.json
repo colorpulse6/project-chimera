@@ -1,0 +1,117 @@
+{
+  "id": "aethelburg",
+  "name": "Aethelburg",
+  "continent": "Aethelgard",
+  "status": "partial",
+  "basis": "canon",
+  "act": "Act II",
+  "weather": [
+    "Temperate"
+  ],
+  "blurb": "The walled city that forgets every morning, seen from the Havenwood Gate Overlook. Landmark city built; the memory-reset story is still to come.",
+  "map": {
+    "x": 584,
+    "y": 504
+  },
+  "label": "l",
+  "showFromZoom": 1,
+  "art": [
+    {
+      "src": "/media/world-map/art/AE-A2-morning-tables-b7a0cefb84.webp",
+      "thumbnail": "/media/world-map/art/AE-A2-morning-tables-b7a0cefb84-thumb.webp",
+      "width": 1672,
+      "height": 941,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "sha256": "b7a0cefb841d827ca2d129378a2488b5fe688b3131e00dd5aefea7a7232f94e2",
+      "kind": "concept",
+      "caption": "AE-A2-morning-tables; Nic selected 8 Dec",
+      "approved": true
+    },
+    {
+      "src": "/media/world-map/art/AE-A1-gateway-spire-5a30891f97.webp",
+      "thumbnail": "/media/world-map/art/AE-A1-gateway-spire-5a30891f97-thumb.webp",
+      "width": 1672,
+      "height": 941,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "sha256": "5a30891f97660ecc0d518f8c79c42d8da2b3741322edce826cd7a0226a95c693",
+      "kind": "concept",
+      "caption": "AE-A1-gateway-spire, concept candidate",
+      "approved": true
+    },
+    {
+      "src": "/media/world-map/art/AB-01-08b3c24d56.webp",
+      "thumbnail": "/media/world-map/art/AB-01-08b3c24d56-thumb.webp",
+      "width": 1672,
+      "height": 941,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "sha256": "08b3c24d5621494cfd1787e6a32402519643a61afe40029788c23a1d6f3f63dd",
+      "kind": "concept",
+      "caption": "AB-01, city concept candidate",
+      "approved": true
+    },
+    {
+      "src": "/media/world-map/art/AB-02-180e374fb0.webp",
+      "thumbnail": "/media/world-map/art/AB-02-180e374fb0-thumb.webp",
+      "width": 1672,
+      "height": 941,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "sha256": "180e374fb07b9a36b7e614d6c0a85a43be25bbe4e4b405e52bb136df065e000c",
+      "kind": "concept",
+      "caption": "AB-02, city concept candidate",
+      "approved": true
+    },
+    {
+      "src": "/media/world-map/art/AB-SQUARE-01-1e97ace8df.webp",
+      "thumbnail": "/media/world-map/art/AB-SQUARE-01-1e97ace8df-thumb.webp",
+      "width": 1672,
+      "height": 941,
+      "sourceWidth": 1672,
+      "sourceHeight": 941,
+      "sha256": "1e97ace8df4f2f2e7e8612d42e50b6f86177930b9204023c0e109b12cf242f18",
+      "kind": "concept",
+      "caption": "AB-SQUARE-01, city concept candidate",
+      "approved": true
+    },
+    {
+      "src": "/media/world-map/art/HighresScreenshot00005-3dfc58667c.webp",
+      "thumbnail": "/media/world-map/art/HighresScreenshot00005-3dfc58667c-thumb.webp",
+      "width": 1280,
+      "height": 720,
+      "sourceWidth": 1280,
+      "sourceHeight": 720,
+      "sha256": "3dfc58667c2bc240a2f108519c1f8ae8e3fcc86458156c120d92660ab0dd046c",
+      "kind": "in-game",
+      "caption": "Aethelburg valley approach, full-size hero; 11 Dec editor-game capture",
+      "approved": true
+    },
+    {
+      "src": "/media/world-map/art/HighresScreenshot00004-e7760745a1.webp",
+      "thumbnail": "/media/world-map/art/HighresScreenshot00004-e7760745a1-thumb.webp",
+      "width": 1280,
+      "height": 720,
+      "sourceWidth": 1280,
+      "sourceHeight": 720,
+      "sha256": "e7760745a1174e6b2eaa152c30caed260113bd0444d6842f2e75317b2b3de5e6",
+      "kind": "in-game",
+      "caption": "Morning tables, full-size capture; 11 Dec editor-game capture",
+      "approved": true
+    },
+    {
+      "src": "/media/world-map/art/HighresScreenshot00000-a7ec1ae736.webp",
+      "thumbnail": "/media/world-map/art/HighresScreenshot00000-a7ec1ae736-thumb.webp",
+      "width": 1280,
+      "height": 720,
+      "sourceWidth": 1280,
+      "sourceHeight": 720,
+      "sha256": "a7ec1ae736cb5140bb271d46c97936104e7b09708d593e362c7c1a696bbbd019",
+      "kind": "in-game",
+      "caption": "Veranda arch toward Aethelburg; 14 Dec editor-game capture",
+      "approved": true
+    }
+  ],
+  "mobileLabel": "Aethelburg"
+}
