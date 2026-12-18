@@ -1,6 +1,6 @@
 # World map asset inventory
 
-Local map build, 17 December 2026. Source art is copied, never moved or modified. `approved` means selected for this local preview; it does not grant publication permission or final art/game acceptance.
+Map selection, 17 December 2026; site publication approved by Nic on 18 December ("lets build and deploy"). Source art is copied, never moved or modified. `approved` means selected for this reviewed set, not final art/game/play acceptance or canon adoption. Future art needs separate publication approval.
 
 Roots: `project` = Chimera repo; `site` = site repo; `drive` = staged `Freelance/.coop-shots/world-map-design/drive-art`; `evidence` = external `Chimera/evidence/round6`. Exact source paths, captions and generated checksums are retained in `tools/world-map-assets.json` and the region JSON records.
 

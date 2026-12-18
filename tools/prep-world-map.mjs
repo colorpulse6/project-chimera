@@ -1,4 +1,4 @@
-/** Copy and optimise approved local map selections. Never modifies source art.
+/** Copy and optimise approved map selections. Never modifies source art.
  * Run: node tools/prep-world-map.mjs --evidence-dir '/Volumes/Agent Workspace/Chimera/evidence/site/world-map-v3-20261217'
  */
 import { readFile, writeFile, mkdir, stat, readdir } from "node:fs/promises";
@@ -62,7 +62,7 @@ const world = {
     approvedBy: "Nic, 17 Dec 2026, 19:27 CET",
     sha256: digest(master),
   },
-  visibility: "local-preview",
+  visibility: manifest.visibility,
   regions: [],
   approvalScope: manifest.approval,
 };

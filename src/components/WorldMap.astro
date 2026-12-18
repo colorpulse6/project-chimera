@@ -3,7 +3,7 @@ import {regions,worldMap,statusLabels} from '../data/world-map';
 const base=import.meta.env.BASE_URL;
 const asset=(url:string)=>base+url.replace(/^\//,'');
 const main=regions.filter(r=>!r.parent);
-const data={...worldMap,baseMap:{...worldMap.baseMap,preview:asset(worldMap.baseMap.preview),src:asset(worldMap.baseMap.src)},regions:regions.map(r=>({...r,art:r.art.filter(a=>a.approved).map(a=>({...a,src:asset(a.src),thumbnail:asset(a.thumbnail)}))}))};
+const data={baseMap:{preview:asset(worldMap.baseMap.preview),src:asset(worldMap.baseMap.src),grid:worldMap.baseMap.grid},regions:regions.map(r=>({...r,art:r.art.filter(a=>a.approved).map(a=>({...a,src:asset(a.src),thumbnail:asset(a.thumbnail)}))}))};
 ---
 <div class="world-map" data-world-map data-haunt-stable>
   <script type="application/json" data-map-data set:html={JSON.stringify(data).replace(/</g,'\\u003c')} />

@@ -1,5 +1,6 @@
 {
-  "approval": "Selected for Nic-approved local map build, 17 Dec 2026; not permission to publish or final game/art acceptance",
+  "approval": "Reviewed map selected 17 Dec 2026; Nic approved site publication 18 Dec 2026 (lets build and deploy). Not final game/art/play acceptance or canon adoption; future art requires separate approval.",
+  "visibility": "public",
   "baseMap": {
     "root": "project",
     "source": "fresh-game/concepts/2026-12-17-world-map/candidates/WM-A1-world-base-map-v3.png"
