@@ -1,7 +1,7 @@
 {
-  "posted_through": "2026-12-17T22:42:00+01:00",
-  "roadmap_note": "Internal r15/r16 rest, pickups, barter, patrols and population packaged with clean launches. Public preview remains r12; play, art and performance acceptance open.",
-  "note": "COMMON 17 Dec 19:50 and 22:42 CET checkpoints; pinned r15d/r16a receipts and manifests, matching retained executable hashes and first-attempt clean launch logs. Four inspected editor-game frames. Dark night windows and diagonal lake edge remain open; poor r16 cameras and unbuilt canal-quarter concepts held. No public game release or final acceptance claimed.",
+  "posted_through": "2026-12-18T22:53:00+01:00",
+  "roadmap_note": "Internal r17c viaduct clearing and painted scrub packaged with clean launch; visible rain repair held. Public preview remains r12; play, art and performance acceptance open.",
+  "note": "COMMON 18 Dec 20:33 package checkpoint and 22:53 restored-state addendum. Pinned r17c receipt, manifest and three inspected editor-game frames; retained executable checked against receipt. Rain streaks and splashes fail visual review. Later Cove/Shadow Country visual-review candidates and ongoing Drawn work held; no public game release or final acceptance claimed.",
   "log": [
     {
       "date": "2026-10-24",
@@ -267,6 +267,11 @@
       "date": "2026-12-18",
       "slug": "2026-12-18-a-place-to-rest-a-little-to-carry",
       "covers": "r15/r16 internal rest, supplies, barter, patrols and resident checkpoints; clean launches and fixed editor-game views. Night windows and lake edge visibly unfinished; interactive acceptance, full-route performance and public preview update remain open."
+    },
+    {
+      "date": "2026-12-19",
+      "slug": "2026-12-19-the-road-has-room",
+      "covers": "r17c internal viaduct clearing, painted scrub, HUD and distance mist; clean package launch. Invisible rain and restored later attempts explicit; public preview stays at r12."
     }
   ]
 }

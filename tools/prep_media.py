@@ -1325,6 +1325,38 @@ def rest_and_roads_dec18():
         save(img, name)
 
 
+def viaduct_dec19():
+    """Pinned r17c editor-game views; retained package launched separately."""
+    import hashlib
+    import json
+    run = Path('/Volumes/Agent Workspace/Chimera/evidence/round6/r17-rain-viaduct-20261218/run-r17c')
+    def pinned(path, digest):
+        data = path.read_bytes()
+        assert hashlib.sha256(data).hexdigest() == digest, path.name
+        return data
+    receipt = json.loads(pinned(run / 'RESULT.json', '409c5aec8922d3909c9dd702f5ea437763639d865ab2cb3bf1eb12e59a9fc74b'))
+    assert receipt['status'] == 'R6_RAIN_VIADUCT_R17_PASS'
+    assert receipt['codesign_strict'] == 'PASS' and receipt['original_user_equal'] is True
+    assert all(step['returncode'] == 0 for step in receipt['steps'])
+    assert any(step['step'] == '06-packaged-smoke-try1' for step in receipt['steps'])
+    manifest = json.loads(pinned(run / 'shots-r17/manifest.json', 'de7990a78fa8b261579595e6a6cda2cc09b49fa0dea95813e4eaf3dea0c84d73'))
+    assert manifest['complete'] and len(manifest['shots']) == 6
+    for index, digest, name in [
+        (3, 'b116ee9847618270ffcc058b41a7cf18cfeeb0e0cbafeb781db2e28b9e66f2fa', 'viaduct-dec19-road'),
+        (4, '96f3df8bc171aef3f805e140a9b2fbdcbea0bd5af96d1279bf52ffdcd36aa7f7', 'viaduct-dec19-scrub'),
+        (5, 'd6834d66064410d4503db669602fd8bedafb51a518f192d35e4d6102ce442348', 'viaduct-dec19-mist'),
+    ]:
+        frame = Path(manifest['shots'][index]['file'])
+        pinned(frame, digest)
+        img = Image.open(frame)
+        assert img.size == (1280, 720)
+        save(img, name)
+
+
+if '--viaduct-dec19' in sys.argv:
+    viaduct_dec19()
+    sys.exit(0)
+
 if '--rest-and-roads-dec18' in sys.argv:
     rest_and_roads_dec18()
     sys.exit(0)

@@ -1,3 +1,6 @@
+import viaductDec19Road from '../assets/media/viaduct-dec19-road.jpg';
+import viaductDec19Scrub from '../assets/media/viaduct-dec19-scrub.jpg';
+import viaductDec19Mist from '../assets/media/viaduct-dec19-mist.jpg';
 import restDec18Veranda from '../assets/media/rest-dec18-veranda.jpg';
 import restDec18Merchant from '../assets/media/rest-dec18-merchant.jpg';
 import restDec18Night from '../assets/media/rest-dec18-night.jpg';
@@ -192,6 +195,8 @@ export const places: Place[] = [
     image: r12Camp,
     imageAlt: 'A limestone gatehouse and stairs above a flagstone caravan yard with cargo and a covered wagon.',
     frames: [
+      { src: viaductDec19Road, alt: 'Kai on a clear pale viaduct between curved stone parapets.', caption: '18 December r17c internal editor-game view. Road obstacles removed; packaged launch checked separately. Complete travel and Nic’s playtest remain open; public preview stays at r12.' },
+      { src: viaductDec19Mist, alt: 'Kai on the veranda above a grey, hazy valley.', caption: '18 December r17c internal editor-game view. Rain distance mist is present; drops and splash rings fail visual review. Later repairs remain held.' },
       { src: restDec18Veranda, alt: 'Kai beside the veranda bench, a resident and small supplies on the stone floor.', caption: '17 December r15 internal editor-game view. Rest and pickups packaged; launch passes separately. Ordinary interaction and Nic’s playtest remain open. Public preview stays at r12.' },
       { src: weatherR14cRain, alt: 'Pale rain streaks fall across the veranda toward Aethelburg.', caption: '17 December r14c internal editor-game view. Package and clean launch pass separately. Rain movement, sound and Nic’s acceptance remain open; public preview remains r12.' },
       { src: weatherR14cEntry, alt: 'Kai faces the limestone trail arch with a steep coastal viaduct behind it.', caption: '17 December r14c internal editor-game view. Steep, bare road geometry remains visible; this does not prove a continuous walk or final painting match.' },
@@ -203,6 +208,7 @@ export const places: Place[] = [
     development: {
       status: '17 December r12 Development package adds the two-way Havenwood gate and caravan camp. Built and packaged; not accepted until Nic has played it. Available in Development preview 0.2.0; Demo 0.1.0 remains separately available.',
       notes: [
+        '18 December internal r17c clears sixty-six viaduct obstacles and replaces seventy-one scrub groups across the wider terrain. Packaging and first recorded launch pass; retained executable matches the receipt. Fixed views do not prove a continuous walk. Rain drops and splashes remain invisible; later fixes were restored to r17c after a timeout. Built and packaged; not accepted until Nic has played it. Final art and full-route performance remain open; public preview stays at r12.',
         '17 December internal r15 adds a rest spot and supplies at the caravan camp, with city barter and five more patrols across the wider world. r15 and r16 pass packaging and first-attempt launch checks. These are fixed editor-game views; ordinary rest, collection, barter, saving and the full journey await Nic’s playtest. Public preview 0.2.0 stays at r12.',
         '17 December internal r13 adds a twenty-four-minute day and regional weather. The earlier r14b adds rain geometry, thunder, longer veranda stairs and a coastal viaduct. Its launch passes on retry after a startup crash. Fixed editor-game views leave dim lanterns and rough road geometry visible; continuous walking, companion travel, final art and performance remain open. The later r14c package has a matching executable and clean launch on its first recorded attempt; its new fixed views show rain and the road entry. This clears the package hold, not the remaining play or art checks. Public preview 0.2.0 stays at r12.',
         '17 December r12 adds a two-way gate from western Havenwood Hill Village, a sculpted caravan yard and Harbour travel-menu wiring for Old Reed, Sal and Sel. Clean packaged launch and fixed editor-game visual checks pass. These are editor-game frames, not packaged-app captures; the packaged launch was checked separately. It logs an SM6-to-SM5 fallback, an audio sample-rate warning and shader-preload waits. Both gate directions, every travel destination, companion travel and performance still need ordinary play. The 0.2.0 installer is signed and notarized; the re-signed app has not had a native runtime launch test.',
@@ -586,6 +592,7 @@ export const places: Place[] = [
     image: fLongRoadArrival,
     imageAlt: 'Kai on a road through golden hills, cypress trees and pale houses, with the Arc and lavender ranges beyond.',
     frames: [
+      { src: viaductDec19Scrub, alt: 'Kai beside painted leaf scrub and a pale valley farmhouse.', caption: '18 December r17c internal editor-game view. Painted leaf cards replace angular scrub groups. Package launch passes separately; final painting match and ordinary travel remain open. Public preview stays at r12.' },
       { src: fPar9River, alt: 'Kai beside the river, facing pale arches through reeds and golden grass.', caption: 'Par9 packaged river check. The recorded sequence shows the water bands moving with wind; this is one still frame.' },
       { src: fPar7Road, alt: 'Kai beside pale roadside blocks, with golden grass and olive trees on the hill.', caption: 'Par7 packaged walk, 28 October. Wind is enabled on the Long Road; this still frame does not show its motion.' },
       { src: fB1LongRoad, alt: 'Kai at the Long Road arrival, between low stone walls with cypresses and a red-roofed house ahead.', caption: 'B1 Development package, 27 October. The review jumps Kai here; this does not show a walk from the town.' },
