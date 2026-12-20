@@ -414,6 +414,8 @@ function mount() {
     gallery.id = "wm-gallery";
     gallery.setAttribute("role", "tabpanel");
     gallery.setAttribute("aria-labelledby", "wm-tab-" + tab);
+    if (r.captureNote && game.length)
+      gallery.append(empty(r.captureNote));
     if (r.status === "horizon")
       gallery.append(
         empty("In-game: horizon only, no playable area built yet."),

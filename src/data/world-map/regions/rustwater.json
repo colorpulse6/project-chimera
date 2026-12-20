@@ -52,8 +52,56 @@
       "kind": "concept",
       "caption": "Havenwood-faced engineers and scavengers above a lava channel as a silent System Correction sweep crosses the power rings; locked inhabitants concept",
       "approved": true
+    },
+    {
+      "src": "/media/world-map/art/FM-V01-iron-maelstrom-approach-36beec8378.webp",
+      "thumbnail": "/media/world-map/art/FM-V01-iron-maelstrom-approach-36beec8378-thumb.webp",
+      "width": 1344,
+      "height": 756,
+      "sourceWidth": 1344,
+      "sourceHeight": 756,
+      "sha256": "36beec837884b206bce637aeceaa8208e83aa260925e15e3f6709ec4be756937",
+      "kind": "concept",
+      "caption": "Ferrus Magna, Iron Maelstrom approach; 20 Dec concept study",
+      "approved": true
+    },
+    {
+      "src": "/media/world-map/art/FM-V02-basalt-landing-harbor-1026ffe3e4.webp",
+      "thumbnail": "/media/world-map/art/FM-V02-basalt-landing-harbor-1026ffe3e4-thumb.webp",
+      "width": 1344,
+      "height": 756,
+      "sourceWidth": 1344,
+      "sourceHeight": 756,
+      "sha256": "1026ffe3e4c3488000145d680333152e0b1c8684d97a2bf4074ae7f8052740ae",
+      "kind": "concept",
+      "caption": "Ferrus Magna, Basalt Landing harbor; 20 Dec concept study",
+      "approved": true
+    },
+    {
+      "src": "/media/world-map/art/FM-V03-molten-forge-viaduct-dae9717873.webp",
+      "thumbnail": "/media/world-map/art/FM-V03-molten-forge-viaduct-dae9717873-thumb.webp",
+      "width": 1344,
+      "height": 756,
+      "sourceWidth": 1344,
+      "sourceHeight": 756,
+      "sha256": "dae97178730f2bcec1811265d393b8da460d7166ed73b83e66d59faa75249aab",
+      "kind": "concept",
+      "caption": "Ferrus Magna, Molten Forge viaduct; 20 Dec concept study",
+      "approved": true
+    },
+    {
+      "src": "/media/world-map/art/FM-V04-obsidian-citadel-overlook-3a506f5190.webp",
+      "thumbnail": "/media/world-map/art/FM-V04-obsidian-citadel-overlook-3a506f5190-thumb.webp",
+      "width": 1344,
+      "height": 756,
+      "sourceWidth": 1344,
+      "sourceHeight": 756,
+      "sha256": "3a506f5190913c814ea54673839ad1d8b069805dc2ea0ba2a62879c36d010a43",
+      "kind": "concept",
+      "caption": "Ferrus Magna, Obsidian Citadel overlook; 20 Dec concept study",
+      "approved": true
     }
   ],
-  "note": "Molten Stopped Foundry canon and v2 concept paintings locked by Nic on 18 Dec 2026. Concept art only; this region is not built yet. Pin placement follows the approved Ferrus Magna map.",
+  "note": "Rustwater itself is not built yet. Nic’s 18 Dec Molten Stopped Foundry canon remains the target. Recent Ferrus Magna approach, harbor, viaduct and overlook paintings are continent studies, not proof of a Rustwater rebuild. Internal Ferrus continent game views are available in the Neo-Veridia panel, clearly identified as wider scene prototypes. The Rustwater pin stays on Ferrus Magna.",
   "mobileLabel": "Rustwater"
 }

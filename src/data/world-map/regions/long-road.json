@@ -102,6 +102,30 @@
       "approved": true
     },
     {
+      "src": "/media/world-map/art/HighresScreenshot00014-fc1b08a7ee.webp",
+      "thumbnail": "/media/world-map/art/HighresScreenshot00014-fc1b08a7ee-thumb.webp",
+      "width": 1600,
+      "height": 900,
+      "sourceWidth": 1600,
+      "sourceHeight": 900,
+      "sha256": "fc1b08a7ee02944ba4f620041af8d709f3477d3ce775da23ca8337140f0a1f61",
+      "kind": "in-game",
+      "caption": "Kai at the market’s South Toll Arch Gatehouse; 20 Dec r34 internal editor-game checkpoint, not final art or play acceptance",
+      "approved": true
+    },
+    {
+      "src": "/media/world-map/art/HighresScreenshot00016-26ccce53f1.webp",
+      "thumbnail": "/media/world-map/art/HighresScreenshot00016-26ccce53f1-thumb.webp",
+      "width": 1600,
+      "height": 900,
+      "sourceWidth": 1600,
+      "sourceHeight": 900,
+      "sha256": "26ccce53f18c9e3dbf4e5f501b772ba9fe560444943c0054c0292907cf812fd8",
+      "kind": "in-game",
+      "caption": "Kai at the Mid-Bay Tide Marker Waystation; 20 Dec r34 internal editor-game checkpoint, not final art or play acceptance",
+      "approved": true
+    },
+    {
       "src": "/media/world-map/art/longroad6-river-b8187579eb.webp",
       "thumbnail": "/media/world-map/art/longroad6-river-b8187579eb-thumb.webp",
       "width": 1672,
@@ -149,5 +173,6 @@
       "caption": "Long Road: repair",
       "approved": true
     }
-  ]
+  ],
+  "note": "20 Dec r34 replaces the harbour approach with a flat water-market network and trims the northern high spans while preserving the veranda road. These internal game views show the South Toll Arch Gatehouse and Mid-Bay Tide Marker Waystation. Short checks pass; they do not prove the entire road journey, final painting match or Nic’s play acceptance. Public preview stays at r12."
 }

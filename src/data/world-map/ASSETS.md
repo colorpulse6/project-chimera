@@ -2,22 +2,34 @@
 
 Map selection, 17 December 2026; site publication approved by Nic on 18 December ("lets build and deploy"). Source art is copied, never moved or modified. `approved` means selected for this reviewed set, not final art/game/play acceptance or canon adoption. Future art needs separate publication approval. The White Lamps, Sylvandell, Krystallos, Neo-Veridia, Rustwater and Keepers’ Cove additions on 18 December were approved for publication by Nic on 18 December ("publish it").
 
+The Shadow Country SC-V01–04 refresh was approved for site publication by Nic on 20 December ("psuh deploy etc"); see `approvedShadowUpdate` in the manifest.
+
+Nic approved the reviewed 20 December r29–r35 site refresh for commit, push and deployment ("psuh deploy etc"). `approvedDec20Update` records this scope. It adds 32 fresh concept studies and 20 full-resolution internal editor-game captures (1600 × 900), using original frames behind the supplied r34/r35 boards rather than board crops. Recent studies are not new canon locks. Neo-Veridia’s Garden Citadel study differs from its locked Molten Stopped Foundry canon; the latter remains primary. Ferrus game images are continent prototypes, not proof that Neo-Veridia or Rustwater is built.
+
 Roots: `project` = Chimera repo; `site` = site repo; `drive` = staged `Freelance/.coop-shots/world-map-design/drive-art`; `evidence` = external `Chimera/evidence/round6`. Exact source paths, captions and generated checksums are retained in `tools/world-map-assets.json` and the region JSON records.
 
 Base: `project/fresh-game/concepts/2026-12-17-world-map/candidates/WM-A1-world-base-map-v3.png` (4096 × 3072), SHA-256 `3c40bc4c6864231e11a5964135d9c5bf9b848cbb7821a33f016dad59c9473819`. Web preview 1200 px, zoom image 4096 px.
 
-164 region selections from 153 unique sources. Each source has a 720 px thumbnail and a lightbox copy at up to 2048 px without enlargement. The map and art add about 37.5 MiB. Initial map request is about 198 KB; the 1.6 MB full map loads after zoom passes 1.3×. Gallery art loads when its panel opens.
+219 region selections from 208 unique sources. Each source has a 720 px thumbnail and a lightbox copy at up to 2048 px without enlargement. The map and art files, including retained history, occupy about 54.7 MiB. Initial map request is about 198 KB; the 1.6 MB full map loads after zoom passes 1.3×. Gallery art loads when its panel opens.
 
 ## Havenwood (`havenwood`)
 
-6 concept / 14 in-game. built; canon.
+10 concept / 18 in-game. built; canon.
 
+- **concept**: `project/fresh-game/art/havenwood-deep-v1/HW-V01-artisan-lane-workshops.png` — Artisan Lane and workshops; 20 Dec concept study
+- **concept**: `project/fresh-game/art/havenwood-deep-v1/HW-V02-meadow-shrine-overlook.png` — Meadow Shrine Overlook; 20 Dec concept study
+- **concept**: `project/fresh-game/art/havenwood-deep-v1/HW-V03-village-bakery-hearth-interior.png` — Village bakery and hearth interior; 20 Dec concept study
+- **concept**: `project/fresh-game/art/havenwood-deep-v1/HW-V04-golden-hour-mill-stream-bridge.png` — Mill stream bridge at golden hour; 20 Dec concept study
 - **concept**: `project/canon/havenwood-town/art/havenwood-town-v3.png` — Havenwood, v3 painting
 - **concept**: `site/src/assets/media/painting-courtyard-concept.jpg` — The Havenwood courtyard, concept painting
 - **concept**: `project/fresh-game/concepts/2026-12-17-havenwood-canal-quarter/01-canal-market-establishing.png` — Canal market, establishing candidate
 - **concept**: `project/fresh-game/concepts/2026-12-17-havenwood-canal-quarter/02-bridge-street-market-eyelevel.png` — Bridge street market, candidate
 - **concept**: `project/fresh-game/concepts/2026-12-17-havenwood-canal-quarter/03-canal-toll-gate-lock.png` — Canal toll gate and lock, candidate
 - **concept**: `project/docs/concepts/2026-09-06-havenwood-3d-direction.png` — Havenwood, earlier 3D direction
+- **in-game**: `evidence/r35-ab10-hw03-kc01-20261220/warm-verify-user/Saved/Screenshots/MacEditor/HighresScreenshot00006.png` — Havenwood Pack 3, Artisan Lane; 20 Dec r35 internal editor-game checkpoint, not final art or play acceptance
+- **in-game**: `evidence/r35-ab10-hw03-kc01-20261220/warm-verify-user/Saved/Screenshots/MacEditor/HighresScreenshot00009.png` — Havenwood Pack 3, Meadow Shrine Overlook; 20 Dec r35 internal editor-game checkpoint, not final art or play acceptance
+- **in-game**: `evidence/r34-harbour-water-market-20261220/warm-verify-user/Saved/Screenshots/MacEditor/HighresScreenshot00001.png` — Flat Harbour Water Market, canal islands and bridges; 20 Dec r34 internal editor-game checkpoint, not final art or play acceptance
+- **in-game**: `evidence/r34-harbour-water-market-20261220/warm-verify-user/Saved/Screenshots/MacEditor/HighresScreenshot00002.png` — Trimmed North High Spans above the harbour market; 20 Dec r34 internal editor-game checkpoint, not final art or play acceptance
 - **in-game**: `site/src/assets/media/courtyard-kai-cape.jpg` — Courtyard with Kai, the Shopkeeper and Child
 - **in-game**: `site/src/assets/media/harbour-kai.jpg` — Kai on the harbour quay
 - **in-game**: `evidence/r13-weather-daynight-20261217/run-r13b/daynight-user/Saved/Screenshots/MacEditor/HighresScreenshot00000.png` — Trail arch at rose-gold dawn, 05:55; 17 Dec r13 (editor-game capture)
@@ -63,7 +75,7 @@ Base: `project/fresh-game/concepts/2026-12-17-world-map/candidates/WM-A1-world-b
 
 ## Keepers’ Cove (`cove`)
 
-7 concept / 2 in-game. built; canon. **V3 additions and revised copy approved for publication by Nic, 18 December 2026.** In-game captures are older internal checkpoints and do not show the v3 design rebuilt or accepted. WS-A1/A2/A3 are distinct 8 December studies, retained after v3 as earlier history; no 18 December WS-/WS2- v1/v2 art is included.
+11 concept / 4 in-game. built; canon.
 
 - **concept**: `project/fresh-game/concepts/2026-12-18-waiting-settlement-v3/candidates/WS3-V01-distance.png` — Keepers’ Cove v3, listening towers and stringed ring across the causeway; locked concept hero
 - **concept**: `project/fresh-game/concepts/2026-12-18-waiting-settlement-v3/candidates/WS3-V02-square-from-gate.png` — Keepers’ Cove v3, linen headwear, steaming table and child/adult waiting chairs; locked square concept
@@ -72,12 +84,18 @@ Base: `project/fresh-game/concepts/2026-12-17-world-map/candidates/WM-A1-world-b
 - **concept**: `project/fresh-game/concepts/2026-12-08-round-6-art/waiting-settlement/WS-A1-causeway.png` — Earlier history: WS-A1-causeway; 8 Dec 2026 causeway study, predating the locked v3 design
 - **concept**: `project/fresh-game/concepts/2026-12-08-round-6-art/waiting-settlement/WS-A2-causeway.png` — Earlier history: WS-A2-causeway; 8 Dec 2026 causeway study, predating the locked v3 design
 - **concept**: `project/fresh-game/concepts/2026-12-08-round-6-art/waiting-settlement/WS-A3-causeway-wide.png` — Earlier history: WS-A3-causeway-wide; 8 Dec 2026 causeway study, predating the locked v3 design
+- **concept**: `project/fresh-game/art/keepers-cove-deep-v1/KC-V01-smugglers-tide-caves-mouth.png` — Smugglers’ Tide Caves, sea-arch approach; 20 Dec concept study
+- **concept**: `project/fresh-game/art/keepers-cove-deep-v1/KC-V02-smugglers-tide-cave-grotto.png` — Smugglers’ Tide Cave grotto interior; 20 Dec concept study
+- **concept**: `project/fresh-game/art/keepers-cove-deep-v1/KC-V03-lantern-pier-dusk-golden-hour.png` — Lantern Pier at dusk; 20 Dec concept study
+- **concept**: `project/fresh-game/art/keepers-cove-deep-v1/KC-V04-sea-cliff-signal-watchtower.png` — Sea-cliff signal watchtower; 20 Dec concept study
+- **in-game**: `evidence/r35-ab10-hw03-kc01-20261220/warm-verify-user/Saved/Screenshots/MacEditor/HighresScreenshot00012.png` — Keepers’ Cove, pier and limestone cliffs; 20 Dec r35 internal editor-game checkpoint, not final art or play acceptance
+- **in-game**: `evidence/r35-ab10-hw03-kc01-20261220/warm-verify-user/Saved/Screenshots/MacEditor/HighresScreenshot00017.png` — Kai on the Cove cliff path to the signal beacon; 20 Dec r35 internal editor-game checkpoint, not final art or play acceptance
 - **in-game**: `site/src/assets/media/cove-dec12-square.jpg` — Keepers’ Cove square; 12 Dec internal build
 - **in-game**: `site/src/assets/media/combined-dec14-laundry.jpg` — Laundry beside a cottage door; internal build
 
 ## The Long Road (`long-road`)
 
-7 concept / 4 in-game. built; canon.
+7 concept / 6 in-game. built; canon.
 
 - **concept**: `project/canon/long-road/art/long-road-v3.png` — long road v3, concept painting
 - **concept**: `project/canon/long-road/art/01-the-long-road.png` — 01 the long road, concept painting
@@ -86,6 +104,8 @@ Base: `project/fresh-game/concepts/2026-12-17-world-map/candidates/WM-A1-world-b
 - **concept**: `project/canon/long-road/art/03-beneath-the-ring.png` — 03 beneath the ring, concept painting
 - **concept**: `project/canon/long-road/art/04-the-roadside-repair-v1.png` — 04 the roadside repair v1, concept painting
 - **concept**: `project/canon/long-road/art/04-the-roadside-repair-v2.png` — 04 the roadside repair v2, concept painting
+- **in-game**: `evidence/r34-harbour-water-market-20261220/warm-verify-user/Saved/Screenshots/MacEditor/HighresScreenshot00014.png` — Kai at the market’s South Toll Arch Gatehouse; 20 Dec r34 internal editor-game checkpoint, not final art or play acceptance
+- **in-game**: `evidence/r34-harbour-water-market-20261220/warm-verify-user/Saved/Screenshots/MacEditor/HighresScreenshot00016.png` — Kai at the Mid-Bay Tide Marker Waystation; 20 Dec r34 internal editor-game checkpoint, not final art or play acceptance
 - **in-game**: `site/src/assets/media/longroad6-river.jpg` — Long Road: river
 - **in-game**: `site/src/assets/media/longroad6-arrival.jpg` — Long Road: arrival
 - **in-game**: `site/src/assets/media/longroad6-hollow.jpg` — Long Road: hollow
@@ -93,7 +113,7 @@ Base: `project/fresh-game/concepts/2026-12-17-world-map/candidates/WM-A1-world-b
 
 ## The High Pass (`high-pass`)
 
-6 concept / 4 in-game. built; canon.
+6 concept / 5 in-game. built; canon.
 
 - **concept**: `project/canon/high-pass/art/high-pass-v3.png` — high pass v3, concept painting
 - **concept**: `project/canon/high-pass/art/02-the-high-pass.png` — 02 the high pass, concept painting
@@ -101,6 +121,7 @@ Base: `project/fresh-game/concepts/2026-12-17-world-map/candidates/WM-A1-world-b
 - **concept**: `project/canon/high-pass/art/route/route-02-ridge-road.jpg` — route 02 ridge road, route painting
 - **concept**: `project/canon/high-pass/art/route/route-03-lakeshore.jpg` — route 03 lakeshore, route painting
 - **concept**: `project/canon/high-pass/art/route/route-04-final-climb.jpg` — route 04 final climb, route painting
+- **in-game**: `evidence/r29-impostors-continental-20261220/warm-verify-user/Saved/Screenshots/MacEditor/HighresScreenshot00000.png` — High Pass, Gateway Massif arch overlook; 20 Dec r29 internal editor-game checkpoint, not final art or play acceptance
 - **in-game**: `site/src/assets/media/par14-highpass-lake.jpg` — Kai and Rex beside the High Pass lake and arch
 - **in-game**: `site/src/assets/media/olive-nov22-clear-lake.jpg` — Clear lake view; 22 Nov
 - **in-game**: `site/src/assets/media/r12-dec17-climb.jpg` — Grounded mountain climb; 17 Dec r12
@@ -155,33 +176,47 @@ Base: `project/fresh-game/concepts/2026-12-17-world-map/candidates/WM-A1-world-b
 
 ## Aethelburg (`aethelburg`)
 
-5 concept / 3 in-game. partial; canon.
+9 concept / 5 in-game. partial; canon.
 
+- **concept**: `project/fresh-game/art/aethelburg-harbor-v1/AB-V09-harborfront-shipyards.png` — Harborfront Shipyards; 20 Dec concept study
+- **concept**: `project/fresh-game/art/aethelburg-harbor-v1/AB-V10-sea-wall-promenade-arches.png` — Sea Wall Promenade and arches; 20 Dec concept study
+- **concept**: `project/fresh-game/art/aethelburg-harbor-v1/AB-V11-customs-archway-fishmarket.png` — Customs archway and fishmarket; 20 Dec concept study
+- **concept**: `project/fresh-game/art/aethelburg-harbor-v1/AB-V12-harbor-breakwater-lighthouse.png` — Harbor breakwater and lighthouse; 20 Dec concept study
 - **concept**: `project/fresh-game/concepts/2026-12-08-round-6-art/aethelburg/AE-A2-morning-tables.png` — AE-A2-morning-tables; Nic selected 8 Dec
 - **concept**: `project/fresh-game/concepts/2026-12-08-round-6-art/aethelburg/AE-A1-gateway-spire.png` — AE-A1-gateway-spire, concept candidate
 - **concept**: `project/fresh-game/concepts/2026-12-11-round-6-art/cities/AB-01.png` — AB-01, city concept candidate
 - **concept**: `project/fresh-game/concepts/2026-12-11-round-6-art/cities/AB-02.png` — AB-02, city concept candidate
 - **concept**: `project/fresh-game/concepts/2026-12-11-round-6-art/cities/AB-SQUARE-01.png` — AB-SQUARE-01, city concept candidate
+- **in-game**: `evidence/r35-ab10-hw03-kc01-20261220/warm-verify-user/Saved/Screenshots/MacEditor/HighresScreenshot00000.png` — Aethelburg Harborfront Shipyards; 20 Dec r35 internal editor-game checkpoint, not final art or play acceptance
+- **in-game**: `evidence/r35-ab10-hw03-kc01-20261220/warm-verify-user/Saved/Screenshots/MacEditor/HighresScreenshot00005.png` — Kai on the Sea Wall Promenade; 20 Dec r35 internal editor-game checkpoint, not final art or play acceptance
 - **in-game**: `evidence/kesler-pi-20261211/run-r2/shots-user/Saved/Screenshots/MacEditor/HighresScreenshot00005.png` — Aethelburg valley approach, full-size hero; 11 Dec editor-game capture
 - **in-game**: `evidence/kesler-pi-20261211/run-r2/shots-user/Saved/Screenshots/MacEditor/HighresScreenshot00004.png` — Morning tables, full-size capture; 11 Dec editor-game capture
 - **in-game**: `evidence/r11-polish-20261214/run-final-r11/world-user/Saved/Screenshots/MacEditor/HighresScreenshot00000.png` — Veranda arch toward Aethelburg; 14 Dec editor-game capture
 
 ## Osnis (`osnis`)
 
-3 concept / 0 in-game. unbuilt; proposal.
+3 concept / 2 in-game. partial; proposal.
 
 - **concept**: `project/fresh-game/concepts/2026-12-17-osnis/candidates/OS-V01-far-distance.png` — OS V01 far distance, proposal
 - **concept**: `project/fresh-game/concepts/2026-12-17-osnis/candidates/OS-V02-approach.png` — OS V02 approach, proposal
 - **concept**: `project/fresh-game/concepts/2026-12-17-osnis/candidates/OS-V03-breathing-mountain.png` — OS V03 breathing mountain, proposal
+- **in-game**: `evidence/r29-impostors-continental-20261220/warm-verify-user/Saved/Screenshots/MacEditor/HighresScreenshot00010.png` — Osnis, buried-dish observatory; 20 Dec r29 internal editor-game checkpoint, not final art or play acceptance
+- **in-game**: `evidence/r29-impostors-continental-20261220/warm-verify-user/Saved/Screenshots/MacEditor/HighresScreenshot00011.png` — Osnis, bathhouse interior; 20 Dec r29 internal editor-game checkpoint, not final art or play acceptance
 
 ## North-east continent (name TBD) (`white-lamps`)
 
-4 concept / 0 in-game. unbuilt; canon concept. **Publication approved by Nic, 18 December 2026.**
+8 concept / 2 in-game. partial; canon.
 
 - **concept**: `project/fresh-game/concepts/2026-12-18-white-lamps-celestial/candidates/WLC-V01-distance.png` — North-east gateway continent, distance over still water; concept, name TBD
 - **concept**: `project/fresh-game/concepts/2026-12-18-white-lamps-celestial/candidates/WLC-V02-white-hall.png` — White hall with Kai and the White Lamps; concept
 - **concept**: `project/fresh-game/concepts/2026-12-18-white-lamps-celestial/candidates/WLC-V03-white-lamps-residents.png` — The White Lamps, tall celestial inhabitants; concept
 - **concept**: `project/fresh-game/concepts/2026-12-18-white-lamps-celestial/candidates/WLC-V04-gateway-chamber.png` — Gateway chamber above the low floor mist; concept
+- **concept**: `project/fresh-game/art/white-lamps-v1/WL-V01-alabaster-sea-approach.png` — Alabaster sea-cliff approach; 20 Dec concept study
+- **concept**: `project/fresh-game/art/white-lamps-v1/WL-V02-stillwater-sanctuary-terrace.png` — Stillwater Sanctuary terrace; 20 Dec concept study
+- **concept**: `project/fresh-game/art/white-lamps-v1/WL-V03-quiet-promenade.png` — Quiet Promenade; 20 Dec concept study
+- **concept**: `project/fresh-game/art/white-lamps-v1/WL-V04-high-lantern-bell-tower-overlook.png` — High Lantern bell-tower overlook; 20 Dec concept study
+- **in-game**: `evidence/r32-f8-cleanup-ab07-ab08-wl01-20261220/warm-verify-user/Saved/Screenshots/MacEditor/HighresScreenshot00012.png` — White Lamps, Stillwater Sanctuary; 20 Dec r32 internal editor-game checkpoint, not final art or play acceptance
+- **in-game**: `evidence/r32-f8-cleanup-ab07-ab08-wl01-20261220/warm-verify-user/Saved/Screenshots/MacEditor/HighresScreenshot00016.png` — White Lamps, High Lantern bell tower; 20 Dec r32 internal editor-game checkpoint, not final art or play acceptance
 
 ## The Hanging Sea (`hanging-sea`)
 
@@ -201,10 +236,13 @@ Base: `project/fresh-game/concepts/2026-12-17-world-map/candidates/WM-A1-world-b
 
 ## Shadow Country (`shadow`)
 
-2 concept / 2 in-game. partial; canon.
+5 concept / 2 in-game. partial; canon.
 
-- **concept**: `project/canon/shadow-country/art/shadow-country-v3.png` — shadow country v3 (older sunny painting; twilight repaint pending)
-- **concept**: `project/canon/shadow-country/art/03-the-shadow-country.png` — 03 the shadow country (older sunny painting; twilight repaint pending)
+- **concept**: `project/fresh-game/concepts/2026-12-18-shadow-country/candidates/SC-V01-distance.png` — Shadow Country, silver-daylight braided waterways, detached shadows and the ownerless wall shadow beneath the Colossus tears; locked concept hero
+- **concept**: `project/fresh-game/concepts/2026-12-18-shadow-country/candidates/SC-V02-sluice-of-shadows.png` — The Shadow Sluice, pooled shadows beside bright teal water, willow drying racks and a ferry towing a loose shadow; locked concept
+- **concept**: `project/fresh-game/concepts/2026-12-18-shadow-country/candidates/SC-V03-aqueduct-hall-of-forgotten.png` — Ruined aqueduct arcade, caged shadows, mismatched arch shadows, pale data dust and white plaster casts; locked concept
+- **concept**: `project/fresh-game/concepts/2026-12-18-shadow-country/candidates/SC-V04-inhabitants.png` — Shade-Keepers in linen and wooden stilt-shoes under veiled reed parasols, carrying willow hoops of borrowed shadows; locked inhabitant study
+- **concept**: `project/canon/shadow-country/art/shadow-country-v3.png` — Earlier locked vista: Shadow Country v3; its warmer palette is superseded by the locked cooler silver-daylight SC-V01–04 pass
 - **in-game**: `site/src/assets/media/sc-w4-wide-water.jpg` — Shadow Country, wide water channels
 - **in-game**: `site/src/assets/media/sc-w4-ferry-across.jpg` — Kai on the far bank after the ferry
 
@@ -227,23 +265,37 @@ Base: `project/fresh-game/concepts/2026-12-17-world-map/candidates/WM-A1-world-b
 
 ## Rustwater Fishery (`rustwater`)
 
-3 concept / 0 in-game. unbuilt; canon concept. **Publication approved by Nic, 18 December 2026.**
+7 concept / 0 in-game. unbuilt; canon.
 
 - **concept**: `project/fresh-game/concepts/2026-12-18-ferrus-magna-v2/candidates/FM2-V03-rustwater-cliffs.png` — Rustwater Fishery, steaming basalt cliffs and glowing pale-cyan Spark Crabs; locked concept painting
 - **concept**: `project/fresh-game/concepts/2026-12-18-ferrus-magna-v2/candidates/FM2-V01-distance.png` — Ferrus Magna, two lava-veined basalt islands across the Iron Maelstrom beneath silent bone-grey power rings; locked continent concept
 - **concept**: `project/fresh-game/concepts/2026-12-18-ferrus-magna-v2/candidates/FM2-V04-citizens-and-sweep.png` — Havenwood-faced engineers and scavengers above a lava channel as a silent System Correction sweep crosses the power rings; locked inhabitants concept
+- **concept**: `project/fresh-game/art/ferrus-magna-v1/FM-V01-iron-maelstrom-approach.png` — Ferrus Magna, Iron Maelstrom approach; 20 Dec concept study
+- **concept**: `project/fresh-game/art/ferrus-magna-v1/FM-V02-basalt-landing-harbor.png` — Ferrus Magna, Basalt Landing harbor; 20 Dec concept study
+- **concept**: `project/fresh-game/art/ferrus-magna-v1/FM-V03-molten-forge-viaduct.png` — Ferrus Magna, Molten Forge viaduct; 20 Dec concept study
+- **concept**: `project/fresh-game/art/ferrus-magna-v1/FM-V04-obsidian-citadel-overlook.png` — Ferrus Magna, Obsidian Citadel overlook; 20 Dec concept study
 
 ## Neo-Veridia (`neo-veridia`)
 
-3 concept / 0 in-game. unbuilt; canon concept. **Publication approved by Nic, 18 December 2026.**
+11 concept / 2 in-game. unbuilt; canon.
 
 - **concept**: `project/fresh-game/concepts/2026-12-18-ferrus-magna-v2/candidates/FM2-V02-neo-veridia-hollow.png` — Neo-Veridia, Kai overlooking the molten stopped reactor hollow; locked concept painting
 - **concept**: `project/fresh-game/concepts/2026-12-18-ferrus-magna-v2/candidates/FM2-V01-distance.png` — Ferrus Magna, two lava-veined basalt islands across the Iron Maelstrom beneath silent bone-grey power rings; locked continent concept
 - **concept**: `project/fresh-game/concepts/2026-12-18-ferrus-magna-v2/candidates/FM2-V04-citizens-and-sweep.png` — Havenwood-faced engineers and scavengers above a lava channel as a silent System Correction sweep crosses the power rings; locked inhabitants concept
+- **concept**: `project/fresh-game/art/neo-veridia-v1/NV-V01-garden-citadel-approach.png` — Garden Citadel approach; 20 Dec concept study
+- **concept**: `project/fresh-game/art/neo-veridia-v1/NV-V02-glass-skywalk-concourse.png` — Glass Skywalk concourse; 20 Dec concept study
+- **concept**: `project/fresh-game/art/neo-veridia-v1/NV-V03-conservatory-forum-interior.png` — Conservatory Forum interior; 20 Dec concept study
+- **concept**: `project/fresh-game/art/neo-veridia-v1/NV-V04-veridian-overlook-promenade.png` — Veridian Overlook promenade; 20 Dec concept study
+- **concept**: `project/fresh-game/art/ferrus-magna-deep-v1/FM-V05-foundry-terraces-and-slag-channels.png` — Ferrus Magna, foundry terraces and slag channels; 20 Dec continent study
+- **concept**: `project/fresh-game/art/ferrus-magna-deep-v1/FM-V06-steam-lift-market-and-gantries.png` — Ferrus Magna, steam-lift market and gantries; 20 Dec continent study
+- **concept**: `project/fresh-game/art/ferrus-magna-deep-v1/FM-V07-guild-smithy-interior-and-cooling-cisterns.png` — Ferrus Magna, guild smithy and cooling cisterns; 20 Dec continent study
+- **concept**: `project/fresh-game/art/ferrus-magna-deep-v1/FM-V08-obsidian-promontory-dusk-overlook.png` — Ferrus Magna, obsidian promontory at dusk; 20 Dec continent study
+- **in-game**: `evidence/r33-ab09-sy02-fm02-20261220/warm-verify-user/Saved/Screenshots/MacEditor/HighresScreenshot00012.png` — Ferrus Magna continent prototype, steam-lift market; 20 Dec r33 internal editor-game checkpoint, not final art or play acceptance
+- **in-game**: `evidence/r33-ab09-sy02-fm02-20261220/warm-verify-user/Saved/Screenshots/MacEditor/HighresScreenshot00015.png` — Ferrus Magna continent prototype, upper forge courtyard; 20 Dec r33 internal editor-game checkpoint, not final art or play acceptance
 
 ## Sylvandell (`sylvandell`)
 
-6 concept / 0 in-game. unbuilt; canon concept. **Publication approved by Nic, 18 December 2026.**
+10 concept / 3 in-game. partial; canon.
 
 - **concept**: `project/fresh-game/concepts/2026-12-18-sylvandell-krystallos-v2/candidates/SY2-V01-distance.png` — Sylvandell, overrun biosphere seen from the sea; environment concept
 - **concept**: `project/fresh-game/concepts/2026-12-18-sylvandell-krystallos-v2/candidates/SY2-V02-overgrown-corridor.png` — Overgrown conservatory corridor and robot gardener; environment concept
@@ -251,6 +303,13 @@ Base: `project/fresh-game/concepts/2026-12-17-world-map/candidates/WM-A1-world-b
 - **concept**: `project/fresh-game/concepts/2026-12-18-sylvandell-critter-a-havenwood/candidates/CRITA-03-hut-vignette.png` — Moss-Hump citizens around their reed huts, with a robot gardener; locked inhabitants design
 - **concept**: `project/fresh-game/concepts/2026-12-18-sylvandell-critter-a-havenwood/candidates/CRITA-01-lineup-variations.png` — Moss-Hump citizen variations with Kai for scale; locked inhabitants design
 - **concept**: `project/fresh-game/concepts/2026-12-18-sylvandell-critter-a-havenwood/candidates/CRITA-02-faces-closeup.png` — Moss-Hump citizens, matte-cream Havenwood face studies; locked inhabitants design
+- **concept**: `project/fresh-game/art/sylvandell-deep-v1/SY-V01-canopy-river-port.png` — Canopy River Port; 20 Dec concept study
+- **concept**: `project/fresh-game/art/sylvandell-deep-v1/SY-V02-treehouse-sanctuary-interior.png` — Treehouse Sanctuary interior; 20 Dec concept study
+- **concept**: `project/fresh-game/art/sylvandell-deep-v1/SY-V03-high-canopy-suspension-bridges.png` — High-canopy suspension bridges; 20 Dec concept study
+- **concept**: `project/fresh-game/art/sylvandell-deep-v1/SY-V04-mossy-glade-observatory-shrine.png` — Mossy Glade observatory shrine; 20 Dec concept study
+- **in-game**: `evidence/r33-ab09-sy02-fm02-20261220/warm-verify-user/Saved/Screenshots/MacEditor/HighresScreenshot00006.png` — Sylvandell, Mossy Glade shrine; 20 Dec r33 internal editor-game checkpoint, not final art or play acceptance
+- **in-game**: `evidence/r33-ab09-sy02-fm02-20261220/warm-verify-user/Saved/Screenshots/MacEditor/HighresScreenshot00009.png` — Sylvandell, canopy bridges and sanctuaries; 20 Dec r33 internal editor-game checkpoint, not final art or play acceptance
+- **in-game**: `evidence/r30-sylvandell-ab05-20261220/warm-verify-user/Saved/Screenshots/MacEditor/HighresScreenshot00008.png` — Sylvandell, Canopy Port river dock; 20 Dec r30 internal editor-game checkpoint, not final art or play acceptance
 
 ## Whisperwind Hermitage (`whisperwind`)
 
@@ -260,7 +319,7 @@ Base: `project/fresh-game/concepts/2026-12-17-world-map/candidates/WM-A1-world-b
 
 ## Krystallos (`krystallos`)
 
-6 concept / 0 in-game. unbuilt; canon concept. **Publication approved by Nic, 18 December 2026.**
+6 concept / 0 in-game. unbuilt; canon.
 
 - **concept**: `project/fresh-game/concepts/2026-12-18-sylvandell-krystallos-v2/candidates/SY2-V01-distance.png` — Sylvandell, overrun biosphere seen from the sea; environment concept
 - **concept**: `project/fresh-game/concepts/2026-12-18-sylvandell-krystallos-v2/candidates/SY2-V02-overgrown-corridor.png` — Overgrown conservatory corridor and robot gardener; environment concept
@@ -326,4 +385,4 @@ Base: `project/fresh-game/concepts/2026-12-17-world-map/candidates/WM-A1-world-b
 
 The old inked `four-regions-sylvandell-krystallos-34e774932d.webp` and its thumbnail remain in `public/media/world-map/art/` as history. They are no longer listed by the Sylvandell or Krystallos panels. The superseded snowy WL set, first SY set, and pre-study `SY2-V04-critters-and-robots.png` are excluded. Whisperwind and the v3 base-map files are unchanged.
 
-Ferrus Magna history: the `rex-ferrus-magna-v1/v2`, `four-regions-ferrus-magna-neo-veridia`, and `rustwater-fishery` WebP files and thumbnails remain in the repo, but are no longer listed in these two panels. The superseded 18 December `FM-V01`–`FM-V04` set is excluded. Both pins remain on Ferrus Magna in Act III; the base painting is unchanged.
+Ferrus Magna history: the `rex-ferrus-magna-v1/v2`, `four-regions-ferrus-magna-neo-veridia`, and `rustwater-fishery` WebP files and thumbnails remain in the repo, but are no longer listed in these two panels. The superseded `fresh-game/concepts/2026-12-18-ferrus-magna/` set is excluded. The distinct 20 December `fresh-game/art/ferrus-magna-v1/` studies are listed above. Both pins remain on Ferrus Magna in Act III; the base painting is unchanged.

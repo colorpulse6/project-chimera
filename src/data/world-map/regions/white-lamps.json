@@ -2,7 +2,7 @@
   "id": "white-lamps",
   "name": "North-east continent (name TBD)",
   "continent": "North-east continent (name TBD)",
-  "status": "unbuilt",
+  "status": "partial",
   "basis": "canon",
   "act": "Act III/IV",
   "weather": [
@@ -63,7 +63,80 @@
       "kind": "concept",
       "caption": "Gateway chamber above the low floor mist; concept",
       "approved": true
+    },
+    {
+      "src": "/media/world-map/art/WL-V01-alabaster-sea-approach-eeb6073889.webp",
+      "thumbnail": "/media/world-map/art/WL-V01-alabaster-sea-approach-eeb6073889-thumb.webp",
+      "width": 1344,
+      "height": 756,
+      "sourceWidth": 1344,
+      "sourceHeight": 756,
+      "sha256": "eeb6073889d3061422c255193dd6773239d723c2aff22bc2dea4f6139b09390f",
+      "kind": "concept",
+      "caption": "Alabaster sea-cliff approach; 20 Dec concept study",
+      "approved": true
+    },
+    {
+      "src": "/media/world-map/art/WL-V02-stillwater-sanctuary-terrace-deef4daaa0.webp",
+      "thumbnail": "/media/world-map/art/WL-V02-stillwater-sanctuary-terrace-deef4daaa0-thumb.webp",
+      "width": 1344,
+      "height": 756,
+      "sourceWidth": 1344,
+      "sourceHeight": 756,
+      "sha256": "deef4daaa08d11e24d9fef4dc95e9526c614c4ca09d1cbb9be95f0c385091101",
+      "kind": "concept",
+      "caption": "Stillwater Sanctuary terrace; 20 Dec concept study",
+      "approved": true
+    },
+    {
+      "src": "/media/world-map/art/WL-V03-quiet-promenade-68f6ac6bcf.webp",
+      "thumbnail": "/media/world-map/art/WL-V03-quiet-promenade-68f6ac6bcf-thumb.webp",
+      "width": 1344,
+      "height": 756,
+      "sourceWidth": 1344,
+      "sourceHeight": 756,
+      "sha256": "68f6ac6bcf79e5809f481f9b14a651c78469906f998baf414b29a658b1630518",
+      "kind": "concept",
+      "caption": "Quiet Promenade; 20 Dec concept study",
+      "approved": true
+    },
+    {
+      "src": "/media/world-map/art/WL-V04-high-lantern-bell-tower-overlook-19e29a12a4.webp",
+      "thumbnail": "/media/world-map/art/WL-V04-high-lantern-bell-tower-overlook-19e29a12a4-thumb.webp",
+      "width": 1344,
+      "height": 756,
+      "sourceWidth": 1344,
+      "sourceHeight": 756,
+      "sha256": "19e29a12a4dab26f4e508cdb0e77b71a98ed8483737c28b3de135aa6f61012be",
+      "kind": "concept",
+      "caption": "High Lantern bell-tower overlook; 20 Dec concept study",
+      "approved": true
+    },
+    {
+      "src": "/media/world-map/art/HighresScreenshot00012-c9072a2fad.webp",
+      "thumbnail": "/media/world-map/art/HighresScreenshot00012-c9072a2fad-thumb.webp",
+      "width": 1600,
+      "height": 900,
+      "sourceWidth": 1600,
+      "sourceHeight": 900,
+      "sha256": "c9072a2fad896d31a1d3f3e4b0d23403ef500a35bd5d4c76c9e5dbe1128dcedd",
+      "kind": "in-game",
+      "caption": "White Lamps, Stillwater Sanctuary; 20 Dec r32 internal editor-game checkpoint, not final art or play acceptance",
+      "approved": true
+    },
+    {
+      "src": "/media/world-map/art/HighresScreenshot00016-06aef31a54.webp",
+      "thumbnail": "/media/world-map/art/HighresScreenshot00016-06aef31a54-thumb.webp",
+      "width": 1600,
+      "height": 900,
+      "sourceWidth": 1600,
+      "sourceHeight": 900,
+      "sha256": "06aef31a5426f827a65f465d4b37b131d55070e8c562169cc6f5e447c3461438",
+      "kind": "in-game",
+      "caption": "White Lamps, High Lantern bell tower; 20 Dec r32 internal editor-game checkpoint, not final art or play acceptance",
+      "approved": true
     }
   ],
-  "note": "Canon concept locked, 18 December 2026. Concept art; no in-game area built yet. The v3 map still paints this island as golden mountains; a repaint is undecided. The continent’s name and its relation to the Archive Forest sightline remain open."
+  "note": "The 18 Dec clean-room sanctuary canon remains the target. Internal r32 now shows Stillwater Sanctuary and a bell-tower scene, with short movement checks. The 20 Dec coastal sanctuary paintings are recent concept studies. The continent’s name and Archive Forest sightline remain open. The golden-mountain base painting is unchanged. Not final art or Nic’s play acceptance.",
+  "captureNote": "Internal r32 sanctuary scenes now have game views. Recent coastal paintings are concept studies; they do not establish the locked celestial inhabitants or final painting match. The continent remains unnamed."
 }

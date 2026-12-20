@@ -52,7 +52,128 @@
       "kind": "concept",
       "caption": "Havenwood-faced engineers and scavengers above a lava channel as a silent System Correction sweep crosses the power rings; locked inhabitants concept",
       "approved": true
+    },
+    {
+      "src": "/media/world-map/art/NV-V01-garden-citadel-approach-6d2a1d86d8.webp",
+      "thumbnail": "/media/world-map/art/NV-V01-garden-citadel-approach-6d2a1d86d8-thumb.webp",
+      "width": 1344,
+      "height": 756,
+      "sourceWidth": 1344,
+      "sourceHeight": 756,
+      "sha256": "6d2a1d86d8fb6a76692352caa45b638b6c309e642e16f6fb339e8167e104eec3",
+      "kind": "concept",
+      "caption": "Garden Citadel approach; 20 Dec concept study",
+      "approved": true
+    },
+    {
+      "src": "/media/world-map/art/NV-V02-glass-skywalk-concourse-92371f951f.webp",
+      "thumbnail": "/media/world-map/art/NV-V02-glass-skywalk-concourse-92371f951f-thumb.webp",
+      "width": 1344,
+      "height": 756,
+      "sourceWidth": 1344,
+      "sourceHeight": 756,
+      "sha256": "92371f951fba8e5aa21a9b42e45553ee7dad570184ab2f93236f8a053d7a40c2",
+      "kind": "concept",
+      "caption": "Glass Skywalk concourse; 20 Dec concept study",
+      "approved": true
+    },
+    {
+      "src": "/media/world-map/art/NV-V03-conservatory-forum-interior-4c467eba0c.webp",
+      "thumbnail": "/media/world-map/art/NV-V03-conservatory-forum-interior-4c467eba0c-thumb.webp",
+      "width": 1344,
+      "height": 756,
+      "sourceWidth": 1344,
+      "sourceHeight": 756,
+      "sha256": "4c467eba0c85e97f0e443a279554ae83de665d0b5f4f8b7a241f39a280a65c26",
+      "kind": "concept",
+      "caption": "Conservatory Forum interior; 20 Dec concept study",
+      "approved": true
+    },
+    {
+      "src": "/media/world-map/art/NV-V04-veridian-overlook-promenade-678e59aa68.webp",
+      "thumbnail": "/media/world-map/art/NV-V04-veridian-overlook-promenade-678e59aa68-thumb.webp",
+      "width": 1344,
+      "height": 756,
+      "sourceWidth": 1344,
+      "sourceHeight": 756,
+      "sha256": "678e59aa6863b19ea820eecf5b897370a60e261941e879fc161b56c734823ee0",
+      "kind": "concept",
+      "caption": "Veridian Overlook promenade; 20 Dec concept study",
+      "approved": true
+    },
+    {
+      "src": "/media/world-map/art/FM-V05-foundry-terraces-and-slag-channels-d280475fe1.webp",
+      "thumbnail": "/media/world-map/art/FM-V05-foundry-terraces-and-slag-channels-d280475fe1-thumb.webp",
+      "width": 1344,
+      "height": 756,
+      "sourceWidth": 1344,
+      "sourceHeight": 756,
+      "sha256": "d280475fe1dc49e3c3d1b3b5bd0b6e973062866f315db911e3ab817a85daf406",
+      "kind": "concept",
+      "caption": "Ferrus Magna, foundry terraces and slag channels; 20 Dec continent study",
+      "approved": true
+    },
+    {
+      "src": "/media/world-map/art/FM-V06-steam-lift-market-and-gantries-fdd69a65dc.webp",
+      "thumbnail": "/media/world-map/art/FM-V06-steam-lift-market-and-gantries-fdd69a65dc-thumb.webp",
+      "width": 1344,
+      "height": 756,
+      "sourceWidth": 1344,
+      "sourceHeight": 756,
+      "sha256": "fdd69a65dcf81e4049120625924e2d20c69cd46d94b8e5ca927490afc656962b",
+      "kind": "concept",
+      "caption": "Ferrus Magna, steam-lift market and gantries; 20 Dec continent study",
+      "approved": true
+    },
+    {
+      "src": "/media/world-map/art/FM-V07-guild-smithy-interior-and-cooling-cisterns-eacf672b61.webp",
+      "thumbnail": "/media/world-map/art/FM-V07-guild-smithy-interior-and-cooling-cisterns-eacf672b61-thumb.webp",
+      "width": 1344,
+      "height": 756,
+      "sourceWidth": 1344,
+      "sourceHeight": 756,
+      "sha256": "eacf672b616ec637366cb84e1cd05630ef05df88a5354cfc0f35309900658fe2",
+      "kind": "concept",
+      "caption": "Ferrus Magna, guild smithy and cooling cisterns; 20 Dec continent study",
+      "approved": true
+    },
+    {
+      "src": "/media/world-map/art/FM-V08-obsidian-promontory-dusk-overlook-bae085a726.webp",
+      "thumbnail": "/media/world-map/art/FM-V08-obsidian-promontory-dusk-overlook-bae085a726-thumb.webp",
+      "width": 1344,
+      "height": 756,
+      "sourceWidth": 1344,
+      "sourceHeight": 756,
+      "sha256": "bae085a726ad0af9df239662ceba71efcd634bf8f8bb10fc6b5e80f4e883552f",
+      "kind": "concept",
+      "caption": "Ferrus Magna, obsidian promontory at dusk; 20 Dec continent study",
+      "approved": true
+    },
+    {
+      "src": "/media/world-map/art/HighresScreenshot00012-cef78f8364.webp",
+      "thumbnail": "/media/world-map/art/HighresScreenshot00012-cef78f8364-thumb.webp",
+      "width": 1600,
+      "height": 900,
+      "sourceWidth": 1600,
+      "sourceHeight": 900,
+      "sha256": "cef78f83641af3a396707062f9dd45f362c7804ca5d921570197635a80e73bc0",
+      "kind": "in-game",
+      "caption": "Ferrus Magna continent prototype, steam-lift market; 20 Dec r33 internal editor-game checkpoint, not final art or play acceptance",
+      "approved": true
+    },
+    {
+      "src": "/media/world-map/art/HighresScreenshot00015-d40e99848c.webp",
+      "thumbnail": "/media/world-map/art/HighresScreenshot00015-d40e99848c-thumb.webp",
+      "width": 1600,
+      "height": 900,
+      "sourceWidth": 1600,
+      "sourceHeight": 900,
+      "sha256": "d40e99848ca5185befef2308ca0ce6dac93b488417b0e01a798b513f559e40a6",
+      "kind": "in-game",
+      "caption": "Ferrus Magna continent prototype, upper forge courtyard; 20 Dec r33 internal editor-game checkpoint, not final art or play acceptance",
+      "approved": true
     }
   ],
-  "note": "Molten Stopped Foundry canon and v2 concept paintings locked by Nic on 18 Dec 2026. Concept art only; this region is not built yet. Pin placement follows the approved Ferrus Magna map."
+  "note": "Neo-Veridia itself is not built yet. The r33 in-game images show wider Ferrus Magna continent prototypes: a steam-lift market and upper forge courtyard, not the locked city inside the molten reactor. The 18 Dec Molten Stopped Foundry canon remains in force. The recent Garden Citadel paintings explore a different look; their relationship to that canon is unresolved. The Ferrus deep-dive paintings are continent studies. No new canon lock, full journey or Nic play acceptance is claimed.",
+  "captureNote": "The game pictures show wider Ferrus Magna continent prototypes. Neo-Veridia itself is not built yet. Garden Citadel is a new concept study; it does not replace the locked molten-foundry canon."
 }

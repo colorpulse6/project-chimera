@@ -25,6 +25,7 @@ export type Region = {
   blurb: string;
   note?: string;
   conceptNote?: string;
+  captureNote?: string;
   showFromZoom: number;
   parent?: string;
   art: Art[];

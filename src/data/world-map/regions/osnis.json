@@ -2,7 +2,7 @@
   "id": "osnis",
   "name": "Osnis",
   "continent": "Aethelgard",
-  "status": "unbuilt",
+  "status": "partial",
   "basis": "proposal",
   "act": "Act II",
   "weather": [
@@ -52,8 +52,32 @@
       "kind": "concept",
       "caption": "OS V03 breathing mountain, proposal",
       "approved": true
+    },
+    {
+      "src": "/media/world-map/art/HighresScreenshot00010-86d6262b30.webp",
+      "thumbnail": "/media/world-map/art/HighresScreenshot00010-86d6262b30-thumb.webp",
+      "width": 1600,
+      "height": 900,
+      "sourceWidth": 1600,
+      "sourceHeight": 900,
+      "sha256": "86d6262b307013b6e529912f18acf3385b428cdcf274b8907d3560cd03d57bef",
+      "kind": "in-game",
+      "caption": "Osnis, buried-dish observatory; 20 Dec r29 internal editor-game checkpoint, not final art or play acceptance",
+      "approved": true
+    },
+    {
+      "src": "/media/world-map/art/HighresScreenshot00011-fab328106a.webp",
+      "thumbnail": "/media/world-map/art/HighresScreenshot00011-fab328106a-thumb.webp",
+      "width": 1600,
+      "height": 900,
+      "sourceWidth": 1600,
+      "sourceHeight": 900,
+      "sha256": "fab328106aee83dcdeff849f8a6eb0ae2074429ba14c78c82a0d149fc5718665",
+      "kind": "in-game",
+      "caption": "Osnis, bathhouse interior; 20 Dec r29 internal editor-game checkpoint, not final art or play acceptance",
+      "approved": true
     }
   ],
-  "note": "Brainstorm proposal, not canon. Formerly the placeholder Stonehearth Post.",
+  "note": "20 Dec r29 internal scenes add a buried-dish observatory, piston-valley bridge, bathhouse and machine chamber. Short movement checks pass. These captures do not establish the six separate deep-zoom zone proposals as completed or accepted. Final painting match, full travel and Nic’s play acceptance remain open. Public preview stays at r12.",
   "mobileLabel": "Osnis"
 }

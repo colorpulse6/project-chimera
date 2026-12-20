@@ -17,6 +17,54 @@
   "showFromZoom": 1,
   "art": [
     {
+      "src": "/media/world-map/art/HW-V01-artisan-lane-workshops-62bafee99c.webp",
+      "thumbnail": "/media/world-map/art/HW-V01-artisan-lane-workshops-62bafee99c-thumb.webp",
+      "width": 1344,
+      "height": 756,
+      "sourceWidth": 1344,
+      "sourceHeight": 756,
+      "sha256": "62bafee99c8e4d7090c0054af2d03b199e0979d2436e1a0d85d422406021d3e3",
+      "kind": "concept",
+      "caption": "Artisan Lane and workshops; 20 Dec concept study",
+      "approved": true
+    },
+    {
+      "src": "/media/world-map/art/HW-V02-meadow-shrine-overlook-4552199b73.webp",
+      "thumbnail": "/media/world-map/art/HW-V02-meadow-shrine-overlook-4552199b73-thumb.webp",
+      "width": 1344,
+      "height": 756,
+      "sourceWidth": 1344,
+      "sourceHeight": 756,
+      "sha256": "4552199b736454af029d0c055282823df4d7f916e3d332015edc96cb143a6fb5",
+      "kind": "concept",
+      "caption": "Meadow Shrine Overlook; 20 Dec concept study",
+      "approved": true
+    },
+    {
+      "src": "/media/world-map/art/HW-V03-village-bakery-hearth-interior-9480632546.webp",
+      "thumbnail": "/media/world-map/art/HW-V03-village-bakery-hearth-interior-9480632546-thumb.webp",
+      "width": 1344,
+      "height": 756,
+      "sourceWidth": 1344,
+      "sourceHeight": 756,
+      "sha256": "94806325463551b8bd8e091a702a077a6427b3142e9def3a17e70204e7f1f8e3",
+      "kind": "concept",
+      "caption": "Village bakery and hearth interior; 20 Dec concept study",
+      "approved": true
+    },
+    {
+      "src": "/media/world-map/art/HW-V04-golden-hour-mill-stream-bridge-c158ced07f.webp",
+      "thumbnail": "/media/world-map/art/HW-V04-golden-hour-mill-stream-bridge-c158ced07f-thumb.webp",
+      "width": 1344,
+      "height": 756,
+      "sourceWidth": 1344,
+      "sourceHeight": 756,
+      "sha256": "c158ced07fb81dcd40f69facbf7e7bc5be35e0dfaa44831b3268ff51c0f0e534",
+      "kind": "concept",
+      "caption": "Mill stream bridge at golden hour; 20 Dec concept study",
+      "approved": true
+    },
+    {
       "src": "/media/world-map/art/havenwood-town-v3-b7c193af36.webp",
       "thumbnail": "/media/world-map/art/havenwood-town-v3-b7c193af36-thumb.webp",
       "width": 1280,
@@ -86,6 +134,54 @@
       "sha256": "5769ec771de7c437f930adbb3cdd72bbcd15b3a5b1c300c797b5e8a38bb96f85",
       "kind": "concept",
       "caption": "Havenwood, earlier 3D direction",
+      "approved": true
+    },
+    {
+      "src": "/media/world-map/art/HighresScreenshot00006-5826cea9a3.webp",
+      "thumbnail": "/media/world-map/art/HighresScreenshot00006-5826cea9a3-thumb.webp",
+      "width": 1600,
+      "height": 900,
+      "sourceWidth": 1600,
+      "sourceHeight": 900,
+      "sha256": "5826cea9a311e6512d125138fc31498c02f1f2cc461227eb373315387b2bdea3",
+      "kind": "in-game",
+      "caption": "Havenwood Pack 3, Artisan Lane; 20 Dec r35 internal editor-game checkpoint, not final art or play acceptance",
+      "approved": true
+    },
+    {
+      "src": "/media/world-map/art/HighresScreenshot00009-e226e0a5e9.webp",
+      "thumbnail": "/media/world-map/art/HighresScreenshot00009-e226e0a5e9-thumb.webp",
+      "width": 1600,
+      "height": 900,
+      "sourceWidth": 1600,
+      "sourceHeight": 900,
+      "sha256": "e226e0a5e92df3a5272a7020c03a8bfdc725aa3c097ef674598f7b938fede056",
+      "kind": "in-game",
+      "caption": "Havenwood Pack 3, Meadow Shrine Overlook; 20 Dec r35 internal editor-game checkpoint, not final art or play acceptance",
+      "approved": true
+    },
+    {
+      "src": "/media/world-map/art/HighresScreenshot00001-569c0cea31.webp",
+      "thumbnail": "/media/world-map/art/HighresScreenshot00001-569c0cea31-thumb.webp",
+      "width": 1600,
+      "height": 900,
+      "sourceWidth": 1600,
+      "sourceHeight": 900,
+      "sha256": "569c0cea31c3dfff705c9b60743ad52a15efbe88d018ee08989c9781440d8002",
+      "kind": "in-game",
+      "caption": "Flat Harbour Water Market, canal islands and bridges; 20 Dec r34 internal editor-game checkpoint, not final art or play acceptance",
+      "approved": true
+    },
+    {
+      "src": "/media/world-map/art/HighresScreenshot00002-d9f255fcbf.webp",
+      "thumbnail": "/media/world-map/art/HighresScreenshot00002-d9f255fcbf-thumb.webp",
+      "width": 1600,
+      "height": 900,
+      "sourceWidth": 1600,
+      "sourceHeight": 900,
+      "sha256": "d9f255fcbf24fa86195af3107ef89083e6cac002d425610501d3a386abf92c2d",
+      "kind": "in-game",
+      "caption": "Trimmed North High Spans above the harbour market; 20 Dec r34 internal editor-game checkpoint, not final art or play acceptance",
       "approved": true
     },
     {
@@ -257,5 +353,6 @@
       "approved": true
     }
   ],
-  "mobileLabel": "Havenwood"
+  "mobileLabel": "Havenwood",
+  "note": "20 Dec r34/r35 internal views show the flat Harbour Water Market, trimmed North High Spans, Pack 3 Artisan Lane and Meadow Shrine Overlook. The bakery interior and mill-stream paintings remain concept studies. Short checks pass; a full walk, final painting match and Nic’s play acceptance remain open. Public preview stays at r12."
 }

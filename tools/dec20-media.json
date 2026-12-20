@@ -1,0 +1,66 @@
+{
+  "scope": "Site publication approved by Nic on Dec 20; internal editor-game checkpoints, not a public game release or final acceptance.",
+  "root": "/Volumes/Agent Workspace/Chimera/evidence/round6",
+  "images": [
+    {
+      "source": "r35-ab10-hw03-kc01-20261220/warm-verify-user/Saved/Screenshots/MacEditor/HighresScreenshot00000.png",
+      "name": "dec20-aethelburg-shipyards",
+      "caption": "Aethelburg Harborfront Shipyards"
+    },
+    {
+      "source": "r35-ab10-hw03-kc01-20261220/warm-verify-user/Saved/Screenshots/MacEditor/HighresScreenshot00005.png",
+      "name": "dec20-aethelburg-promenade",
+      "caption": "Kai on the Sea Wall Promenade"
+    },
+    {
+      "source": "r35-ab10-hw03-kc01-20261220/warm-verify-user/Saved/Screenshots/MacEditor/HighresScreenshot00006.png",
+      "name": "dec20-havenwood-artisan",
+      "caption": "Havenwood Pack 3, Artisan Lane"
+    },
+    {
+      "source": "r35-ab10-hw03-kc01-20261220/warm-verify-user/Saved/Screenshots/MacEditor/HighresScreenshot00009.png",
+      "name": "dec20-havenwood-shrine",
+      "caption": "Havenwood Pack 3, Meadow Shrine Overlook"
+    },
+    {
+      "source": "r35-ab10-hw03-kc01-20261220/warm-verify-user/Saved/Screenshots/MacEditor/HighresScreenshot00012.png",
+      "name": "dec20-cove-pier",
+      "caption": "Keepers’ Cove, pier and limestone cliffs"
+    },
+    {
+      "source": "r35-ab10-hw03-kc01-20261220/warm-verify-user/Saved/Screenshots/MacEditor/HighresScreenshot00017.png",
+      "name": "dec20-cove-beacon",
+      "caption": "Kai on the Cove cliff path to the signal beacon"
+    },
+    {
+      "source": "r34-harbour-water-market-20261220/warm-verify-user/Saved/Screenshots/MacEditor/HighresScreenshot00001.png",
+      "name": "dec20-harbour-market",
+      "caption": "Flat Harbour Water Market, canal islands and bridges"
+    },
+    {
+      "source": "r34-harbour-water-market-20261220/warm-verify-user/Saved/Screenshots/MacEditor/HighresScreenshot00002.png",
+      "name": "dec20-north-spans",
+      "caption": "Trimmed North High Spans above the harbour market"
+    },
+    {
+      "source": "r33-ab09-sy02-fm02-20261220/warm-verify-user/Saved/Screenshots/MacEditor/HighresScreenshot00009.png",
+      "name": "dec20-sylvandell-canopy",
+      "caption": "Sylvandell, canopy bridges and sanctuaries"
+    },
+    {
+      "source": "r33-ab09-sy02-fm02-20261220/warm-verify-user/Saved/Screenshots/MacEditor/HighresScreenshot00012.png",
+      "name": "dec20-ferrus-market",
+      "caption": "Ferrus Magna continent prototype, steam-lift market"
+    },
+    {
+      "source": "r32-f8-cleanup-ab07-ab08-wl01-20261220/warm-verify-user/Saved/Screenshots/MacEditor/HighresScreenshot00012.png",
+      "name": "dec20-white-lamps-sanctuary",
+      "caption": "White Lamps, Stillwater Sanctuary"
+    },
+    {
+      "source": "r29-impostors-continental-20261220/warm-verify-user/Saved/Screenshots/MacEditor/HighresScreenshot00010.png",
+      "name": "dec20-osnis-observatory",
+      "caption": "Osnis, buried-dish observatory"
+    }
+  ]
+}

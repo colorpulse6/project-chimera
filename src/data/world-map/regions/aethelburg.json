@@ -17,6 +17,54 @@
   "showFromZoom": 1,
   "art": [
     {
+      "src": "/media/world-map/art/AB-V09-harborfront-shipyards-257722333b.webp",
+      "thumbnail": "/media/world-map/art/AB-V09-harborfront-shipyards-257722333b-thumb.webp",
+      "width": 1344,
+      "height": 756,
+      "sourceWidth": 1344,
+      "sourceHeight": 756,
+      "sha256": "257722333bdd8bd7be133bc1bdac8f8eef9cdce3907122d923aa58089b3cae09",
+      "kind": "concept",
+      "caption": "Harborfront Shipyards; 20 Dec concept study",
+      "approved": true
+    },
+    {
+      "src": "/media/world-map/art/AB-V10-sea-wall-promenade-arches-4b7a424973.webp",
+      "thumbnail": "/media/world-map/art/AB-V10-sea-wall-promenade-arches-4b7a424973-thumb.webp",
+      "width": 1344,
+      "height": 756,
+      "sourceWidth": 1344,
+      "sourceHeight": 756,
+      "sha256": "4b7a4249739d806aafcb840a1147c78842b967531631845870a9d99abec2b339",
+      "kind": "concept",
+      "caption": "Sea Wall Promenade and arches; 20 Dec concept study",
+      "approved": true
+    },
+    {
+      "src": "/media/world-map/art/AB-V11-customs-archway-fishmarket-8227eef0cf.webp",
+      "thumbnail": "/media/world-map/art/AB-V11-customs-archway-fishmarket-8227eef0cf-thumb.webp",
+      "width": 1344,
+      "height": 756,
+      "sourceWidth": 1344,
+      "sourceHeight": 756,
+      "sha256": "8227eef0cf2a78924a9e695a36244357cad566edaaffd66dff33e2a76f33ea42",
+      "kind": "concept",
+      "caption": "Customs archway and fishmarket; 20 Dec concept study",
+      "approved": true
+    },
+    {
+      "src": "/media/world-map/art/AB-V12-harbor-breakwater-lighthouse-7fb6e80023.webp",
+      "thumbnail": "/media/world-map/art/AB-V12-harbor-breakwater-lighthouse-7fb6e80023-thumb.webp",
+      "width": 1344,
+      "height": 756,
+      "sourceWidth": 1344,
+      "sourceHeight": 756,
+      "sha256": "7fb6e8002344de7fcefd3c574307848be310ad46013d8c175ed311bf94cfa65b",
+      "kind": "concept",
+      "caption": "Harbor breakwater and lighthouse; 20 Dec concept study",
+      "approved": true
+    },
+    {
       "src": "/media/world-map/art/AE-A2-morning-tables-b7a0cefb84.webp",
       "thumbnail": "/media/world-map/art/AE-A2-morning-tables-b7a0cefb84-thumb.webp",
       "width": 1672,
@@ -77,6 +125,30 @@
       "approved": true
     },
     {
+      "src": "/media/world-map/art/HighresScreenshot00000-864ff5197e.webp",
+      "thumbnail": "/media/world-map/art/HighresScreenshot00000-864ff5197e-thumb.webp",
+      "width": 1600,
+      "height": 900,
+      "sourceWidth": 1600,
+      "sourceHeight": 900,
+      "sha256": "864ff5197ee049f4c76cd3d38a5deab97fad31c36aa4274cb0c892eb4989511a",
+      "kind": "in-game",
+      "caption": "Aethelburg Harborfront Shipyards; 20 Dec r35 internal editor-game checkpoint, not final art or play acceptance",
+      "approved": true
+    },
+    {
+      "src": "/media/world-map/art/HighresScreenshot00005-66e36bb7ab.webp",
+      "thumbnail": "/media/world-map/art/HighresScreenshot00005-66e36bb7ab-thumb.webp",
+      "width": 1600,
+      "height": 900,
+      "sourceWidth": 1600,
+      "sourceHeight": 900,
+      "sha256": "66e36bb7ab03b11ed97a1909b65d9291b662e899013dddb7f035f79097118649",
+      "kind": "in-game",
+      "caption": "Kai on the Sea Wall Promenade; 20 Dec r35 internal editor-game checkpoint, not final art or play acceptance",
+      "approved": true
+    },
+    {
       "src": "/media/world-map/art/HighresScreenshot00005-3dfc58667c.webp",
       "thumbnail": "/media/world-map/art/HighresScreenshot00005-3dfc58667c-thumb.webp",
       "width": 1280,
@@ -113,5 +185,6 @@
       "approved": true
     }
   ],
-  "mobileLabel": "Aethelburg"
+  "mobileLabel": "Aethelburg",
+  "note": "20 Dec r35 adds Harborfront Shipyards and the Sea Wall Promenade to the internal scene work. The new paintings also explore a customs fishmarket and breakwater lighthouse; those pictures alone do not prove these stops are built. Short quay and promenade checks pass. Final painting match, the city’s full memory rules and Nic’s play acceptance remain open. Public preview stays at r12."
 }

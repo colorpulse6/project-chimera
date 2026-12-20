@@ -1,3 +1,14 @@
+import dec20Shipyards from '../assets/media/dec20-aethelburg-shipyards.jpg';
+import dec20Promenade from '../assets/media/dec20-aethelburg-promenade.jpg';
+import dec20Artisan from '../assets/media/dec20-havenwood-artisan.jpg';
+import dec20Shrine from '../assets/media/dec20-havenwood-shrine.jpg';
+import dec20Cove from '../assets/media/dec20-cove-pier.jpg';
+import dec20Beacon from '../assets/media/dec20-cove-beacon.jpg';
+import dec20Market from '../assets/media/dec20-harbour-market.jpg';
+import dec20Spans from '../assets/media/dec20-north-spans.jpg';
+import dec20Sylvandell from '../assets/media/dec20-sylvandell-canopy.jpg';
+import dec20Ferrus from '../assets/media/dec20-ferrus-market.jpg';
+import dec20Lamps from '../assets/media/dec20-white-lamps-sanctuary.jpg';
 import viaductDec19Road from '../assets/media/viaduct-dec19-road.jpg';
 import viaductDec19Scrub from '../assets/media/viaduct-dec19-scrub.jpg';
 import viaductDec19Mist from '../assets/media/viaduct-dec19-mist.jpg';
@@ -12,12 +23,10 @@ import r12Gate from '../assets/media/r12-dec17-gate.jpg';
 import r12Camp from '../assets/media/r12-dec17-camp.jpg';
 import r12Climb from '../assets/media/r12-dec17-climb.jpg';
 import verandaDec14Valley from '../assets/media/veranda-dec14-valley.jpg';
-import combinedDec14Cove from '../assets/media/combined-dec14-cove.jpg';
 import combinedDec14Laundry from '../assets/media/combined-dec14-laundry.jpg';
 import coveDec12Square from '../assets/media/cove-dec12-square.jpg';
 import coveDec12Causeway from '../assets/media/cove-dec12-causeway.jpg';
 import citiesKesler from '../assets/media/cities-dec11-kesler.jpg';
-import citiesTables from '../assets/media/cities-dec11-tables.jpg';
 import worldDec11Ridge from '../assets/media/world-dec11-ridge-foot.jpg';
 import act1Dec8Map from '../assets/media/act1-dec8-map.jpg';
 import routeDec7Dock from '../assets/media/route-dec7-cove-dock.jpg';
@@ -188,6 +197,61 @@ export type Place = {
 
 export const places: Place[] = [
   {
+    slug: 'havenwood-artisan-lane', name: "Havenwood Artisan Lane", status: 'now',
+    statusText: '20 December internal scene prototype. Final art and Nic’s play acceptance remain open.',
+    image: dec20Artisan, imageAlt: "Timber pergolas and broad painted tree canopies over Havenwood’s new workshop lane.",
+    frames: [{ src: dec20Artisan, alt: "Timber pergolas and broad painted tree canopies over Havenwood’s new workshop lane.", caption: "20 December r35 internal editor-game checkpoint. Short diagnostic checks pass; final painting match, complete travel and Nic’s play acceptance remain open. Public preview stays at r12." }],
+    body: "A workshop lane beneath timber pergolas and woven garlands. Pale cottages, benches and planted terraces sit below broad tree canopies. This new Havenwood Pack 3 scene has an internal game view; the bakery interior remains a concept study.",
+    development: {
+      status: 'Internal editor-game checkpoint; this pass does not establish a new packaged release. Public preview stays at r12.',
+      notes: ["The r35 Artisan Lane movement check passes over a short sampled route. It does not prove workshop interaction, a working bakery, final painting match or a full village journey."],
+    },
+  },
+  {
+    slug: 'havenwood-meadow-shrine', name: "Meadow Shrine Overlook", status: 'now',
+    statusText: '20 December internal scene prototype. Final art and Nic’s play acceptance remain open.',
+    image: dec20Shrine, imageAlt: "A tiled shrine pavilion on a stone terrace above Havenwood, with a broad garden stair.",
+    frames: [{ src: dec20Shrine, alt: "A tiled shrine pavilion on a stone terrace above Havenwood, with a broad garden stair.", caption: "20 December r35 internal editor-game checkpoint. Short diagnostic checks pass; final painting match, complete travel and Nic’s play acceptance remain open. Public preview stays at r12." }],
+    body: "Garden steps climb to a tiled pavilion above Havenwood. A small basin sits beneath the roof, with benches and planted pots around the terrace. The Pack 3 overlook now has an internal game view beside its recent concept study.",
+    development: {
+      status: 'Internal editor-game checkpoint; this pass does not establish a new packaged release. Public preview stays at r12.',
+      notes: ["The short r35 shrine-step movement check passes, including a small climb. Shrine interaction, the full approach and final painting match remain open."],
+    },
+  },
+  {
+    slug: 'sylvandell-canopy', name: "Sylvandell Canopy", status: 'now',
+    statusText: '20 December internal scene prototype. Final art and Nic’s play acceptance remain open.',
+    image: dec20Sylvandell, imageAlt: "Wooden suspension bridges circle a Sylvandell sanctuary above planted terraces and blue water.",
+    frames: [{ src: dec20Sylvandell, alt: "Wooden suspension bridges circle a Sylvandell sanctuary above planted terraces and blue water.", caption: "20 December r30/r33 internal editor-game checkpoint. Short diagnostic checks pass; final painting match, complete travel and Nic’s play acceptance remain open. Public preview stays at r12." }],
+    body: "A river port, root arch and rope bridges lead into early Sylvandell scene work. The newer glade shrine and canopy sanctuaries extend that prototype. The locked overrun-greenhouse world and Moss-Hump citizens remain the target; these views do not establish their completion.",
+    development: {
+      status: 'Internal editor-game checkpoint; this pass does not establish a new packaged release. Public preview stays at r12.',
+      notes: ["River-port, bridge, pavilion and glade movement samples pass in the internal checkpoints. The 16-hub menu includes Sylvandell. Krystallos and Whisperwind remain separate map records; this does not establish either as built."],
+    },
+  },
+  {
+    slug: 'ferrus-magna-market', name: "Ferrus Magna Steam-Lift Market", status: 'now',
+    statusText: '20 December internal scene prototype. Final art and Nic’s play acceptance remain open.',
+    image: dec20Ferrus, imageAlt: "An open industrial terrace with a steam-lift frame, market space and stone buildings on Ferrus Magna.",
+    frames: [{ src: dec20Ferrus, alt: "An open industrial terrace with a steam-lift frame, market space and stone buildings on Ferrus Magna.", caption: "20 December r31/r33 internal editor-game checkpoint. Short diagnostic checks pass; final painting match, complete travel and Nic’s play acceptance remain open. Public preview stays at r12." }],
+    body: "A basalt landing, forge viaduct and overlook begin Ferrus Magna’s continent prototype. The steam-lift market and upper forge courtyard add terraces, gantries and industrial buildings. These internal scenes do not establish Neo-Veridia’s locked molten-reactor city or Rustwater as built.",
+    development: {
+      status: 'Internal editor-game checkpoint; this pass does not establish a new packaged release. Public preview stays at r12.',
+      notes: ["Short market and forge movement checks pass. The continent has its own travel hub. The new Garden Citadel concept studies for Neo-Veridia differ from locked Molten Stopped Foundry canon; that relationship remains unresolved."],
+    },
+  },
+  {
+    slug: 'white-lamps-sanctuary', name: "White Lamps Sanctuary", status: 'now',
+    statusText: '20 December internal scene prototype. Final art and Nic’s play acceptance remain open.',
+    image: dec20Lamps, imageAlt: "A broad pale basin and open stone arcades in the internal White Lamps sanctuary prototype.",
+    frames: [{ src: dec20Lamps, alt: "A broad pale basin and open stone arcades in the internal White Lamps sanctuary prototype.", caption: "20 December r32 internal editor-game checkpoint. Short diagnostic checks pass; final painting match, complete travel and Nic’s play acceptance remain open. Public preview stays at r12." }],
+    body: "Pale arcades enclose still water beneath an open sky. The internal White Lamps scenes include a sea approach, quiet promenade and high bell tower. The north-east continent remains unnamed; its clean-room sanctuary canon and celestial inhabitants remain the target.",
+    development: {
+      status: 'Internal editor-game checkpoint; this pass does not establish a new packaged release. Public preview stays at r12.',
+      notes: ["Short pier and sanctuary movement checks pass. This does not establish the locked celestial inhabitants, complete sanctuary route or final painting match. The golden-mountain base painting and the Archive Forest sightline question remain unchanged."],
+    },
+  },
+  {
     slug: 'havenwood-gate-veranda',
     name: 'Havenwood Gate Veranda',
     status: 'now',
@@ -218,14 +282,16 @@ export const places: Place[] = [
   },
   {
     slug: 'aethelburg', name: 'Aethelburg', status: 'now',
-    statusText: 'Internal landmark build; Nic’s playtest pending. Demo unchanged.',
-    image: citiesTables,
-    imageAlt: 'Morning Tables with open books beside Aethelburg’s pale spire and arcades.',
-    frames: [{ src: restDec18Merchant, alt: 'A merchant beneath blue awnings behind the Morning Tables.', caption: '17 December r16 internal editor-game view of the retained city garments. Separate package launch passes; barter interaction awaits Nic’s playtest. Public preview stays at r12.' }],
+    statusText: '20 December r35 internal scene work. Short checks pass; art and play acceptance remain open.',
+    image: dec20Shipyards,
+    imageAlt: "Aethelburg shipyard basin below the city, with a timber crane, barges and a broad stair.",
+    frames: [
+      { src: dec20Shipyards, alt: "Aethelburg shipyard basin with a timber crane, barges and drydock sheds.", caption: "20 December r35 internal editor-game checkpoint. Short diagnostic checks pass; final painting match, complete travel and Nic’s play acceptance remain open. Public preview stays at r12." },
+      { src: dec20Promenade, alt: "Kai beside the pale sea wall and a lamp on the upper promenade.", caption: "20 December r35 internal editor-game checkpoint. Short diagnostic checks pass; final painting match, complete travel and Nic’s play acceptance remain open. Public preview stays at r12." },{ src: restDec18Merchant, alt: 'A merchant beneath blue awnings behind the Morning Tables.', caption: '17 December r16 internal editor-game view of the retained city garments. Separate package launch passes; barter interaction awaits Nic’s playtest. Public preview stays at r12.' }],
     body: 'A walled city beneath a bell spire. Morning Tables stand in its square beside blue-awning arcades, trees and pale villas. The valley approach and square are places to visit in the internal build.',
     development: {
-      status: '17 December internal r15/r16 packages add rest, pickups and barter, with repaired city garments retained. Built and packaged; not accepted until Nic has played it. Public preview 0.2.0 stays at r12.',
-      notes: ['17 December internal r15 adds rest at the Morning Tables, pickups and Colonnade Merchant barter; r16 retains the repaired city garments. All sixteen city residents reference the revised garment assets. The inspected merchant view is an editor-game capture, not proof of packaged barter interaction. Both packages launch cleanly; Nic’s playtest and public preview update remain open.', 'The city checkpoint closes the level-pitch table view and full-belfry visual follow-ups. Twenty required development arrivals pass across the combined city package; the legacy Opening Desert destination still fails. The 13 December package carries Nic-approved clothing and stance repairs. Private editor-game checks find all sixteen city residents on authored floors and open dialogue through injected E input; physical keyboard and packaged dialogue remain untested. Continuous ordinary travel and full-route performance remain open.'],
+      status: '20 December r35 internal editor-game checkpoint. This pass does not establish a new package. Public preview stays at r12; final art, full travel and Nic’s play acceptance remain open.',
+      notes: ["20 December r35 adds Harborfront Shipyards, a quay and Sea Wall Promenade. Short quay and promenade movement checks pass, with no fall-throughs in the sampled collision checks. These editor-game captures do not establish a new package, final art or Nic’s play acceptance. Public preview remains r12.", '17 December internal r15 adds rest at the Morning Tables, pickups and Colonnade Merchant barter; r16 retains the repaired city garments. All sixteen city residents reference the revised garment assets. The inspected merchant view is an editor-game capture, not proof of packaged barter interaction. Both packages launch cleanly; Nic’s playtest and public preview update remain open.', 'The city checkpoint closes the level-pitch table view and full-belfry visual follow-ups. Twenty required development arrivals pass across the combined city package; the legacy Opening Desert destination still fails. The 13 December package carries Nic-approved clothing and stance repairs. Private editor-game checks find all sixteen city residents on authored floors and open dialogue through injected E input; physical keyboard and packaged dialogue remain untested. Continuous ordinary travel and full-route performance remain open.'],
     },
   },
   {
@@ -362,6 +428,8 @@ export const places: Place[] = [
     imageAlt: 'The harbour quay with bollards and a lantern, the lavender headland across the bay.',
     painting: pHarbour,
     frames: [
+      { src: dec20Market, alt: "The flat Harbour Water Market spreads across blue-grey water, linked by low bridges.", caption: "20 December r34 internal editor-game checkpoint. Short diagnostic checks pass; final painting match, complete travel and Nic’s play acceptance remain open. Public preview stays at r12." },
+      { src: dec20Spans, alt: "A few slender high arches remain above the bay, leaving a clearer northern skyline.", caption: "20 December r34 internal editor-game checkpoint. Short diagnostic checks pass; final painting match, complete travel and Nic’s play acceptance remain open. Public preview stays at r12." },
       { src: r2sQuay, alt: 'The harbour quay below pale western land and raised road banks.', caption: 'R2 internal package checkpoint, 13 November. Editor capture; clean packaged picker launch, but the in-game mainland look fails the Coordinator’s painting comparison and awaits Nic’s art acceptance.' },
       { src: fPar7Sea, alt: 'Kai on the harbour quay facing deep blue water, the causeway gate and lavender hills.', caption: 'Par7 internal package, 28 October. Nic later said this build looked good; a clean performance result remains open.' },
       { src: fHarbourBoat, alt: 'A small dark boat moored against the quay by a brass bollard.', caption: 'The boat. It does not go anywhere yet.' },
@@ -371,7 +439,7 @@ export const places: Place[] = [
     body: "A small quay with a moored boat, residents and a view across the bay. The coast path climbs from here toward the chapel.",
     development: {
       status: "In the build since 22 October, with quay, water and boat pieces added to the kit.",
-      notes: [
+      notes: ["20 December r34 internal checkpoint adds a flat Harbour Water Market of connected islands, low bridges, pavilions and cargo quays. It trims 212 of 222 northern high-span blocks while preserving the veranda road. r35 retains this layout. New captures and short checks are internal; the October demo description below remains historical.",
         "13 November R2 raises the western background while retaining harbour water. Source boards approved; internal package launched cleanly with original user files unchanged. The in-game look remains unaccepted: pale flat land, straight road-bank skyline, lost distant glimpse and unexplained headland light patch. Unchanged cameras pass; intentionally changed views require review. This far background does not establish walking ground or a finished town-to-High-Pass connection.",
         "The quay at the bottom of the lane: a sea wall, bollards, a lantern, a bench, a water plane and one small boat. Old Reed stands by the boat in the earlier build; internal B7 moves the same actor to a short net-carry route on the Cove jetty. Sal carries crates between the quay and the foot of the lane.",
         "A ramped coast path climbs from here to the church square.",
@@ -632,9 +700,11 @@ export const places: Place[] = [
     slug: 'cove-settlement',
     name: 'Keepers’ Cove',
     status: 'now',
-    statusText: "Internal package. Jetty and water-return checks pass; visual acceptance remains open.",
-    image: combinedDec14Cove,
+    statusText: '20 December r35 internal scene work. Short checks pass; art and play acceptance remain open.',
+    image: dec20Cove,
     frames: [
+      { src: dec20Cove, alt: "Keepers’ Cove boathouse, pier and stepped limestone cliffs below a signal pavilion.", caption: "20 December r35 internal editor-game checkpoint. Short diagnostic checks pass; final painting match, complete travel and Nic’s play acceptance remain open. Public preview stays at r12." },
+      { src: dec20Beacon, alt: "Kai climbs the stone path toward the Cove signal pavilion.", caption: "20 December r35 internal editor-game checkpoint. Short diagnostic checks pass; final painting match, complete travel and Nic’s play acceptance remain open. Public preview stays at r12." },
       { src: combinedDec14Laundry, alt: 'Coloured cloth hangs beside a cottage door and bench.', caption: '13 December Nic-approved r9 village comparison, captured in a private editor-game. Packaged in r9 and r10; interactive playtest and final painting match remain open.' },
       { src: coveDec12Square, alt: 'Kai beside the well in the earlier square.', caption: '12 December r8 square before the approved village colour repairs.' },
       { src: coveDec12Causeway, alt: 'A stone causeway crosses blue water toward terraced houses below sandy hills and lavender mountains.', caption: '12 December r8 technical checkpoint. Fixed shared editor-game view; clean packaged launch checked separately. Painting match and Nic’s play acceptance remain open; Demo 0.1.0 unchanged.' },
@@ -653,11 +723,11 @@ export const places: Place[] = [
       { src: fPar7Settlement, alt: 'Kai on the jetty facing the par7 settlement.', caption: 'Par7, 28 October. Nic said the look was good and kept the ground wash and resident positions.' },
       { src: fPar2Settlement, alt: 'Kai on the jetty facing the earlier settlement blockout.', caption: 'Before: par2, early on 28 October, before the sea treatment and ground wash.' },
     ],
-    imageAlt: 'A stone causeway reaches pastel houses and dark cypresses below a planted hillside and lavender mountains.',
+    imageAlt: "Keepers’ Cove boathouse and pier below stepped limestone terraces and the signal beacon.",
     body: "A small settlement below the ridge, with a jetty, terraced houses, a hall and a household. Paths and warm interiors are taking shape.",
     development: {
-      status: "13 December internal r9 and r10 packages carry Nic-approved village and city repair boards. Jetty, stairs, door stand positions and water recoveries pass. Final painting match remains open; not accepted until Nic has played it. Demo 0.1.0 unchanged.",
-      notes: [
+      status: '20 December r35 internal editor-game checkpoint. This pass does not establish a new package. Public preview stays at r12; final art, full travel and Nic’s play acceptance remain open.',
+      notes: ["20 December r35 adds the cliff-side pier, boathouse, stepped path and signal beacon. Short pier-to-quay and uphill checks pass. The tide-cave grotto interior remains concept art; the locked Waiting Settlement details are not established as rebuilt by these views. Final painting match and Nic’s play acceptance remain open; public preview stays at r12.",
         '17 December internal r16 replaces bracketed stand-in labels with plain role titles and adds Cove Linen Bundle and Cove Herbal Tonic pickups. The launch records seven residents, two pickups and no missing assets here. Its square camera faces a roof, so that frame is not used as population proof. Interaction, final art and Nic’s playtest remain open; public preview 0.2.0 stays at r12.',
         "13 December: Nic approves the combined r9 village boards. Pastel walls, coloured laundry, a compact eighth building, denser hillside planting and lilac water are packaged with the city repairs, then retained in r10. The ordinary jetty, stairs, door stand and water-return checks pass; twenty-one required development arrivals pass, with legacy Opening Desert the sole exception overall. The first r9 launch crashes during warmup; its retry and r10’s first recorded launch pass. Frames are approved private editor-game views, not packaged captures. Warmer hills, absent water reflections, hall stair composition, full journey and new route performance remain open.",
         "A2 run 10, 8 November: corrected road place circles and one picker entry per label keep the town as Courtyard. The internal package passed 76 walk targets and 167 boundary probes, with one launch crash followed by a passing repeat. Nic acceptance is not recorded. The first leg still ends before High Pass.",

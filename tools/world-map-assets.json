@@ -10,6 +10,38 @@
       "region": "havenwood",
       "kind": "concept",
       "root": "project",
+      "source": "fresh-game/art/havenwood-deep-v1/HW-V01-artisan-lane-workshops.png",
+      "caption": "Artisan Lane and workshops; 20 Dec concept study",
+      "approved": true
+    },
+    {
+      "region": "havenwood",
+      "kind": "concept",
+      "root": "project",
+      "source": "fresh-game/art/havenwood-deep-v1/HW-V02-meadow-shrine-overlook.png",
+      "caption": "Meadow Shrine Overlook; 20 Dec concept study",
+      "approved": true
+    },
+    {
+      "region": "havenwood",
+      "kind": "concept",
+      "root": "project",
+      "source": "fresh-game/art/havenwood-deep-v1/HW-V03-village-bakery-hearth-interior.png",
+      "caption": "Village bakery and hearth interior; 20 Dec concept study",
+      "approved": true
+    },
+    {
+      "region": "havenwood",
+      "kind": "concept",
+      "root": "project",
+      "source": "fresh-game/art/havenwood-deep-v1/HW-V04-golden-hour-mill-stream-bridge.png",
+      "caption": "Mill stream bridge at golden hour; 20 Dec concept study",
+      "approved": true
+    },
+    {
+      "region": "havenwood",
+      "kind": "concept",
+      "root": "project",
       "source": "canon/havenwood-town/art/havenwood-town-v3.png",
       "caption": "Havenwood, v3 painting",
       "approved": true
@@ -52,6 +84,38 @@
       "root": "project",
       "source": "docs/concepts/2026-09-06-havenwood-3d-direction.png",
       "caption": "Havenwood, earlier 3D direction",
+      "approved": true
+    },
+    {
+      "region": "havenwood",
+      "kind": "in-game",
+      "root": "evidence",
+      "source": "r35-ab10-hw03-kc01-20261220/warm-verify-user/Saved/Screenshots/MacEditor/HighresScreenshot00006.png",
+      "caption": "Havenwood Pack 3, Artisan Lane; 20 Dec r35 internal editor-game checkpoint, not final art or play acceptance",
+      "approved": true
+    },
+    {
+      "region": "havenwood",
+      "kind": "in-game",
+      "root": "evidence",
+      "source": "r35-ab10-hw03-kc01-20261220/warm-verify-user/Saved/Screenshots/MacEditor/HighresScreenshot00009.png",
+      "caption": "Havenwood Pack 3, Meadow Shrine Overlook; 20 Dec r35 internal editor-game checkpoint, not final art or play acceptance",
+      "approved": true
+    },
+    {
+      "region": "havenwood",
+      "kind": "in-game",
+      "root": "evidence",
+      "source": "r34-harbour-water-market-20261220/warm-verify-user/Saved/Screenshots/MacEditor/HighresScreenshot00001.png",
+      "caption": "Flat Harbour Water Market, canal islands and bridges; 20 Dec r34 internal editor-game checkpoint, not final art or play acceptance",
+      "approved": true
+    },
+    {
+      "region": "havenwood",
+      "kind": "in-game",
+      "root": "evidence",
+      "source": "r34-harbour-water-market-20261220/warm-verify-user/Saved/Screenshots/MacEditor/HighresScreenshot00002.png",
+      "caption": "Trimmed North High Spans above the harbour market; 20 Dec r34 internal editor-game checkpoint, not final art or play acceptance",
       "approved": true
     },
     {
@@ -368,6 +432,54 @@
     },
     {
       "region": "cove",
+      "kind": "concept",
+      "root": "project",
+      "source": "fresh-game/art/keepers-cove-deep-v1/KC-V01-smugglers-tide-caves-mouth.png",
+      "caption": "Smugglers’ Tide Caves, sea-arch approach; 20 Dec concept study",
+      "approved": true
+    },
+    {
+      "region": "cove",
+      "kind": "concept",
+      "root": "project",
+      "source": "fresh-game/art/keepers-cove-deep-v1/KC-V02-smugglers-tide-cave-grotto.png",
+      "caption": "Smugglers’ Tide Cave grotto interior; 20 Dec concept study",
+      "approved": true
+    },
+    {
+      "region": "cove",
+      "kind": "concept",
+      "root": "project",
+      "source": "fresh-game/art/keepers-cove-deep-v1/KC-V03-lantern-pier-dusk-golden-hour.png",
+      "caption": "Lantern Pier at dusk; 20 Dec concept study",
+      "approved": true
+    },
+    {
+      "region": "cove",
+      "kind": "concept",
+      "root": "project",
+      "source": "fresh-game/art/keepers-cove-deep-v1/KC-V04-sea-cliff-signal-watchtower.png",
+      "caption": "Sea-cliff signal watchtower; 20 Dec concept study",
+      "approved": true
+    },
+    {
+      "region": "cove",
+      "kind": "in-game",
+      "root": "evidence",
+      "source": "r35-ab10-hw03-kc01-20261220/warm-verify-user/Saved/Screenshots/MacEditor/HighresScreenshot00012.png",
+      "caption": "Keepers’ Cove, pier and limestone cliffs; 20 Dec r35 internal editor-game checkpoint, not final art or play acceptance",
+      "approved": true
+    },
+    {
+      "region": "cove",
+      "kind": "in-game",
+      "root": "evidence",
+      "source": "r35-ab10-hw03-kc01-20261220/warm-verify-user/Saved/Screenshots/MacEditor/HighresScreenshot00017.png",
+      "caption": "Kai on the Cove cliff path to the signal beacon; 20 Dec r35 internal editor-game checkpoint, not final art or play acceptance",
+      "approved": true
+    },
+    {
+      "region": "cove",
       "kind": "in-game",
       "root": "site",
       "source": "src/assets/media/cove-dec12-square.jpg",
@@ -436,6 +548,22 @@
       "root": "project",
       "source": "canon/long-road/art/04-the-roadside-repair-v2.png",
       "caption": "04 the roadside repair v2, concept painting",
+      "approved": true
+    },
+    {
+      "region": "long-road",
+      "kind": "in-game",
+      "root": "evidence",
+      "source": "r34-harbour-water-market-20261220/warm-verify-user/Saved/Screenshots/MacEditor/HighresScreenshot00014.png",
+      "caption": "Kai at the market’s South Toll Arch Gatehouse; 20 Dec r34 internal editor-game checkpoint, not final art or play acceptance",
+      "approved": true
+    },
+    {
+      "region": "long-road",
+      "kind": "in-game",
+      "root": "evidence",
+      "source": "r34-harbour-water-market-20261220/warm-verify-user/Saved/Screenshots/MacEditor/HighresScreenshot00016.png",
+      "caption": "Kai at the Mid-Bay Tide Marker Waystation; 20 Dec r34 internal editor-game checkpoint, not final art or play acceptance",
       "approved": true
     },
     {
@@ -516,6 +644,14 @@
       "root": "project",
       "source": "canon/high-pass/art/route/route-04-final-climb.jpg",
       "caption": "route 04 final climb, route painting",
+      "approved": true
+    },
+    {
+      "region": "high-pass",
+      "kind": "in-game",
+      "root": "evidence",
+      "source": "r29-impostors-continental-20261220/warm-verify-user/Saved/Screenshots/MacEditor/HighresScreenshot00000.png",
+      "caption": "High Pass, Gateway Massif arch overlook; 20 Dec r29 internal editor-game checkpoint, not final art or play acceptance",
       "approved": true
     },
     {
@@ -778,6 +914,38 @@
       "region": "aethelburg",
       "kind": "concept",
       "root": "project",
+      "source": "fresh-game/art/aethelburg-harbor-v1/AB-V09-harborfront-shipyards.png",
+      "caption": "Harborfront Shipyards; 20 Dec concept study",
+      "approved": true
+    },
+    {
+      "region": "aethelburg",
+      "kind": "concept",
+      "root": "project",
+      "source": "fresh-game/art/aethelburg-harbor-v1/AB-V10-sea-wall-promenade-arches.png",
+      "caption": "Sea Wall Promenade and arches; 20 Dec concept study",
+      "approved": true
+    },
+    {
+      "region": "aethelburg",
+      "kind": "concept",
+      "root": "project",
+      "source": "fresh-game/art/aethelburg-harbor-v1/AB-V11-customs-archway-fishmarket.png",
+      "caption": "Customs archway and fishmarket; 20 Dec concept study",
+      "approved": true
+    },
+    {
+      "region": "aethelburg",
+      "kind": "concept",
+      "root": "project",
+      "source": "fresh-game/art/aethelburg-harbor-v1/AB-V12-harbor-breakwater-lighthouse.png",
+      "caption": "Harbor breakwater and lighthouse; 20 Dec concept study",
+      "approved": true
+    },
+    {
+      "region": "aethelburg",
+      "kind": "concept",
+      "root": "project",
       "source": "fresh-game/concepts/2026-12-08-round-6-art/aethelburg/AE-A2-morning-tables.png",
       "caption": "AE-A2-morning-tables; Nic selected 8 Dec",
       "approved": true
@@ -812,6 +980,22 @@
       "root": "project",
       "source": "fresh-game/concepts/2026-12-11-round-6-art/cities/AB-SQUARE-01.png",
       "caption": "AB-SQUARE-01, city concept candidate",
+      "approved": true
+    },
+    {
+      "region": "aethelburg",
+      "kind": "in-game",
+      "root": "evidence",
+      "source": "r35-ab10-hw03-kc01-20261220/warm-verify-user/Saved/Screenshots/MacEditor/HighresScreenshot00000.png",
+      "caption": "Aethelburg Harborfront Shipyards; 20 Dec r35 internal editor-game checkpoint, not final art or play acceptance",
+      "approved": true
+    },
+    {
+      "region": "aethelburg",
+      "kind": "in-game",
+      "root": "evidence",
+      "source": "r35-ab10-hw03-kc01-20261220/warm-verify-user/Saved/Screenshots/MacEditor/HighresScreenshot00005.png",
+      "caption": "Kai on the Sea Wall Promenade; 20 Dec r35 internal editor-game checkpoint, not final art or play acceptance",
       "approved": true
     },
     {
@@ -860,6 +1044,22 @@
       "root": "project",
       "source": "fresh-game/concepts/2026-12-17-osnis/candidates/OS-V03-breathing-mountain.png",
       "caption": "OS V03 breathing mountain, proposal",
+      "approved": true
+    },
+    {
+      "region": "osnis",
+      "kind": "in-game",
+      "root": "evidence",
+      "source": "r29-impostors-continental-20261220/warm-verify-user/Saved/Screenshots/MacEditor/HighresScreenshot00010.png",
+      "caption": "Osnis, buried-dish observatory; 20 Dec r29 internal editor-game checkpoint, not final art or play acceptance",
+      "approved": true
+    },
+    {
+      "region": "osnis",
+      "kind": "in-game",
+      "root": "evidence",
+      "source": "r29-impostors-continental-20261220/warm-verify-user/Saved/Screenshots/MacEditor/HighresScreenshot00011.png",
+      "caption": "Osnis, bathhouse interior; 20 Dec r29 internal editor-game checkpoint, not final art or play acceptance",
       "approved": true
     },
     {
@@ -1026,16 +1226,40 @@
       "region": "shadow",
       "kind": "concept",
       "root": "project",
-      "source": "canon/shadow-country/art/shadow-country-v3.png",
-      "caption": "shadow country v3 (older sunny painting; twilight repaint pending)",
+      "source": "fresh-game/concepts/2026-12-18-shadow-country/candidates/SC-V01-distance.png",
+      "caption": "Shadow Country, silver-daylight braided waterways, detached shadows and the ownerless wall shadow beneath the Colossus tears; locked concept hero",
       "approved": true
     },
     {
       "region": "shadow",
       "kind": "concept",
       "root": "project",
-      "source": "canon/shadow-country/art/03-the-shadow-country.png",
-      "caption": "03 the shadow country (older sunny painting; twilight repaint pending)",
+      "source": "fresh-game/concepts/2026-12-18-shadow-country/candidates/SC-V02-sluice-of-shadows.png",
+      "caption": "The Shadow Sluice, pooled shadows beside bright teal water, willow drying racks and a ferry towing a loose shadow; locked concept",
+      "approved": true
+    },
+    {
+      "region": "shadow",
+      "kind": "concept",
+      "root": "project",
+      "source": "fresh-game/concepts/2026-12-18-shadow-country/candidates/SC-V03-aqueduct-hall-of-forgotten.png",
+      "caption": "Ruined aqueduct arcade, caged shadows, mismatched arch shadows, pale data dust and white plaster casts; locked concept",
+      "approved": true
+    },
+    {
+      "region": "shadow",
+      "kind": "concept",
+      "root": "project",
+      "source": "fresh-game/concepts/2026-12-18-shadow-country/candidates/SC-V04-inhabitants.png",
+      "caption": "Shade-Keepers in linen and wooden stilt-shoes under veiled reed parasols, carrying willow hoops of borrowed shadows; locked inhabitant study",
+      "approved": true
+    },
+    {
+      "region": "shadow",
+      "kind": "concept",
+      "root": "project",
+      "source": "canon/shadow-country/art/shadow-country-v3.png",
+      "caption": "Earlier locked vista: Shadow Country v3; its warmer palette is superseded by the locked cooler silver-daylight SC-V01–04 pass",
       "approved": true
     },
     {
@@ -1151,6 +1375,38 @@
       "approved": true
     },
     {
+      "region": "rustwater",
+      "kind": "concept",
+      "root": "project",
+      "source": "fresh-game/art/ferrus-magna-v1/FM-V01-iron-maelstrom-approach.png",
+      "caption": "Ferrus Magna, Iron Maelstrom approach; 20 Dec concept study",
+      "approved": true
+    },
+    {
+      "region": "rustwater",
+      "kind": "concept",
+      "root": "project",
+      "source": "fresh-game/art/ferrus-magna-v1/FM-V02-basalt-landing-harbor.png",
+      "caption": "Ferrus Magna, Basalt Landing harbor; 20 Dec concept study",
+      "approved": true
+    },
+    {
+      "region": "rustwater",
+      "kind": "concept",
+      "root": "project",
+      "source": "fresh-game/art/ferrus-magna-v1/FM-V03-molten-forge-viaduct.png",
+      "caption": "Ferrus Magna, Molten Forge viaduct; 20 Dec concept study",
+      "approved": true
+    },
+    {
+      "region": "rustwater",
+      "kind": "concept",
+      "root": "project",
+      "source": "fresh-game/art/ferrus-magna-v1/FM-V04-obsidian-citadel-overlook.png",
+      "caption": "Ferrus Magna, Obsidian Citadel overlook; 20 Dec concept study",
+      "approved": true
+    },
+    {
       "region": "neo-veridia",
       "kind": "concept",
       "root": "project",
@@ -1172,6 +1428,86 @@
       "root": "project",
       "source": "fresh-game/concepts/2026-12-18-ferrus-magna-v2/candidates/FM2-V04-citizens-and-sweep.png",
       "caption": "Havenwood-faced engineers and scavengers above a lava channel as a silent System Correction sweep crosses the power rings; locked inhabitants concept",
+      "approved": true
+    },
+    {
+      "region": "neo-veridia",
+      "kind": "concept",
+      "root": "project",
+      "source": "fresh-game/art/neo-veridia-v1/NV-V01-garden-citadel-approach.png",
+      "caption": "Garden Citadel approach; 20 Dec concept study",
+      "approved": true
+    },
+    {
+      "region": "neo-veridia",
+      "kind": "concept",
+      "root": "project",
+      "source": "fresh-game/art/neo-veridia-v1/NV-V02-glass-skywalk-concourse.png",
+      "caption": "Glass Skywalk concourse; 20 Dec concept study",
+      "approved": true
+    },
+    {
+      "region": "neo-veridia",
+      "kind": "concept",
+      "root": "project",
+      "source": "fresh-game/art/neo-veridia-v1/NV-V03-conservatory-forum-interior.png",
+      "caption": "Conservatory Forum interior; 20 Dec concept study",
+      "approved": true
+    },
+    {
+      "region": "neo-veridia",
+      "kind": "concept",
+      "root": "project",
+      "source": "fresh-game/art/neo-veridia-v1/NV-V04-veridian-overlook-promenade.png",
+      "caption": "Veridian Overlook promenade; 20 Dec concept study",
+      "approved": true
+    },
+    {
+      "region": "neo-veridia",
+      "kind": "concept",
+      "root": "project",
+      "source": "fresh-game/art/ferrus-magna-deep-v1/FM-V05-foundry-terraces-and-slag-channels.png",
+      "caption": "Ferrus Magna, foundry terraces and slag channels; 20 Dec continent study",
+      "approved": true
+    },
+    {
+      "region": "neo-veridia",
+      "kind": "concept",
+      "root": "project",
+      "source": "fresh-game/art/ferrus-magna-deep-v1/FM-V06-steam-lift-market-and-gantries.png",
+      "caption": "Ferrus Magna, steam-lift market and gantries; 20 Dec continent study",
+      "approved": true
+    },
+    {
+      "region": "neo-veridia",
+      "kind": "concept",
+      "root": "project",
+      "source": "fresh-game/art/ferrus-magna-deep-v1/FM-V07-guild-smithy-interior-and-cooling-cisterns.png",
+      "caption": "Ferrus Magna, guild smithy and cooling cisterns; 20 Dec continent study",
+      "approved": true
+    },
+    {
+      "region": "neo-veridia",
+      "kind": "concept",
+      "root": "project",
+      "source": "fresh-game/art/ferrus-magna-deep-v1/FM-V08-obsidian-promontory-dusk-overlook.png",
+      "caption": "Ferrus Magna, obsidian promontory at dusk; 20 Dec continent study",
+      "approved": true
+    },
+    {
+      "region": "neo-veridia",
+      "kind": "in-game",
+      "root": "evidence",
+      "source": "r33-ab09-sy02-fm02-20261220/warm-verify-user/Saved/Screenshots/MacEditor/HighresScreenshot00012.png",
+      "caption": "Ferrus Magna continent prototype, steam-lift market; 20 Dec r33 internal editor-game checkpoint, not final art or play acceptance",
+      "approved": true
+    },
+    {
+      "region": "neo-veridia",
+      "kind": "in-game",
+      "root": "evidence",
+      "source": "r33-ab09-sy02-fm02-20261220/warm-verify-user/Saved/Screenshots/MacEditor/HighresScreenshot00015.png",
+      "caption": "Ferrus Magna continent prototype, upper forge courtyard; 20 Dec r33 internal editor-game checkpoint, not final art or play acceptance",
       "approved": true
     },
     {
@@ -1223,6 +1559,54 @@
       "approved": true
     },
     {
+      "region": "white-lamps",
+      "kind": "concept",
+      "root": "project",
+      "source": "fresh-game/art/white-lamps-v1/WL-V01-alabaster-sea-approach.png",
+      "caption": "Alabaster sea-cliff approach; 20 Dec concept study",
+      "approved": true
+    },
+    {
+      "region": "white-lamps",
+      "kind": "concept",
+      "root": "project",
+      "source": "fresh-game/art/white-lamps-v1/WL-V02-stillwater-sanctuary-terrace.png",
+      "caption": "Stillwater Sanctuary terrace; 20 Dec concept study",
+      "approved": true
+    },
+    {
+      "region": "white-lamps",
+      "kind": "concept",
+      "root": "project",
+      "source": "fresh-game/art/white-lamps-v1/WL-V03-quiet-promenade.png",
+      "caption": "Quiet Promenade; 20 Dec concept study",
+      "approved": true
+    },
+    {
+      "region": "white-lamps",
+      "kind": "concept",
+      "root": "project",
+      "source": "fresh-game/art/white-lamps-v1/WL-V04-high-lantern-bell-tower-overlook.png",
+      "caption": "High Lantern bell-tower overlook; 20 Dec concept study",
+      "approved": true
+    },
+    {
+      "region": "white-lamps",
+      "kind": "in-game",
+      "root": "evidence",
+      "source": "r32-f8-cleanup-ab07-ab08-wl01-20261220/warm-verify-user/Saved/Screenshots/MacEditor/HighresScreenshot00012.png",
+      "caption": "White Lamps, Stillwater Sanctuary; 20 Dec r32 internal editor-game checkpoint, not final art or play acceptance",
+      "approved": true
+    },
+    {
+      "region": "white-lamps",
+      "kind": "in-game",
+      "root": "evidence",
+      "source": "r32-f8-cleanup-ab07-ab08-wl01-20261220/warm-verify-user/Saved/Screenshots/MacEditor/HighresScreenshot00016.png",
+      "caption": "White Lamps, High Lantern bell tower; 20 Dec r32 internal editor-game checkpoint, not final art or play acceptance",
+      "approved": true
+    },
+    {
       "region": "sylvandell",
       "kind": "concept",
       "root": "project",
@@ -1268,6 +1652,62 @@
       "root": "project",
       "source": "fresh-game/concepts/2026-12-18-sylvandell-critter-a-havenwood/candidates/CRITA-02-faces-closeup.png",
       "caption": "Moss-Hump citizens, matte-cream Havenwood face studies; locked inhabitants design",
+      "approved": true
+    },
+    {
+      "region": "sylvandell",
+      "kind": "concept",
+      "root": "project",
+      "source": "fresh-game/art/sylvandell-deep-v1/SY-V01-canopy-river-port.png",
+      "caption": "Canopy River Port; 20 Dec concept study",
+      "approved": true
+    },
+    {
+      "region": "sylvandell",
+      "kind": "concept",
+      "root": "project",
+      "source": "fresh-game/art/sylvandell-deep-v1/SY-V02-treehouse-sanctuary-interior.png",
+      "caption": "Treehouse Sanctuary interior; 20 Dec concept study",
+      "approved": true
+    },
+    {
+      "region": "sylvandell",
+      "kind": "concept",
+      "root": "project",
+      "source": "fresh-game/art/sylvandell-deep-v1/SY-V03-high-canopy-suspension-bridges.png",
+      "caption": "High-canopy suspension bridges; 20 Dec concept study",
+      "approved": true
+    },
+    {
+      "region": "sylvandell",
+      "kind": "concept",
+      "root": "project",
+      "source": "fresh-game/art/sylvandell-deep-v1/SY-V04-mossy-glade-observatory-shrine.png",
+      "caption": "Mossy Glade observatory shrine; 20 Dec concept study",
+      "approved": true
+    },
+    {
+      "region": "sylvandell",
+      "kind": "in-game",
+      "root": "evidence",
+      "source": "r33-ab09-sy02-fm02-20261220/warm-verify-user/Saved/Screenshots/MacEditor/HighresScreenshot00006.png",
+      "caption": "Sylvandell, Mossy Glade shrine; 20 Dec r33 internal editor-game checkpoint, not final art or play acceptance",
+      "approved": true
+    },
+    {
+      "region": "sylvandell",
+      "kind": "in-game",
+      "root": "evidence",
+      "source": "r33-ab09-sy02-fm02-20261220/warm-verify-user/Saved/Screenshots/MacEditor/HighresScreenshot00009.png",
+      "caption": "Sylvandell, canopy bridges and sanctuaries; 20 Dec r33 internal editor-game checkpoint, not final art or play acceptance",
+      "approved": true
+    },
+    {
+      "region": "sylvandell",
+      "kind": "in-game",
+      "root": "evidence",
+      "source": "r30-sylvandell-ab05-20261220/warm-verify-user/Saved/Screenshots/MacEditor/HighresScreenshot00008.png",
+      "caption": "Sylvandell, Canopy Port river dock; 20 Dec r30 internal editor-game checkpoint, not final art or play acceptance",
       "approved": true
     },
     {
@@ -1330,5 +1770,37 @@
       "cove"
     ],
     "approval": "Nic approved publication of the reviewed region art updates on 18 Dec 2026: publish it. Canon/art selection does not imply game, rebuild or play acceptance. Future additions require separate approval."
+  },
+  "approvedShadowUpdate": {
+    "date": "2026-12-18",
+    "regions": [
+      "shadow"
+    ],
+    "approval": "Nic locked SC-V01–SC-V04 on 18 Dec 2026; Nic approved publication of this reviewed site set on 20 Dec 2026: psuh deploy etc. Concept art is not game or play acceptance."
+  },
+  "approvedDec20Update": {
+    "visibility": "publication-approved",
+    "authority": "Nic, 20 Dec 2026, after local review: psuh deploy etc. Approval covers this reviewed site set; no new game package or future art.",
+    "regions": [
+      "havenwood",
+      "cove",
+      "aethelburg",
+      "neo-veridia",
+      "white-lamps",
+      "sylvandell",
+      "rustwater"
+    ],
+    "scope": "Recent concept studies and internal game checkpoints approved for this site publication, not a new canon lock or play acceptance. Locked canon leads retained where newer studies differ.",
+    "captureRegions": [
+      "aethelburg",
+      "havenwood",
+      "cove",
+      "long-road",
+      "sylvandell",
+      "neo-veridia",
+      "white-lamps",
+      "high-pass",
+      "osnis"
+    ]
   }
 }

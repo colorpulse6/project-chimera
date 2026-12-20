@@ -3,6 +3,7 @@ import Base from '../layouts/Base.astro';
 import PlaceRecordBody from '../components/PlaceRecordBody.astro';
 import RecordCollectionData from '../components/RecordCollectionData.astro';
 import WorldMap from '../components/WorldMap.astro';
+import { worldCheckpoint } from '../data/world-map/checkpoint';
 import { Image } from 'astro:assets';
 import { places } from '../data/places';
 import firstMap from '../assets/media/orig-world-map.jpg';
@@ -62,6 +63,17 @@ const changes = [
         <p>A painted world, and the places it is becoming. Explore the continents, open a region’s paintings and compare them with the game. A star marks an idea or proposal; built places can still be unfinished.</p>
       </div>
       <WorldMap />
+      <aside class="world-checkpoint" aria-labelledby="checkpoint-title">
+        <p class="eyebrow">Internal build · {worldCheckpoint.date}</p>
+        <h2 id="checkpoint-title">More shores to reach</h2>
+        <p>The r29–r35 work reaches {worldCheckpoint.regions} loaded regions, grouped into {worldCheckpoint.hubs.length} travel hubs. The harbour market spreads across flat water, the northern spans are trimmed, and new shipyards, village lanes and cove paths have live game views.</p>
+        <details>
+          <summary>The 16 travel hubs</summary>
+          <ul>{worldCheckpoint.hubs.map(name => <li>{name}</li>)}</ul>
+        </details>
+        <p>The hubs simplify the internal travel menu. They are separate from this painting’s region pins. Short movement checks pass; a full journey, final painting match and Nic’s play acceptance remain open. The public download stays at r12.</p>
+        <a href={base + worldCheckpoint.update}>Read the 20 December development record →</a>
+      </aside>
     </div>
   </section>
 
@@ -207,4 +219,12 @@ const changes = [
   .development[open] > summary { margin-bottom: 1.5rem; color: var(--fg); }
   @media (max-width: 60rem) { .world-notes { grid-template-columns: 1fr; } }
   @media (max-width: 38rem) { .world-notes .ledger > div { grid-template-columns: 1fr; gap: 0.35rem; } }
+</style>
+<style>
+  .world-checkpoint { margin-top: 2rem; padding: 1.5rem 0 0; border-top: var(--rule); max-width: 54rem; }
+  .world-checkpoint h2 { margin: 0.4rem 0 1rem; }
+  .world-checkpoint p { margin-bottom: 1rem; }
+  .world-checkpoint summary { cursor: pointer; }
+  .world-checkpoint ul { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0.6rem 1.2rem; padding-left: 1.2rem; margin: 1rem 0 1.5rem; }
+  @media (max-width: 45rem) { .world-checkpoint ul { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 </style>

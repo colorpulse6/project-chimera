@@ -6,9 +6,9 @@
   "basis": "canon",
   "act": "Act II",
   "weather": [
-    "Twilight haze"
+    "Silver daylight"
   ],
-  "blurb": "Braided channels, a ferry, sluice gates and an aqueduct, under a perpetual twilight haze. Nic decided on 17 Dec that it goes dark, using Gemini’s twilight haze.",
+  "blurb": "Grey-barked willows and turquoise-rimmed drainage grates border pale-teal braided waterways in cool silver daylight. Detached shadows flow into grates, float across the channels and pool in the Shadow Sluice. The ruined aqueduct holds caged shadows, pale data dust and white plaster casts beneath the distant Colossus's waterfall tears. Shade-Keepers wear grey-lilac, teal and ivory linen, wooden stilt-shoes and veiled reed parasols, carrying willow hoops of borrowed shadows.",
   "map": {
     "x": 912,
     "y": 540
@@ -16,6 +16,54 @@
   "label": "r",
   "showFromZoom": 1,
   "art": [
+    {
+      "src": "/media/world-map/art/SC-V01-distance-5e4c462b14.webp",
+      "thumbnail": "/media/world-map/art/SC-V01-distance-5e4c462b14-thumb.webp",
+      "width": 1664,
+      "height": 936,
+      "sourceWidth": 1664,
+      "sourceHeight": 936,
+      "sha256": "5e4c462b1444c402cd6b5d8b388aa64882928d6ee366c67fac01d363d8cbcf5d",
+      "kind": "concept",
+      "caption": "Shadow Country, silver-daylight braided waterways, detached shadows and the ownerless wall shadow beneath the Colossus tears; locked concept hero",
+      "approved": true
+    },
+    {
+      "src": "/media/world-map/art/SC-V02-sluice-of-shadows-9fa19dfc31.webp",
+      "thumbnail": "/media/world-map/art/SC-V02-sluice-of-shadows-9fa19dfc31-thumb.webp",
+      "width": 1664,
+      "height": 936,
+      "sourceWidth": 1664,
+      "sourceHeight": 936,
+      "sha256": "9fa19dfc3174124f85f8bfa4eaa5e1453383615405cc0f15c1cff05319f02562",
+      "kind": "concept",
+      "caption": "The Shadow Sluice, pooled shadows beside bright teal water, willow drying racks and a ferry towing a loose shadow; locked concept",
+      "approved": true
+    },
+    {
+      "src": "/media/world-map/art/SC-V03-aqueduct-hall-of-forgotten-ef1aea2220.webp",
+      "thumbnail": "/media/world-map/art/SC-V03-aqueduct-hall-of-forgotten-ef1aea2220-thumb.webp",
+      "width": 1664,
+      "height": 936,
+      "sourceWidth": 1664,
+      "sourceHeight": 936,
+      "sha256": "ef1aea22204407aad20cb0ec7a73878776bf9767d6367e53c34614b0cbbef4ba",
+      "kind": "concept",
+      "caption": "Ruined aqueduct arcade, caged shadows, mismatched arch shadows, pale data dust and white plaster casts; locked concept",
+      "approved": true
+    },
+    {
+      "src": "/media/world-map/art/SC-V04-inhabitants-7108320079.webp",
+      "thumbnail": "/media/world-map/art/SC-V04-inhabitants-7108320079-thumb.webp",
+      "width": 1664,
+      "height": 936,
+      "sourceWidth": 1664,
+      "sourceHeight": 936,
+      "sha256": "71083200797e9f73414e6936d48b461a7ec3b6a936293347f27f52007a700521",
+      "kind": "concept",
+      "caption": "Shade-Keepers in linen and wooden stilt-shoes under veiled reed parasols, carrying willow hoops of borrowed shadows; locked inhabitant study",
+      "approved": true
+    },
     {
       "src": "/media/world-map/art/shadow-country-v3-9604c859c7.webp",
       "thumbnail": "/media/world-map/art/shadow-country-v3-9604c859c7-thumb.webp",
@@ -25,19 +73,7 @@
       "sourceHeight": 720,
       "sha256": "9604c859c76dcecf51c1cb7826e78d4d3ee9c2dc4b7b2a399b3806fde0e9b3dc",
       "kind": "concept",
-      "caption": "shadow country v3 (older sunny painting; twilight repaint pending)",
-      "approved": true
-    },
-    {
-      "src": "/media/world-map/art/03-the-shadow-country-3cef0d6bcd.webp",
-      "thumbnail": "/media/world-map/art/03-the-shadow-country-3cef0d6bcd-thumb.webp",
-      "width": 1672,
-      "height": 941,
-      "sourceWidth": 1672,
-      "sourceHeight": 941,
-      "sha256": "3cef0d6bcd5f86945cb4bb2c60a754427299c07c23161050894cbb6ebdfc379e",
-      "kind": "concept",
-      "caption": "03 the shadow country (older sunny painting; twilight repaint pending)",
+      "caption": "Earlier locked vista: Shadow Country v3; its warmer palette is superseded by the locked cooler silver-daylight SC-V01–04 pass",
       "approved": true
     },
     {
@@ -65,5 +101,5 @@
       "approved": true
     }
   ],
-  "note": "The painting shown is the older sunny one; the twilight repaint is still to come."
+  "note": "SC-V01–04 concept art locked by Nic, 18 Dec 2026. In-game: earlier checkpoints; the silver-daylight scenes and Shade-Keepers are not shown in these captures."
 }

@@ -2,7 +2,7 @@
   "id": "sylvandell",
   "name": "Sylvandell",
   "continent": "Sylvandell",
-  "status": "unbuilt",
+  "status": "partial",
   "basis": "canon",
   "act": "Act III",
   "weather": [
@@ -88,8 +88,93 @@
       "kind": "concept",
       "caption": "Moss-Hump citizens, matte-cream Havenwood face studies; locked inhabitants design",
       "approved": true
+    },
+    {
+      "src": "/media/world-map/art/SY-V01-canopy-river-port-b9c49e9cc0.webp",
+      "thumbnail": "/media/world-map/art/SY-V01-canopy-river-port-b9c49e9cc0-thumb.webp",
+      "width": 1344,
+      "height": 756,
+      "sourceWidth": 1344,
+      "sourceHeight": 756,
+      "sha256": "b9c49e9cc0515ebe04fc4292d55e7ad4d8f79aca3151561237ecceca89f31c35",
+      "kind": "concept",
+      "caption": "Canopy River Port; 20 Dec concept study",
+      "approved": true
+    },
+    {
+      "src": "/media/world-map/art/SY-V02-treehouse-sanctuary-interior-5ea8ab9c76.webp",
+      "thumbnail": "/media/world-map/art/SY-V02-treehouse-sanctuary-interior-5ea8ab9c76-thumb.webp",
+      "width": 1344,
+      "height": 756,
+      "sourceWidth": 1344,
+      "sourceHeight": 756,
+      "sha256": "5ea8ab9c767bfbeb1e649666308c446d5e41c87ddbf4d15658434a144339b9bc",
+      "kind": "concept",
+      "caption": "Treehouse Sanctuary interior; 20 Dec concept study",
+      "approved": true
+    },
+    {
+      "src": "/media/world-map/art/SY-V03-high-canopy-suspension-bridges-bde8e9acfa.webp",
+      "thumbnail": "/media/world-map/art/SY-V03-high-canopy-suspension-bridges-bde8e9acfa-thumb.webp",
+      "width": 1344,
+      "height": 756,
+      "sourceWidth": 1344,
+      "sourceHeight": 756,
+      "sha256": "bde8e9acfae18436a1cd04c227a2734c461a37e0bdea3f074fe4b4ab36a65a29",
+      "kind": "concept",
+      "caption": "High-canopy suspension bridges; 20 Dec concept study",
+      "approved": true
+    },
+    {
+      "src": "/media/world-map/art/SY-V04-mossy-glade-observatory-shrine-1a5d5be3fe.webp",
+      "thumbnail": "/media/world-map/art/SY-V04-mossy-glade-observatory-shrine-1a5d5be3fe-thumb.webp",
+      "width": 1344,
+      "height": 756,
+      "sourceWidth": 1344,
+      "sourceHeight": 756,
+      "sha256": "1a5d5be3fe89a609d4a9f955f09e9fc77e1a9fa541da08c33a0a5133a2117daa",
+      "kind": "concept",
+      "caption": "Mossy Glade observatory shrine; 20 Dec concept study",
+      "approved": true
+    },
+    {
+      "src": "/media/world-map/art/HighresScreenshot00006-040156780d.webp",
+      "thumbnail": "/media/world-map/art/HighresScreenshot00006-040156780d-thumb.webp",
+      "width": 1600,
+      "height": 900,
+      "sourceWidth": 1600,
+      "sourceHeight": 900,
+      "sha256": "040156780d1a171c6620c741b72711722a5ff223e0326e1ef0207360adfd82d3",
+      "kind": "in-game",
+      "caption": "Sylvandell, Mossy Glade shrine; 20 Dec r33 internal editor-game checkpoint, not final art or play acceptance",
+      "approved": true
+    },
+    {
+      "src": "/media/world-map/art/HighresScreenshot00009-e47cbc5ce3.webp",
+      "thumbnail": "/media/world-map/art/HighresScreenshot00009-e47cbc5ce3-thumb.webp",
+      "width": 1600,
+      "height": 900,
+      "sourceWidth": 1600,
+      "sourceHeight": 900,
+      "sha256": "e47cbc5ce3f82c43c34abc9a29f0b3f2578e96884529fea5414fa37516c9f2ba",
+      "kind": "in-game",
+      "caption": "Sylvandell, canopy bridges and sanctuaries; 20 Dec r33 internal editor-game checkpoint, not final art or play acceptance",
+      "approved": true
+    },
+    {
+      "src": "/media/world-map/art/HighresScreenshot00008-638187bfae.webp",
+      "thumbnail": "/media/world-map/art/HighresScreenshot00008-638187bfae-thumb.webp",
+      "width": 1600,
+      "height": 900,
+      "sourceWidth": 1600,
+      "sourceHeight": 900,
+      "sha256": "638187bfaefad9f97cd25eac5db989a913fbdaf88b10377c00d068573e19de1d",
+      "kind": "in-game",
+      "caption": "Sylvandell, Canopy Port river dock; 20 Dec r30 internal editor-game checkpoint, not final art or play acceptance",
+      "approved": true
     }
   ],
-  "note": "Canon concept and Moss-Hump inhabitants locked, 18 December 2026. Environment paintings are concepts; no in-game area built yet. Whisperwind Hermitage’s relation to the biosphere remains open.",
-  "mobileLabel": "Sylvandell"
+  "note": "The 18 Dec Moss-Hump and overrun-greenhouse canon remains the target. Internal r30/r33 scene prototypes now show a river port, canopy bridges and glade shrine, with short movement checks. The new deep-dive paintings are studies. These game views do not establish the locked citizens, Jurassic mega-flora, working greenhouse systems or final painting match. Not a public release or Nic play acceptance.",
+  "mobileLabel": "Sylvandell",
+  "captureNote": "Internal r30/r33 scene prototypes now have game views. These do not establish the locked Jurassic greenhouse or Moss-Hump citizens as completed. Final painting match and Nic’s play acceptance remain open."
 }

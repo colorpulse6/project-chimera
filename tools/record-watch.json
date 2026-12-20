@@ -1,7 +1,7 @@
 {
-  "posted_through": "2026-12-18T22:53:00+01:00",
-  "roadmap_note": "Internal r17c viaduct clearing and painted scrub packaged with clean launch; visible rain repair held. Public preview remains r12; play, art and performance acceptance open.",
-  "note": "COMMON 18 Dec 20:33 package checkpoint and 22:53 restored-state addendum. Pinned r17c receipt, manifest and three inspected editor-game frames; retained executable checked against receipt. Rain streaks and splashes fail visual review. Later Cove/Shadow Country visual-review candidates and ongoing Drawn work held; no public game release or final acceptance claimed.",
+  "posted_through": "2026-12-20T18:05:50.768+01:00",
+  "roadmap_note": "r29–r35 internal checkpoints: 65 loaded regions from r32, 16 travel hubs, flat Harbour market, shipyards, Havenwood and Cove paths, and far-continent prototypes. Public preview remains r12; art, play and full-route acceptance open.",
+  "note": "Nic approved this reviewed development record for site publication on 20 Dec 2026. Cursor is the r35 capture manifest taken_utc, not game acceptance. Seven pinned RESULT receipts and original editor-game frames support the bounded checkpoint claims. No new packaged download. New studies do not revise locked canon; Neo-Veridia Garden Citadel versus Molten Stopped Foundry remains unresolved.",
   "log": [
     {
       "date": "2026-10-24",
@@ -272,6 +272,27 @@
       "date": "2026-12-19",
       "slug": "2026-12-19-the-road-has-room",
       "covers": "r17c internal viaduct clearing, painted scrub, HUD and distance mist; clean package launch. Invisible rain and restored later attempts explicit; public preview stays at r12."
+    },
+    {
+      "date": "2026-12-20",
+      "slug": "2026-12-20-more-shores-to-reach",
+      "covers": "r29–r35 internal diagnostic checkpoints, 65 loaded regions from r32 onward, 16 travel hubs, fresh concept studies and new game captures. No new packaged release or Nic acceptance established. Public preview remains r12. Published by Nic’s explicit follow-up approval; final painting match, ordinary full journey and play acceptance remain open."
     }
-  ]
+  ],
+  "approved_site_update": {
+    "date": "2026-12-20",
+    "slug": "2026-12-20-more-shores-to-reach",
+    "scope": "r29–r35 internal diagnostic checkpoints, 65 loaded regions from r32 onward, 16 travel hubs, fresh concept studies and new game captures. No new packaged release or Nic acceptance established. Public preview remains r12.",
+    "publication": "Nic approved commit, push and site deployment on 20 Dec 2026 after local review: psuh deploy etc. This publishes bounded diagnostic evidence, not game, painting-match or play acceptance.",
+    "sources": [
+      "round6/r29-impostors-continental-20261220/RESULT-R29.json",
+      "round6/r30-sylvandell-ab05-20261220/RESULT-R30.json",
+      "round6/r31-ab06-ferrus-dressing-20261220/RESULT-R31.json",
+      "round6/r32-f8-cleanup-ab07-ab08-wl01-20261220/RESULT-R32.json",
+      "round6/r33-ab09-sy02-fm02-20261220/RESULT-R33.json",
+      "round6/r34-harbour-water-market-20261220/RESULT-R34.json",
+      "round6/r35-ab10-hw03-kc01-20261220/RESULT-R35.json"
+    ],
+    "art_note": "Recent fresh-game/art studies are approved for site publication, not a new canon lock. Neo-Veridia Garden Citadel vs locked Molten Stopped Foundry remains unresolved."
+  }
 }

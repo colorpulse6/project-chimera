@@ -1212,7 +1212,39 @@ def veranda_dec14():
         save(Image.open(frame), name)
 
 
+def world_dec20():
+    """Local Dec 20 draft. Full-resolution sources behind BOARD-R34/R35 and r29–33.
+
+    The manifest records sources and captions. Never crops a proof board or
+    changes source art. This flag does not run other historical media batches.
+    """
+    import json
+    volume = Path('/Volumes/Agent Workspace')
+    if not volume.is_dir() or volume.stat().st_dev == Path('/Volumes').stat().st_dev:
+        raise RuntimeError('Agent Workspace must be mounted')
+    manifest = json.loads((Path(__file__).parent / 'dec20-media.json').read_text())
+    for item in manifest['images']:
+        source = Path(manifest['root']) / item['source']
+        with Image.open(source) as image:
+            if image.size != (1600, 900):
+                raise ValueError(f'Unexpected capture size: {source}')
+            target = OUT / (item['name'] + '.jpg')
+            if target.exists():
+                # Art safety: repeated runs may reproduce this generated copy,
+                # but never overwrite unrelated art.
+                from io import BytesIO
+                buffer = BytesIO()
+                image.convert('RGB').save(buffer, format='JPEG', quality=86, optimize=True, progressive=True)
+                if target.read_bytes() != buffer.getvalue():
+                    raise RuntimeError(f'Existing copy differs; use a new name: {target.name}')
+            else:
+                save(image, item['name'])
+
+
 import sys
+if '--world-dec20' in sys.argv:
+    world_dec20()
+    sys.exit(0)
 def r12_dec17():
     """Hash-pinned, inspected editor-game frames from the gated r12 run."""
     import hashlib

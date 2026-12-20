@@ -83,20 +83,36 @@ assert.equal(lamps.continent, "North-east continent (name TBD)");
 assert.equal(lamps.act, "Act III/IV");
 assert.ok(!lamps.weather.includes("Snow"));
 assert.match(lamps.blurb, /home to The White Lamps/);
-assert.equal(lamps.art.length, 4);
+assert.equal(lamps.art.length, 10);
 assert.match(lamps.art[0].src, /WLC-V01-distance/);
 for (const id of ["white-lamps", "sylvandell", "krystallos"]) {
   const region = records.find((r) => r.id === id);
   assert.equal(region.basis, "canon");
-  assert.equal(region.status, "unbuilt");
-  assert.ok(region.art.every((a) => a.kind === "concept"));
-  assert.ok(!region.art.some((a) => /four-regions|SY2-V04|\/WL-V/.test(a.src)));
+  assert.equal(region.status, id === "krystallos" ? "unbuilt" : "partial");
+  assert.equal(region.art.filter((a) => a.kind === "in-game").length,
+    id === "white-lamps" ? 2 : id === "sylvandell" ? 3 : 0);
+  assert.ok(!region.art.some((a) => /four-regions|SY2-V04/.test(a.src)));
   if (id !== "white-lamps") {
-    assert.equal(region.art.length, 6);
+    assert.equal(region.art.length, id === "sylvandell" ? 13 : 6);
     assert.match(region.art[0].src, /SY2-V01-distance/);
     assert.equal(region.art.filter((a) => /CRITA-/.test(a.src)).length, 3);
     assert.match(region.blurb, /Moss-Hump citizens/);
     assert.ok(!region.note.includes("2025"));
+  }
+}
+const assetManifest = JSON.parse(await readFile(join(root, "tools/world-map-assets.json"), "utf8"));
+assert.ok(!assetManifest.art.some((a) =>
+  a.source.startsWith("fresh-game/concepts/2026-12-18-white-lamps/")),
+  "Superseded snowy White Lamps candidates must stay excluded");
+assert.equal(assetManifest.approvedDec20Update.visibility, "publication-approved");
+const neo = records.find((r) => r.id === "neo-veridia");
+assert.equal(neo.status, "unbuilt", "Continent views do not establish the city as built");
+assert.match(neo.captureNote, /Neo-Veridia itself is not built yet/);
+assert.match(neo.art[0].src, /FM2-V02-neo-veridia-hollow/);
+assert.equal(records.find((r) => r.id === "rustwater").status, "unbuilt");
+for (const region of records) for (const art of region.art) {
+  if (art.kind === "in-game" && /20 Dec r\d+ internal/.test(art.caption)) {
+    assert.deepEqual([art.sourceWidth, art.sourceHeight], [1600, 900], "Use full-resolution checkpoint sources");
   }
 }
 const kesler = records.find((r) => r.id === "kesler-pi");
@@ -226,6 +242,12 @@ try {
   const map = page.locator("[data-world-map]"),
     stage = page.locator("[data-map-stage]"),
     panel = page.locator("[data-panel]");
+  const checkpoint = page.locator(".world-checkpoint");
+  assert.match(await checkpoint.innerText(), /65 loaded regions/);
+  await checkpoint.locator("summary").click();
+  assert.equal(await checkpoint.locator("li").count(), 16);
+  assert.match(await checkpoint.innerText(), /public download stays at r12/);
+  await checkpoint.locator("summary").click();
   assert.equal(
     await page.locator("[data-pin=havenwood]").getAttribute("id"),
     "wm-pin-havenwood",

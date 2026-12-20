@@ -90,6 +90,18 @@
       "approved": true
     },
     {
+      "src": "/media/world-map/art/HighresScreenshot00000-f43dc4dace.webp",
+      "thumbnail": "/media/world-map/art/HighresScreenshot00000-f43dc4dace-thumb.webp",
+      "width": 1600,
+      "height": 900,
+      "sourceWidth": 1600,
+      "sourceHeight": 900,
+      "sha256": "f43dc4dace2fba89d472c38b0062bcbda2354d98b001e393d52d11a4c3dbb1dc",
+      "kind": "in-game",
+      "caption": "High Pass, Gateway Massif arch overlook; 20 Dec r29 internal editor-game checkpoint, not final art or play acceptance",
+      "approved": true
+    },
+    {
       "src": "/media/world-map/art/par14-highpass-lake-ed722a40bf.webp",
       "thumbnail": "/media/world-map/art/par14-highpass-lake-ed722a40bf-thumb.webp",
       "width": 1600,
@@ -137,5 +149,6 @@
       "caption": "Lakeshore dock; 11 Dec editor-game capture",
       "approved": true
     }
-  ]
+  ],
+  "note": "20 Dec r29 adds Gateway Massif overlook, lakeshore dock and terracotta-descent scene work, with short movement checks. The new image shows the gateway overlook in the internal editor-game. Full mountain travel, final painting match and Nic’s play acceptance remain open. Public preview stays at r12."
 }

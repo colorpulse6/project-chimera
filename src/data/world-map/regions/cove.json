@@ -102,6 +102,78 @@
       "approved": true
     },
     {
+      "src": "/media/world-map/art/KC-V01-smugglers-tide-caves-mouth-d4f60d0866.webp",
+      "thumbnail": "/media/world-map/art/KC-V01-smugglers-tide-caves-mouth-d4f60d0866-thumb.webp",
+      "width": 1344,
+      "height": 756,
+      "sourceWidth": 1344,
+      "sourceHeight": 756,
+      "sha256": "d4f60d08668e2661448e1700582a487b60f54fe6ef2bab287ed140ad665a574f",
+      "kind": "concept",
+      "caption": "Smugglers’ Tide Caves, sea-arch approach; 20 Dec concept study",
+      "approved": true
+    },
+    {
+      "src": "/media/world-map/art/KC-V02-smugglers-tide-cave-grotto-c1daa29ec1.webp",
+      "thumbnail": "/media/world-map/art/KC-V02-smugglers-tide-cave-grotto-c1daa29ec1-thumb.webp",
+      "width": 1344,
+      "height": 756,
+      "sourceWidth": 1344,
+      "sourceHeight": 756,
+      "sha256": "c1daa29ec17a22e3ff6208d9d86bc21de71dfc073fedb2a4abf39e80869c8028",
+      "kind": "concept",
+      "caption": "Smugglers’ Tide Cave grotto interior; 20 Dec concept study",
+      "approved": true
+    },
+    {
+      "src": "/media/world-map/art/KC-V03-lantern-pier-dusk-golden-hour-e6996f75ba.webp",
+      "thumbnail": "/media/world-map/art/KC-V03-lantern-pier-dusk-golden-hour-e6996f75ba-thumb.webp",
+      "width": 1344,
+      "height": 756,
+      "sourceWidth": 1344,
+      "sourceHeight": 756,
+      "sha256": "e6996f75ba4fe9a63afa63496954c71e96d4e024fc222e0547b2dcb3822365e8",
+      "kind": "concept",
+      "caption": "Lantern Pier at dusk; 20 Dec concept study",
+      "approved": true
+    },
+    {
+      "src": "/media/world-map/art/KC-V04-sea-cliff-signal-watchtower-ea658aca1e.webp",
+      "thumbnail": "/media/world-map/art/KC-V04-sea-cliff-signal-watchtower-ea658aca1e-thumb.webp",
+      "width": 1344,
+      "height": 756,
+      "sourceWidth": 1344,
+      "sourceHeight": 756,
+      "sha256": "ea658aca1e89645db9df621b7ea6d630c18a2cd8e7be9a5f523caf0f20a3b636",
+      "kind": "concept",
+      "caption": "Sea-cliff signal watchtower; 20 Dec concept study",
+      "approved": true
+    },
+    {
+      "src": "/media/world-map/art/HighresScreenshot00012-5692be5788.webp",
+      "thumbnail": "/media/world-map/art/HighresScreenshot00012-5692be5788-thumb.webp",
+      "width": 1600,
+      "height": 900,
+      "sourceWidth": 1600,
+      "sourceHeight": 900,
+      "sha256": "5692be578816bb6e03a0324eaadc84d723aae282922fb364106dfa5e1d0ff709",
+      "kind": "in-game",
+      "caption": "Keepers’ Cove, pier and limestone cliffs; 20 Dec r35 internal editor-game checkpoint, not final art or play acceptance",
+      "approved": true
+    },
+    {
+      "src": "/media/world-map/art/HighresScreenshot00017-856c34b02b.webp",
+      "thumbnail": "/media/world-map/art/HighresScreenshot00017-856c34b02b-thumb.webp",
+      "width": 1600,
+      "height": 900,
+      "sourceWidth": 1600,
+      "sourceHeight": 900,
+      "sha256": "856c34b02bff7d4b23478fd792e2ab8b9c7fe14d2dcaed1bb530fc8baa50dc47",
+      "kind": "in-game",
+      "caption": "Kai on the Cove cliff path to the signal beacon; 20 Dec r35 internal editor-game checkpoint, not final art or play acceptance",
+      "approved": true
+    },
+    {
       "src": "/media/world-map/art/cove-dec12-square-711bc3ecc3.webp",
       "thumbnail": "/media/world-map/art/cove-dec12-square-711bc3ecc3-thumb.webp",
       "width": 1280,
@@ -126,6 +198,6 @@
       "approved": true
     }
   ],
-  "conceptNote": "V3 art locked by Nic, 18 Dec 2026. In-game: earlier checkpoints; v3 rebuild pending.",
-  "note": "The three WS-A causeway studies are earlier history from 8 Dec 2026, separate from the superseded 18 December v1/v2 sets. The four v3 paintings are the current concept direction."
+  "note": "20 Dec r35 internal game views add a cliff-side pier, boathouse, stepped path and signal beacon. Nic’s 18 Dec locked Waiting Settlement v3 paintings and their folk-surreal details remain the canon target. The fresh tide-cave, lantern-pier and watchtower paintings are concept studies; the grotto interior is not established by these game captures. Full travel, final art and Nic’s play acceptance remain open.",
+  "captureNote": "20 Dec r35 adds a pier, boathouse, cliff path and signal beacon. The grotto interior remains concept art; the locked Waiting Settlement details are not established as rebuilt. Final art and play acceptance remain open."
 }

@@ -49,3 +49,27 @@ The Keepers’ Cove panel now leads with Nic’s locked WS3-V01 causeway paintin
 ```sh
 node tools/prep-world-map.mjs --regions cove --evidence-dir '/Volumes/Agent Workspace/Chimera/evidence/site/world-map-waiting-settlement-art-20261218'
 ```
+
+## 18 December local Shadow Country refresh
+
+The Shadow Country panel now leads with SC-V01–04, the cooler silver-daylight scene and Shade-Keeper pass locked by Nic on 18 December in `canon/shadow-country/card.md`. It replaces the pending-twilight copy. The earlier locked v3 vista follows as clearly labelled history, with its warmer palette superseded by this pass. The older `03-the-shadow-country` study is omitted from this gallery because it predates the retained v3 target; its source and generated files remain intact. Both existing game captures and the Concept vs. in-game pair remain. The partial status describes those earlier checkpoints; the panel note makes clear that they do not show the new scenes or Shade-Keepers. Pin identity, placement, continent, act, base painting and every other region are unchanged.
+
+Nic approved publication of this reviewed set on 20 December ("psuh deploy etc"). `approvedShadowUpdate` records that authority separately from concept-art and game acceptance.
+
+```sh
+node tools/prep-world-map.mjs --regions shadow --evidence-dir '/Volumes/Agent Workspace/Chimera/evidence/site/world-map-shadow-country-art-20261218'
+```
+
+## 20 December world milestone record
+
+Nic first requested a local-only r29–r35 update, then approved commit, push and site deployment after review on 20 December ("psuh deploy etc"). `checkpoint.ts` records the verified 65 loaded regions from r32 onward and the 16 travel-menu hubs retained through r35. These counts are separate from the 24 painting pins and six Osnis zone proposals. No base-map repaint, pin move, menu filter or selection behavior change is made.
+
+The map adds recent studies from `fresh-game/art/` and full-resolution game captures from the r29–r35 receipts. `approvedDec20Update` records the reviewed set and its publication authority. `captureNote` shows a checkpoint caveat above every gallery tab where the distinction is important. Osnis, Sylvandell and the White Lamps continent now have partial scene prototypes; Krystallos remains unbuilt. Neo-Veridia remains unbuilt: its panel identifies the wider Ferrus Magna game prototypes separately from the locked city. Garden Citadel studies do not revise molten-foundry canon.
+
+New record media is reproducible with `tools/prep_media.py --world-dec20` and `tools/dec20-media.json`. The original r34/r35 boards remain untouched; their original game frames supply the web images. `tools/record-watch.json` stores the explicit approval under `approved_site_update`; its cursor advances to the r35 capture manifest time, without implying game acceptance. Public downloads and release metadata are unchanged.
+
+```sh
+node tools/prep-world-map.mjs --regions havenwood,cove,aethelburg,neo-veridia,rustwater,white-lamps,sylvandell,long-road,high-pass,osnis --evidence-dir '/Volumes/Agent Workspace/Chimera/evidence/site/dec20-world-milestones-20261220'
+```
+
+The old radar-chart placement remains undecided. Rustwater stays on Ferrus Magna. Whisperwind and the locked base painting are untouched. The approval covers this reviewed site set only, not future art or a new game package.
