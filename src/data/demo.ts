@@ -25,6 +25,18 @@ const release = (d: Omit<Demo, 'url' | 'releaseUrl'>): Demo => ({
 
 export const demos: Demo[] = [
   release({
+    version: '0.3.0',
+    tag: 'demo-v0.3.0',
+    date: '2026-12-27',
+    file: 'ChimeraDemo-0.3.0-mac-arm64.dmg',
+    bytes: 1116037082,
+    sha256: 'd65eaa75b25d18febf1726626652a87f9fc216855a2e3027d579f4d0822daac5',
+    minMacOS: '14',
+    configuration: 'Development',
+    sourceBuild: 'r90',
+    appName: 'Chimera Preview',
+  }),
+  release({
     version: '0.2.0',
     tag: 'demo-v0.2.0',
     date: '2026-12-17',
