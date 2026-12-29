@@ -1241,7 +1241,35 @@ def world_dec20():
                 save(image, item['name'])
 
 
+
+def preview_r90_dec28():
+    """r90 editor-game pixels retained in its board; originals were cleaned up.
+
+    Extract exact image rectangles from board90.py, excluding board annotations.
+    The r90 release package and its 27 Dec clean launch qualify this checkpoint.
+    No enhancement, repainting or later-run images are used.
+    """
+    import hashlib
+    source = Path('/Volumes/Agent Workspace/Chimera/evidence/round6/r90-kesler-pi-interior-residents-20261227/BOARD-R90.png')
+    if hashlib.sha256(source.read_bytes()).hexdigest() != 'ceaf90bd4a8f0392e9d51ad18d8de0e9b803de8f6f2a29b72b3108328829ac58':
+        raise ValueError('r90 board changed')
+    with Image.open(source) as board:
+        if board.size != (2644, 2372):
+            raise ValueError('Unexpected r90 board size')
+        for column, row, name in [
+            (2, 1, 'preview-r90-footbridge'),
+            (1, 2, 'preview-r90-high-bridge'),
+        ]:
+            x, y = 16 + column * 876, 196 + row * 540
+            if (OUT / (name + '.jpg')).exists():
+                raise ValueError('Use a new name instead of overwriting media')
+            save(board.crop((x, y, x + 860, y + 484)), name)
+
+
 import sys
+if '--preview-r90-dec28' in sys.argv:
+    preview_r90_dec28()
+    sys.exit(0)
 if '--world-dec20' in sys.argv:
     world_dec20()
     sys.exit(0)

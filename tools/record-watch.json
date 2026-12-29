@@ -1,7 +1,7 @@
 {
-  "posted_through": "2026-12-20T18:05:50.768+01:00",
-  "roadmap_note": "r29–r35 internal checkpoints: 65 loaded regions from r32, 16 travel hubs, flat Harbour market, shipyards, Havenwood and Cove paths, and far-continent prototypes. Public preview remains r12; art, play and full-route acceptance open.",
-  "note": "Nic approved this reviewed development record for site publication on 20 Dec 2026. Cursor is the r35 capture manifest taken_utc, not game acceptance. Seven pinned RESULT receipts and original editor-game frames support the bounded checkpoint claims. No new packaged download. New studies do not revise locked canon; Neo-Veridia Garden Citadel versus Molten Stopped Foundry remains unresolved.",
+  "posted_through": "2026-12-27T14:37:04-08:00",
+  "roadmap_note": "Preview 0.3.0 packages r90 with a clean launch: 69 regions loaded, none failed. Kesler Pi has 28 speaking residents. Nic play acceptance, final art, full travel and public-package performance remain open.",
+  "note": "Publication gate: releases/demo-v0.3.0-20261227/REBUILD-OK records the signed, notarized r90 package and its clean launch at 14:37:04 PST. The release package is retained under evidence/releases rather than the usual Builds folder. RESULT-R90 and hash-pinned BOARD-R90 support separate editor-game claims. Two exact image rectangles extracted from the retained board because original captures were cleaned up. Brief approvals for r91/r92 authorize work, not completed-game acceptance. r91–r93 held; no qualifying acceptance or clean successor package found.",
   "log": [
     {
       "date": "2026-10-24",
@@ -277,6 +277,11 @@
       "date": "2026-12-20",
       "slug": "2026-12-20-more-shores-to-reach",
       "covers": "r29–r35 internal diagnostic checkpoints, 65 loaded regions from r32 onward, 16 travel hubs, fresh concept studies and new game captures. No new packaged release or Nic acceptance established. Public preview remains r12. Published by Nic’s explicit follow-up approval; final painting match, ordinary full journey and play acceptance remain open."
+    },
+    {
+      "date": "2026-12-28",
+      "slug": "2026-12-28-voices-inside-the-hull",
+      "covers": "r90 Preview 0.3.0 clean packaged launch and bounded Kesler Pi resident/walk checks. No Nic play acceptance claimed; successor r91–r93 frames held."
     }
   ],
   "approved_site_update": {

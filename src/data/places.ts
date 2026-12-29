@@ -1,3 +1,5 @@
+import previewR90Footbridge from '../assets/media/preview-r90-footbridge.jpg';
+import previewR90HighBridge from '../assets/media/preview-r90-high-bridge.jpg';
 import dec20Shipyards from '../assets/media/dec20-aethelburg-shipyards.jpg';
 import dec20Promenade from '../assets/media/dec20-aethelburg-promenade.jpg';
 import dec20Artisan from '../assets/media/dec20-havenwood-artisan.jpg';
@@ -196,6 +198,26 @@ export type Place = {
 };
 
 export const places: Place[] = [
+  {
+    slug: 'kesler-pi-interior', name: 'Inside Kesler Pi', status: 'now',
+    statusText: 'In the public Development preview; Nic’s play acceptance remains open.',
+    image: previewR90Footbridge,
+    imageAlt: 'Kai speaks to a hooded figure on a curved footbridge beneath pipes and stacked market rooms.',
+    frames: [
+      { src: previewR90Footbridge, alt: 'Kai speaks to a hooded figure on a curved footbridge inside the hull.', caption: '27 December r90 editor-game view retained in the review board. This scene is packaged in Preview 0.3.0; the signed package launch was checked separately. Nic’s play acceptance remains open.' },
+      { src: previewR90HighBridge, alt: 'Kai and a hooded figure beside a hut on the high bridge.', caption: 'r90 editor-game view, extracted from the retained board at 860 by 484 pixels. Not a screenshot of the signed preview.' },
+    ],
+    body: 'A market inside the hull, with stacked rooms, narrow bridges and stalls above the bilge. Hooded figures stand along the decks. Some answer Kai; the others remain silent. The public preview includes this unfinished place.',
+    development: {
+      status: 'Preview 0.3.0 packages r90. Built and packaged; not accepted until Nic has played it.',
+      notes: [
+        'The 27 December release launch records 69 regions built, none failed, and High Pass loaded. The package is signed and notarized; use a fresh New game.',
+        'r90 adds 28 speaking residents: 18 stall keepers and 10 standing figures, with 46 background figures kept silent. Scripted editor-game checks verify all 28 greetings and repeats, and 68 interior walk targets pass without blockers from resident capsules.',
+        'The wider rail suite reaches 43 of 48 targets with no falls; kerb step-ups and a short slide remain recorded. Final painting match, Nic’s playtest and full-route public-package performance remain open.',
+        'Later dialogue rewrites are outside this checkpoint. Individual resident cards wait for their own drawing, figure and face evidence.',
+      ],
+    },
+  },
   {
     slug: 'havenwood-artisan-lane', name: "Havenwood Artisan Lane", status: 'now',
     statusText: '20 December internal scene prototype. Final art and Nic’s play acceptance remain open.',
