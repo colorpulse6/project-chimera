@@ -100,6 +100,19 @@
       "kind": "in-game",
       "caption": "Silent Guard on the salt flats; 17 Dec r15d editor-game capture",
       "approved": true
+    },
+    {
+      "src": "/media/world-map/art/r96-kesler-pi-salt-road-approach-c225fbd58d.webp",
+      "thumbnail": "/media/world-map/art/r96-kesler-pi-salt-road-approach-c225fbd58d-thumb.webp",
+      "width": 924,
+      "height": 520,
+      "sourceWidth": 924,
+      "sourceHeight": 520,
+      "sha256": "c225fbd58dfebbe30da4c4b5ca82e6e5c4403367f694544fd9063a98947cab79",
+      "kind": "in-game",
+      "caption": "End of the Salt Road, facing the Kesler Pi hull and its entrance; 30 Dec r96 internal editor-game checkpoint",
+      "approved": true
     }
-  ]
+  ],
+  "note": "The 30 Dec r96 checks completed two round trips on foot between Aethelburg and Kesler Pi along the Salt Road. The route ends at the causeway leading directly into the Kesler Pi hull."
 }

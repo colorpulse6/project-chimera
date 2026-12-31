@@ -17,6 +17,18 @@
   "showFromZoom": 1,
   "art": [
     {
+      "src": "/media/world-map/art/AB-V01-grand-skyline-750cb720b6.webp",
+      "thumbnail": "/media/world-map/art/AB-V01-grand-skyline-750cb720b6-thumb.webp",
+      "width": 1344,
+      "height": 756,
+      "sourceWidth": 1344,
+      "sourceHeight": 756,
+      "sha256": "750cb720b6fa1234605cc0537e2c28e1f6f82db7b91238f30d7b19fe499119f3",
+      "kind": "concept",
+      "caption": "Aethelburg grand skyline, AB-V01 painting",
+      "approved": true
+    },
+    {
       "src": "/media/world-map/art/AB-V09-harborfront-shipyards-257722333b.webp",
       "thumbnail": "/media/world-map/art/AB-V09-harborfront-shipyards-257722333b-thumb.webp",
       "width": 1344,
@@ -125,6 +137,30 @@
       "approved": true
     },
     {
+      "src": "/media/world-map/art/r96-aethelburg-south-overlook-bc5cfd91d8.webp",
+      "thumbnail": "/media/world-map/art/r96-aethelburg-south-overlook-bc5cfd91d8-thumb.webp",
+      "width": 924,
+      "height": 520,
+      "sourceWidth": 924,
+      "sourceHeight": 520,
+      "sha256": "bc5cfd91d86332161f3d461930fbce692f1fc8c725a995913482f38d1712b0ae",
+      "kind": "in-game",
+      "caption": "Aethelburg from the south overlook, with the citadel and western aqueduct; 30 Dec r96 internal editor-game checkpoint",
+      "approved": true
+    },
+    {
+      "src": "/media/world-map/art/r96-aethelburg-market-plaza-7d911f3a66.webp",
+      "thumbnail": "/media/world-map/art/r96-aethelburg-market-plaza-7d911f3a66-thumb.webp",
+      "width": 800,
+      "height": 450,
+      "sourceWidth": 800,
+      "sourceHeight": 450,
+      "sha256": "7d911f3a662f2e16c5948aaae0af055ee132e5662e691111c0333e204f05834f",
+      "kind": "in-game",
+      "caption": "Aethelburg morning market plaza beneath the citadel; 30 Dec r96 internal editor-game checkpoint",
+      "approved": true
+    },
+    {
       "src": "/media/world-map/art/HighresScreenshot00000-864ff5197e.webp",
       "thumbnail": "/media/world-map/art/HighresScreenshot00000-864ff5197e-thumb.webp",
       "width": 1600,
@@ -147,44 +183,8 @@
       "kind": "in-game",
       "caption": "Kai on the Sea Wall Promenade; 20 Dec r35 internal editor-game checkpoint, not final art or play acceptance",
       "approved": true
-    },
-    {
-      "src": "/media/world-map/art/HighresScreenshot00005-3dfc58667c.webp",
-      "thumbnail": "/media/world-map/art/HighresScreenshot00005-3dfc58667c-thumb.webp",
-      "width": 1280,
-      "height": 720,
-      "sourceWidth": 1280,
-      "sourceHeight": 720,
-      "sha256": "3dfc58667c2bc240a2f108519c1f8ae8e3fcc86458156c120d92660ab0dd046c",
-      "kind": "in-game",
-      "caption": "Aethelburg valley approach, full-size hero; 11 Dec editor-game capture",
-      "approved": true
-    },
-    {
-      "src": "/media/world-map/art/HighresScreenshot00004-e7760745a1.webp",
-      "thumbnail": "/media/world-map/art/HighresScreenshot00004-e7760745a1-thumb.webp",
-      "width": 1280,
-      "height": 720,
-      "sourceWidth": 1280,
-      "sourceHeight": 720,
-      "sha256": "e7760745a1174e6b2eaa152c30caed260113bd0444d6842f2e75317b2b3de5e6",
-      "kind": "in-game",
-      "caption": "Morning tables, full-size capture; 11 Dec editor-game capture",
-      "approved": true
-    },
-    {
-      "src": "/media/world-map/art/HighresScreenshot00000-a7ec1ae736.webp",
-      "thumbnail": "/media/world-map/art/HighresScreenshot00000-a7ec1ae736-thumb.webp",
-      "width": 1280,
-      "height": 720,
-      "sourceWidth": 1280,
-      "sourceHeight": 720,
-      "sha256": "a7ec1ae736cb5140bb271d46c97936104e7b09708d593e362c7c1a696bbbd019",
-      "kind": "in-game",
-      "caption": "Veranda arch toward Aethelburg; 14 Dec editor-game capture",
-      "approved": true
     }
   ],
   "mobileLabel": "Aethelburg",
-  "note": "20 Dec r35 adds Harborfront Shipyards and the Sea Wall Promenade to the internal scene work. The new paintings also explore a customs fishmarket and breakwater lighthouse; those pictures alone do not prove these stops are built. Short quay and promenade checks pass. Final painting match, the city’s full memory rules and Nic’s play acceptance remain open. Public preview stays at r12."
+  "note": "30 Dec r96 internal views show the circular limestone citadel, twin aqueducts and terracotta roofs, following the Aethelburg grand skyline painting. Earlier r35 views show Harborfront Shipyards and the Sea Wall Promenade. Walking routes connect Aethelburg with Havenwood and, along the Salt Road, with Kesler Pi. The city’s full memory rules and Nic’s play acceptance remain open."
 }

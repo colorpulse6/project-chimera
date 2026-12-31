@@ -9,7 +9,7 @@
     "Salt flats",
     "Haze"
   ],
-  "blurb": "The sand-swallowed city at the west end of the Salt Road, formerly the desert pirate dreadnought. Exterior built; the interior is planned as its own map.",
+  "blurb": "A dark, self-contained mechanical hulk half buried in dunes at the west end of the Salt Road. The causeway leads directly through the hull entrance into its interior.",
   "map": {
     "x": 232,
     "y": 714
@@ -150,52 +150,41 @@
       "approved": true
     },
     {
-      "src": "/media/world-map/art/HighresScreenshot00001-b48fd95081.webp",
-      "thumbnail": "/media/world-map/art/HighresScreenshot00001-b48fd95081-thumb.webp",
-      "width": 1280,
-      "height": 720,
-      "sourceWidth": 1280,
-      "sourceHeight": 720,
-      "sha256": "b48fd950813deeb77586b994918c98e6207f661a92fb8ed418fc9266fffbdbfe",
+      "src": "/media/world-map/art/r96-kesler-pi-dark-hulk-67414b91bc.webp",
+      "thumbnail": "/media/world-map/art/r96-kesler-pi-dark-hulk-67414b91bc-thumb.webp",
+      "width": 924,
+      "height": 520,
+      "sourceWidth": 924,
+      "sourceHeight": 520,
+      "sha256": "67414b91bc3a97019995e601afbd5ea7984c0cc4506a6ba996203225691e70c6",
       "kind": "in-game",
-      "caption": "Kai facing Kesler Pi; 11 Dec full-size capture; development overlay retained",
+      "caption": "Kesler Pi, a dark mechanical hulk half buried in dunes; 30 Dec r96 internal editor-game checkpoint",
       "approved": true
     },
     {
-      "src": "/media/world-map/art/HighresScreenshot00003-b369a7a18b.webp",
-      "thumbnail": "/media/world-map/art/HighresScreenshot00003-b369a7a18b-thumb.webp",
-      "width": 1280,
-      "height": 720,
-      "sourceWidth": 1280,
-      "sourceHeight": 720,
-      "sha256": "b369a7a18b641da0e8fb6fec34d6e466eb600adf61bcaae446f31c476674ce26",
+      "src": "/media/world-map/art/r96-kesler-pi-salt-road-approach-c225fbd58d.webp",
+      "thumbnail": "/media/world-map/art/r96-kesler-pi-salt-road-approach-c225fbd58d-thumb.webp",
+      "width": 924,
+      "height": 520,
+      "sourceWidth": 924,
+      "sourceHeight": 520,
+      "sha256": "c225fbd58dfebbe30da4c4b5ca82e6e5c4403367f694544fd9063a98947cab79",
       "kind": "in-game",
-      "caption": "Kesler Pi looking toward the shrouded Colossus; 14 Dec (editor-game capture)",
+      "caption": "End of the Salt Road, facing the Kesler Pi hull and its entrance; 30 Dec r96 internal editor-game checkpoint",
       "approved": true
     },
     {
-      "src": "/media/world-map/art/HighresScreenshot00007-2e7b9fff10.webp",
-      "thumbnail": "/media/world-map/art/HighresScreenshot00007-2e7b9fff10-thumb.webp",
-      "width": 1280,
-      "height": 720,
-      "sourceWidth": 1280,
-      "sourceHeight": 720,
-      "sha256": "2e7b9fff10aa7246b79a0b7a96136e20c3553a6315bf03406336c2b060ff4686",
+      "src": "/media/world-map/art/r96-kesler-pi-direct-entry-b0a90c2c76.webp",
+      "thumbnail": "/media/world-map/art/r96-kesler-pi-direct-entry-b0a90c2c76-thumb.webp",
+      "width": 800,
+      "height": 450,
+      "sourceWidth": 800,
+      "sourceHeight": 450,
+      "sha256": "b0a90c2c761a29c8a67bc0ac1376bce2930183e80f105e158843c61c7b7b1d8d",
       "kind": "in-game",
-      "caption": "Bazaar Deck interior; 11 Dec internal capture",
-      "approved": true
-    },
-    {
-      "src": "/media/world-map/art/HighresScreenshot00002-b0a316b8e7.webp",
-      "thumbnail": "/media/world-map/art/HighresScreenshot00002-b0a316b8e7-thumb.webp",
-      "width": 1280,
-      "height": 720,
-      "sourceWidth": 1280,
-      "sourceHeight": 720,
-      "sha256": "b0a316b8e755c9f422ca3873c1df5cbff8dc41b312491c8d76d5947ca7b84277",
-      "kind": "in-game",
-      "caption": "Kesler Pi hull ribs and sails; 14 Dec wide horizon view (editor-game capture)",
+      "caption": "Kesler Pi entrance, opening directly into the hull; 30 Dec r96 internal editor-game checkpoint",
       "approved": true
     }
-  ]
+  ],
+  "note": "30 Dec r96 internal views show the 260-metre hull, gantries and patched canopy, following the A12 painting. The walk from the hull entrance into the interior passed in both directions. Nic’s play acceptance of r96 remains open."
 }

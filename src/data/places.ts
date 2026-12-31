@@ -1,3 +1,10 @@
+import r96hw04 from '../assets/media/r96-havenwood-square-well.png';
+import r96hw02 from '../assets/media/r96-havenwood-square-overview.png';
+import r96ab02 from '../assets/media/r96-aethelburg-south-overlook.png';
+import r96ab04 from '../assets/media/r96-aethelburg-market-plaza.png';
+import r96kp01 from '../assets/media/r96-kesler-pi-dark-hulk.png';
+import r96kp04 from '../assets/media/r96-kesler-pi-salt-road-approach.png';
+import r96kp05 from '../assets/media/r96-kesler-pi-direct-entry.png';
 import previewR90Footbridge from '../assets/media/preview-r90-footbridge.jpg';
 import previewR90HighBridge from '../assets/media/preview-r90-high-bridge.jpg';
 import dec20Shipyards from '../assets/media/dec20-aethelburg-shipyards.jpg';
@@ -28,7 +35,6 @@ import verandaDec14Valley from '../assets/media/veranda-dec14-valley.jpg';
 import combinedDec14Laundry from '../assets/media/combined-dec14-laundry.jpg';
 import coveDec12Square from '../assets/media/cove-dec12-square.jpg';
 import coveDec12Causeway from '../assets/media/cove-dec12-causeway.jpg';
-import citiesKesler from '../assets/media/cities-dec11-kesler.jpg';
 import worldDec11Ridge from '../assets/media/world-dec11-ridge-foot.jpg';
 import act1Dec8Map from '../assets/media/act1-dec8-map.jpg';
 import routeDec7Dock from '../assets/media/route-dec7-cove-dock.jpg';
@@ -74,8 +80,6 @@ import hp1Terrace from '../assets/media/hp1-terrace.jpg';
 import hp1Stair from '../assets/media/hp1-stair-escape.jpg';
 import hp1Lookout from '../assets/media/hp1-lookout-drop.jpg';
 import saltArrival from '../assets/media/salt-road-cp2-arrival.jpg';
-import saltThreshold from '../assets/media/salt-road-cp2-threshold.jpg';
-import saltMouth from '../assets/media/salt-road-cp2-mouth.jpg';
 import saltSpurs from '../assets/media/salt-road-cp2-spurs.jpg';
 import par16Swept from '../assets/media/par16-b6-swept.jpg';
 import par16Reed from '../assets/media/par16-b7-reed-net.jpg';
@@ -87,12 +91,10 @@ import type { ImageMetadata } from 'astro';
 import rexSpawn from '../assets/media/par15-rex-spawn.jpg';
 import rexRefugeReturn from '../assets/media/par15-rex-refuge-return.jpg';
 import rexStairs from '../assets/media/par15-v22-stairs-lookback.jpg';
-import streetArrival from '../assets/media/street-arrival.jpg';
 import streetCentre from '../assets/media/street-centre.jpg';
 import streetGate from '../assets/media/street-gate.jpg';
 import streetLane from '../assets/media/street-lane.jpg';
 import streetBack from '../assets/media/street-looking-back.jpg';
-import courtyardKai from '../assets/media/courtyard-kai-cape.jpg';
 import shopCorner from '../assets/media/shop-corner.jpg';
 import shopWide from '../assets/media/shop-front-wide.jpg';
 import pCourtyard from '../assets/media/painting-courtyard.jpg';
@@ -304,16 +306,20 @@ export const places: Place[] = [
   },
   {
     slug: 'aethelburg', name: 'Aethelburg', status: 'now',
-    statusText: '20 December r35 internal scene work. Short checks pass; art and play acceptance remain open.',
-    image: dec20Shipyards,
-    imageAlt: "Aethelburg shipyard basin below the city, with a timber crane, barges and a broad stair.",
+    statusText: "30 December r96 internal scene work. Connected walking routes pass; art and play acceptance remain open.",
+    image: r96ab02,
+    imageAlt: "Aethelburg spreads beneath a circular limestone citadel, with terracotta roofs, cypresses and an aqueduct to the west.",
     frames: [
+      { src: r96ab02, alt: "Aethelburg spreads beneath a circular limestone citadel, with terracotta roofs, cypresses and an aqueduct to the west.", caption: "30 December r96 internal editor-game view, extracted at 924 by 520 pixels from the retained board. Not in a public download." },
+      { src: r96ab04, alt: "Bunting stretches across the morning market plaza in Aethelburg, with the citadel in the distance.", caption: "30 December r96 internal editor-game view, extracted at 800 by 450 pixels from the retained board. Not in a public download." },
+
       { src: dec20Shipyards, alt: "Aethelburg shipyard basin with a timber crane, barges and drydock sheds.", caption: "20 December r35 internal editor-game checkpoint. Short diagnostic checks pass; final painting match, complete travel and Nic’s play acceptance remain open. Public preview stays at r12." },
       { src: dec20Promenade, alt: "Kai beside the pale sea wall and a lamp on the upper promenade.", caption: "20 December r35 internal editor-game checkpoint. Short diagnostic checks pass; final painting match, complete travel and Nic’s play acceptance remain open. Public preview stays at r12." },{ src: restDec18Merchant, alt: 'A merchant beneath blue awnings behind the Morning Tables.', caption: '17 December r16 internal editor-game view of the retained city garments. Separate package launch passes; barter interaction awaits Nic’s playtest. Public preview stays at r12.' }],
-    body: 'A walled city beneath a bell spire. Morning Tables stand in its square beside blue-awning arcades, trees and pale villas. The valley approach and square are places to visit in the internal build.',
+    body: "A walled city beneath a bell spire and a circular limestone citadel, with aqueducts crossing the valleys beside it. Morning Tables stand in its square. Walking routes connect the city with Havenwood and, along the Salt Road, with Kesler Pi in the internal build.",
     development: {
-      status: '20 December r35 internal editor-game checkpoint. This pass does not establish a new package. Public preview stays at r12; final art, full travel and Nic’s play acceptance remain open.',
-      notes: ["20 December r35 adds Harborfront Shipyards, a quay and Sea Wall Promenade. Short quay and promenade movement checks pass, with no fall-throughs in the sampled collision checks. These editor-game captures do not establish a new package, final art or Nic’s play acceptance. Public preview remains r12.", '17 December internal r15 adds rest at the Morning Tables, pickups and Colonnade Merchant barter; r16 retains the repaired city garments. All sixteen city residents reference the revised garment assets. The inspected merchant view is an editor-game capture, not proof of packaged barter interaction. Both packages launch cleanly; Nic’s playtest and public preview update remain open.', 'The city checkpoint closes the level-pitch table view and full-belfry visual follow-ups. Twenty required development arrivals pass across the combined city package; the legacy Opening Desert destination still fails. The 13 December package carries Nic-approved clothing and stance repairs. Private editor-game checks find all sixteen city residents on authored floors and open dialogue through injected E input; physical keyboard and packaged dialogue remain untested. Continuous ordinary travel and full-route performance remain open.'],
+      status: "30 December r96 internal editor-game checkpoint. Not a new package; final art and Nic’s play acceptance remain open.",
+      notes: [
+        "30 December internal r96 adds the citadel drum and turrets, twin aqueducts, terracotta roof clusters and a turquoise river beneath the bridge. Two full Salt Road round trips between Aethelburg and Kesler Pi completed without falls, blockers or crashes.", "20 December r35 adds Harborfront Shipyards, a quay and Sea Wall Promenade. Short quay and promenade movement checks pass, with no fall-throughs in the sampled collision checks. These editor-game captures do not establish a new package, final art or Nic’s play acceptance. Public preview remains r12.", '17 December internal r15 adds rest at the Morning Tables, pickups and Colonnade Merchant barter; r16 retains the repaired city garments. All sixteen city residents reference the revised garment assets. The inspected merchant view is an editor-game capture, not proof of packaged barter interaction. Both packages launch cleanly; Nic’s playtest and public preview update remain open.', 'The city checkpoint closes the level-pitch table view and full-belfry visual follow-ups. Twenty required development arrivals pass across the combined city package; the legacy Opening Desert destination still fails. The 13 December package carries Nic-approved clothing and stance repairs. Private editor-game checks find all sixteen city residents on authored floors and open dialogue through injected E input; physical keyboard and packaged dialogue remain untested. Continuous ordinary travel and full-route performance remain open.'],
     },
   },
   {
@@ -344,24 +350,26 @@ export const places: Place[] = [
     slug: 'salt-road-trail',
     name: 'The Salt Road and Kesler Pi',
     status: 'now',
-    statusText: "Internal landmark build; Nic’s playtest pending. Demo unchanged.",
-    image: citiesKesler,
-    imageAlt: 'Kai stands on salt flats before Kesler Pi’s hull ribs, sails and windmills.',
+    statusText: "30 December r96 internal build; Nic’s playtest pending.",
+    image: r96kp01,
+    imageAlt: "The dark Kesler Pi hull rises between dunes, with cranes, windmills and a patched canopy above its entrance.",
     frames: [
-      { src: citiesKesler, alt: 'Kai faces hull ribs and sails across the salt flats.', caption: '11 December internal city checkpoint. Fixed live view; packaged launch passes separately. Nic’s playtest pending; Demo 0.1.0 unchanged.' },
+      { src: r96kp01, alt: "The dark Kesler Pi hull rises between dunes, with cranes, windmills and a patched canopy above its entrance.", caption: "30 December r96 internal editor-game view, extracted at 924 by 520 pixels from the retained board. Not in a public download." },
+      { src: r96kp04, alt: "The Salt Road ends in front of the whole Kesler Pi hull, half buried in dunes.", caption: "30 December r96 internal editor-game view, extracted at 924 by 520 pixels from the retained board. Not in a public download." },
+      { src: r96kp05, alt: "A railed causeway leads directly through the entrance into the Kesler Pi hull.", caption: "30 December r96 internal editor-game view, extracted at 800 by 450 pixels from the retained board. Not in a public download." },
+
       { src: m1Salt, alt: 'Kai on the Salt Road with an almost flat olive minimap panel.', caption: 'M1 package. Map controls pass after the arrival transition, but this flat panel exposes missing terrain detail. The map preview does not accept the city artwork.' },
-      { src: saltThreshold, alt: 'The plated Kesler Pi hull and its blocked opening from twenty metres, with a pale patch inside.', caption: 'Checkpoint 2 package. The hull now ends the walk. The opening does not yet match its dark reference.' },
-      { src: saltMouth, alt: 'Kai at the stopping point facing a lit lilac recess and visible back wall.', caption: 'The actual centre push test. The blocker holds; the cap still reads as a lit alcove. Collision success does not accept the artwork.' },
       { src: saltSpurs, alt: 'Looking east from the threshold along the trail, with four buried hull spurs on both sides.', caption: 'Checkpoint 2 package. Four spurs are visible from this end. This view shows the field, not a finished match to the skyline-and-spurs painting.' },
     ],
-    body: "A desert trail reaches Kesler Pi’s rusted hull ribs, sails and windmills. Stilt causeways lead toward a shaded bazaar deck above the salt flat. This internal landmark still needs Nic’s walk.",
+    body: "The Salt Road runs from Aethelburg across the desert to Kesler Pi, a dark, self-contained mechanical hulk half buried in dunes. A causeway leads directly through the hull entrance into its interior.",
     development: {
-      status: "13 December internal package carries approved city clothing and stance repairs, with clean launch. Built and packaged; not accepted until Nic has played it. Demo 0.1.0 unchanged.",
+      status: "30 December r96 internal editor-game checkpoint. Not a new package; Nic’s play acceptance remains open. Earlier development notes below describe their dated checkpoints.",
       notes: [
-        "11 December reviewed city package adds Kesler Pi causeways and bazaar deck, plus Aethelburg’s Morning Tables and spire. Twenty required development arrivals pass; legacy Opening Desert still fails. Clean packaged launch passes. The 13 December package carries Nic-approved clothing and stance repairs. Private editor-game checks find all sixteen city residents on authored floors and open dialogue through injected E input; physical keyboard and packaged dialogue remain untested. Continuous travel and performance remain open. Earlier notes below describe their dated checkpoints.",
+        "The r95 rebuild removed the former outer area around Kesler Pi and connected the hull entrance directly to the existing interior. The 30 December r96 pass deepened the hull’s dark colours and banked dunes against its sides. Two full Salt Road round trips and the walk between the hull entrance and interior passed in both directions.",
+        "11 December reviewed city package adds the earlier Kesler Pi layout, plus Aethelburg’s Morning Tables and spire. Twenty required development arrivals pass; legacy Opening Desert still fails. Clean packaged launch passes. The 13 December package carries Nic-approved clothing and stance repairs. Private editor-game checks find all sixteen city residents on authored floors and open dialogue through injected E input; physical keyboard and packaged dialogue remain untested. Continuous travel and performance remain open. Earlier notes below describe their dated checkpoints.",
         "9 December internal package retains the 25-tile southwest branch. The landscape review clears the earlier dome, wedge and cliff-slab overlaps, with five sampled joins crossed and new groves, buttes and cairns. Eight new Areas arrivals pass live checks; the legacy Opening Desert arrival still fails. Continuous packaged travel and final painting acceptance remain open. No Kesler Pi interior; Demo 0.1.0 unchanged.",
         "M1, 9 November: the map opens, pans, zooms, centres and closes in the corrected Salt Road check. The flat olive panel lacks useful local detail. Internal preview only; the timing budget remains failed and Demo 0.1.0 is unchanged.",
-        "The Salt Road now reaches a near hull wall, past five buried spurs. The Kesler Pi threshold is an approach marker, not a destination in the picker, and the opening is blocked with no playable interior behind it. The packaged check enters Salt Road, returns to the courtyard, and saves only after that return.",
+        "Earlier Checkpoint 2: The Salt Road reached a near hull wall, past five buried spurs. At that checkpoint the Kesler Pi opening was blocked. The packaged check enters Salt Road, returns to the courtyard, and saves only after that return.",
         "A separate automated walk reaches sixteen targets without a sea catch or fall; a twenty-second centre push stops at the mouth. These are bounded checks, not a human walk or proof against every side approach. Broad arches replace the thin ribs, hard corridor outlines are removed and the oasis palms and wall are easier to see.",
         "Pink bands, weak oasis water, the straight route and a far-view ground crease remain. The lit lilac cap and regular wall silhouette still differ from the paintings. The reviewer passed the playable checkpoint with findings; Nic has withheld acceptance until he walks it.",
         "Kesler Pi remains distinct from Zephyr. At that checkpoint the Opening Desert had no walking link here, and the High Pass sightline and city marker remain parked.",
@@ -372,16 +380,18 @@ export const places: Place[] = [
     slug: 'courtyard',
     name: 'The courtyard',
     status: 'built',
-    statusText: "Playable in the public demo.",
-    image: streetArrival,
-    imageAlt: 'Kai walks into the courtyard with the five townsfolk standing around the well and the shop.',
+    statusText: "Courtyard in the public demo; pictured view is the 30 December r96 internal checkpoint.",
+    image: r96hw04,
+    imageAlt: "Pale paving surrounds the carved Havenwood well beneath its wrought-iron arch, with marigold flowerbeds and a resident beside a lantern.",
     painting: pCourtyard,
     frames: [
+      { src: r96hw04, alt: "Pale paving surrounds the carved Havenwood well beneath its wrought-iron arch, with marigold flowerbeds and a resident beside a lantern.", caption: "30 December r96 internal editor-game view, extracted at 924 by 520 pixels from the retained board. Not in a public download." },
+      { src: r96hw02, alt: "Havenwood square seen from above, with the harbour market beyond the bay.", caption: "30 December r96 internal editor-game view, extracted at 924 by 520 pixels from the retained board. Not in a public download." },
+
       { src: restDec18Night, alt: 'Kai and the Well Woman stand beneath dark courtyard windows under a starry night sky.', caption: '17 December r16 internal editor-game view. Night windows still read dark blue-grey; the material change is not a verified visual fix. Public preview stays at r12.' },
       { src: act1Dec8Map, alt: 'Two atlas panels show the southwest terrain branch and the Cove and Havenwood basin.', caption: '8 December internal integration checkpoint: reviewed atlas preview, not live map controls. The package loads 43 points of interest across six territories. Blocky basin pixels and sheet borders remain; Nic’s playtest and live systems checks are pending. Demo 0.1.0 unchanged.' },
       { src: m1Courtyard, alt: 'Kai in the courtyard with the new minimap at upper left.', caption: 'Internal M1 package, 9 November. Courtyard map controls pass in the corrected check; draw-time budget and map detail remain open. Not in Demo 0.1.0.' },
       { src: rexSpawn, alt: 'Rex beside Kai in the courtyard after normal startup.', caption: 'Rex at normal startup in the par15 Development package, 1 November. A bounded companion checkpoint; not a new public demo or final art acceptance.' },
-      { src: courtyardKai, alt: 'Kai from behind, cape blowing, with the Shopkeeper and Child in the courtyard.', caption: 'Late afternoon in the courtyard. The painted sky replaces the atmosphere beyond two kilometres.' },
       { src: shopCorner, alt: 'Kai and the Shopkeeper at the shop corner under the blue awning.', caption: 'The shop corner, where the look was decided.' },
       { src: shopWide, alt: 'Wide view of the shop front and the arched gate.', caption: 'Shop front and the gate to the street.' },
     ],
@@ -389,6 +399,7 @@ export const places: Place[] = [
     development: {
       status: "In the build. The first place, where every look test happens.",
       notes: [
+        "30 December internal r96 adds the carved stone well collar, wrought-iron arch and marigold flowerbeds around the courtyard well. The remaining frames record older checkpoints.",
         '17 December internal r15 adds courtyard rest and time selection. r16 changes the night-window material, but the recorded courtyard windows still look dark; the repair remains open. Both internal packages launch cleanly. Ordinary rest, clock transitions and Nic’s acceptance await play; public preview 0.2.0 stays at r12.',
         "10 December, later internal checkpoints: the cloud-shrouded Colossus and revised Ridge Hound pass fixed-view review and a clean packaged launch. An earlier package adds an elevated battle camera, eighteen ambient adults across six routes, G1 Roadside Rest in Areas and one hundred opened interior terrain boundaries. Nic’s battle, continuous walk, resident grounding and hound motion checks remain open; no new full-route performance result. Built and packaged; not accepted until Nic has played it. Demo 0.1.0 unchanged.",
         "10 December: thirty sound clips load in the internal package’s clean audio-enabled launch, with the Havenwood and Cove ambience active. Surface footsteps, regional crossfades and event cues are wired in; Nic’s listening playtest must judge timing and balance. No active music, no new public demo, and no new visual acceptance.",

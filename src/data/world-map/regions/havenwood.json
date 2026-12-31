@@ -17,6 +17,18 @@
   "showFromZoom": 1,
   "art": [
     {
+      "src": "/media/world-map/art/havenwood-town-v3-b7c193af36.webp",
+      "thumbnail": "/media/world-map/art/havenwood-town-v3-b7c193af36-thumb.webp",
+      "width": 1280,
+      "height": 720,
+      "sourceWidth": 1280,
+      "sourceHeight": 720,
+      "sha256": "b7c193af361c271d004a0fd2a62e8bcfeb093576df3f8894aaca5e9941916a72",
+      "kind": "concept",
+      "caption": "Havenwood, v3 painting",
+      "approved": true
+    },
+    {
       "src": "/media/world-map/art/HW-V01-artisan-lane-workshops-62bafee99c.webp",
       "thumbnail": "/media/world-map/art/HW-V01-artisan-lane-workshops-62bafee99c-thumb.webp",
       "width": 1344,
@@ -62,18 +74,6 @@
       "sha256": "c158ced07fb81dcd40f69facbf7e7bc5be35e0dfaa44831b3268ff51c0f0e534",
       "kind": "concept",
       "caption": "Mill stream bridge at golden hour; 20 Dec concept study",
-      "approved": true
-    },
-    {
-      "src": "/media/world-map/art/havenwood-town-v3-b7c193af36.webp",
-      "thumbnail": "/media/world-map/art/havenwood-town-v3-b7c193af36-thumb.webp",
-      "width": 1280,
-      "height": 720,
-      "sourceWidth": 1280,
-      "sourceHeight": 720,
-      "sha256": "b7c193af361c271d004a0fd2a62e8bcfeb093576df3f8894aaca5e9941916a72",
-      "kind": "concept",
-      "caption": "Havenwood, v3 painting",
       "approved": true
     },
     {
@@ -137,6 +137,30 @@
       "approved": true
     },
     {
+      "src": "/media/world-map/art/r96-havenwood-square-well-915324fa8a.webp",
+      "thumbnail": "/media/world-map/art/r96-havenwood-square-well-915324fa8a-thumb.webp",
+      "width": 924,
+      "height": 520,
+      "sourceWidth": 924,
+      "sourceHeight": 520,
+      "sha256": "915324fa8aff586730aba001efffb08666c1e8967986a994b8771a98f5715aae",
+      "kind": "in-game",
+      "caption": "Havenwood square well and marigold flowerbeds; 30 Dec r96 internal editor-game checkpoint",
+      "approved": true
+    },
+    {
+      "src": "/media/world-map/art/r96-havenwood-square-overview-43181f4643.webp",
+      "thumbnail": "/media/world-map/art/r96-havenwood-square-overview-43181f4643-thumb.webp",
+      "width": 924,
+      "height": 520,
+      "sourceWidth": 924,
+      "sourceHeight": 520,
+      "sha256": "43181f4643e7831d5cff06ff38beb5619a6390f21b98d0740fd1fab50db2dced",
+      "kind": "in-game",
+      "caption": "Havenwood square above the bay and harbour market; 30 Dec r96 internal editor-game checkpoint",
+      "approved": true
+    },
+    {
       "src": "/media/world-map/art/HighresScreenshot00006-5826cea9a3.webp",
       "thumbnail": "/media/world-map/art/HighresScreenshot00006-5826cea9a3-thumb.webp",
       "width": 1600,
@@ -182,18 +206,6 @@
       "sha256": "d9f255fcbf24fa86195af3107ef89083e6cac002d425610501d3a386abf92c2d",
       "kind": "in-game",
       "caption": "Trimmed North High Spans above the harbour market; 20 Dec r34 internal editor-game checkpoint, not final art or play acceptance",
-      "approved": true
-    },
-    {
-      "src": "/media/world-map/art/courtyard-kai-cape-c7a31d9ed5.webp",
-      "thumbnail": "/media/world-map/art/courtyard-kai-cape-c7a31d9ed5-thumb.webp",
-      "width": 2048,
-      "height": 1152,
-      "sourceWidth": 2400,
-      "sourceHeight": 1350,
-      "sha256": "c7a31d9ed571680d76cae114dd79291cd7a226fd39c194dc75eda4660a042a20",
-      "kind": "in-game",
-      "caption": "Courtyard with Kai, the Shopkeeper and Child",
       "approved": true
     },
     {
@@ -354,5 +366,5 @@
     }
   ],
   "mobileLabel": "Havenwood",
-  "note": "20 Dec r34/r35 internal views show the flat Harbour Water Market, trimmed North High Spans, Pack 3 Artisan Lane and Meadow Shrine Overlook. The bakery interior and mill-stream paintings remain concept studies. Short checks pass; a full walk, final painting match and Nic’s play acceptance remain open. Public preview stays at r12."
+  "note": "30 Dec r96 internal views show the town square with its carved stone well, wrought-iron arch and marigold flowerbeds, following the Havenwood v3 painting. Earlier r34/r35 views show the flat Harbour Water Market, trimmed North High Spans, Pack 3 Artisan Lane and Meadow Shrine Overlook. The bakery interior and mill-stream paintings remain concept studies. The walking route between Havenwood and Aethelburg passed checks in both directions; Nic’s play acceptance of r96 remains open."
 }

@@ -6,31 +6,34 @@ The Shadow Country SC-V01–04 refresh was approved for site publication by Nic 
 
 Nic approved the reviewed 20 December r29–r35 site refresh for commit, push and deployment ("psuh deploy etc"). `approvedDec20Update` records this scope. It adds 32 fresh concept studies and 20 full-resolution internal editor-game captures (1600 × 900), using original frames behind the supplied r34/r35 boards rather than board crops. Recent studies are not new canon locks. Neo-Veridia’s Garden Citadel study differs from its locked Molten Stopped Foundry canon; the latter remains primary. Ferrus game images are continent prototypes, not proof that Neo-Veridia or Rustwater is built.
 
+The 30 December r96 refresh is local review only; `r96LocalUpdate` in the manifest records that scope. Its standalone region captures are no longer available, so seven clean game frames were extracted from the lossless `evidence/r96-painting-match-20261230/BOARD-R96.png`, excluding all labels, borders and padding. The extracted PNGs are stored in `src/assets/media/`; manifest entries retain the board checksum and crop coordinates. Superseded game views were removed from the Havenwood, Aethelburg and Kesler Pi panels, including all earlier Kesler Pi game captures. Their previously generated web files remain as history, as with earlier refreshes.
+
 Roots: `project` = Chimera repo; `site` = site repo; `drive` = staged `Freelance/.coop-shots/world-map-design/drive-art`; `evidence` = external `Chimera/evidence/round6`. Exact source paths, captions and generated checksums are retained in `tools/world-map-assets.json` and the region JSON records.
 
 Base: `project/fresh-game/concepts/2026-12-17-world-map/candidates/WM-A1-world-base-map-v3.png` (4096 × 3072), SHA-256 `3c40bc4c6864231e11a5964135d9c5bf9b848cbb7821a33f016dad59c9473819`. Web preview 1200 px, zoom image 4096 px.
 
-219 region selections from 208 unique sources. Each source has a 720 px thumbnail and a lightbox copy at up to 2048 px without enlargement. The map and art files, including retained history, occupy about 54.7 MiB. Initial map request is about 198 KB; the 1.6 MB full map loads after zoom passes 1.3×. Gallery art loads when its panel opens.
+220 region selections from 208 unique sources. Each source has a 720 px thumbnail and a lightbox copy at up to 2048 px without enlargement. The map and art files, including retained history, occupy about 54.7 MiB. Initial map request is about 198 KB; the 1.6 MB full map loads after zoom passes 1.3×. Gallery art loads when its panel opens.
 
 ## Havenwood (`havenwood`)
 
-10 concept / 18 in-game. built; canon.
+10 concept / 19 in-game. built; canon.
 
+- **concept**: `project/canon/havenwood-town/art/havenwood-town-v3.png` — Havenwood, v3 painting
 - **concept**: `project/fresh-game/art/havenwood-deep-v1/HW-V01-artisan-lane-workshops.png` — Artisan Lane and workshops; 20 Dec concept study
 - **concept**: `project/fresh-game/art/havenwood-deep-v1/HW-V02-meadow-shrine-overlook.png` — Meadow Shrine Overlook; 20 Dec concept study
 - **concept**: `project/fresh-game/art/havenwood-deep-v1/HW-V03-village-bakery-hearth-interior.png` — Village bakery and hearth interior; 20 Dec concept study
 - **concept**: `project/fresh-game/art/havenwood-deep-v1/HW-V04-golden-hour-mill-stream-bridge.png` — Mill stream bridge at golden hour; 20 Dec concept study
-- **concept**: `project/canon/havenwood-town/art/havenwood-town-v3.png` — Havenwood, v3 painting
 - **concept**: `site/src/assets/media/painting-courtyard-concept.jpg` — The Havenwood courtyard, concept painting
 - **concept**: `project/fresh-game/concepts/2026-12-17-havenwood-canal-quarter/01-canal-market-establishing.png` — Canal market, establishing candidate
 - **concept**: `project/fresh-game/concepts/2026-12-17-havenwood-canal-quarter/02-bridge-street-market-eyelevel.png` — Bridge street market, candidate
 - **concept**: `project/fresh-game/concepts/2026-12-17-havenwood-canal-quarter/03-canal-toll-gate-lock.png` — Canal toll gate and lock, candidate
 - **concept**: `project/docs/concepts/2026-09-06-havenwood-3d-direction.png` — Havenwood, earlier 3D direction
+- **in-game**: `site/src/assets/media/r96-havenwood-square-well.png` — Havenwood square well and marigold flowerbeds; 30 Dec r96 internal editor-game checkpoint
+- **in-game**: `site/src/assets/media/r96-havenwood-square-overview.png` — Havenwood square above the bay and harbour market; 30 Dec r96 internal editor-game checkpoint
 - **in-game**: `evidence/r35-ab10-hw03-kc01-20261220/warm-verify-user/Saved/Screenshots/MacEditor/HighresScreenshot00006.png` — Havenwood Pack 3, Artisan Lane; 20 Dec r35 internal editor-game checkpoint, not final art or play acceptance
 - **in-game**: `evidence/r35-ab10-hw03-kc01-20261220/warm-verify-user/Saved/Screenshots/MacEditor/HighresScreenshot00009.png` — Havenwood Pack 3, Meadow Shrine Overlook; 20 Dec r35 internal editor-game checkpoint, not final art or play acceptance
 - **in-game**: `evidence/r34-harbour-water-market-20261220/warm-verify-user/Saved/Screenshots/MacEditor/HighresScreenshot00001.png` — Flat Harbour Water Market, canal islands and bridges; 20 Dec r34 internal editor-game checkpoint, not final art or play acceptance
 - **in-game**: `evidence/r34-harbour-water-market-20261220/warm-verify-user/Saved/Screenshots/MacEditor/HighresScreenshot00002.png` — Trimmed North High Spans above the harbour market; 20 Dec r34 internal editor-game checkpoint, not final art or play acceptance
-- **in-game**: `site/src/assets/media/courtyard-kai-cape.jpg` — Courtyard with Kai, the Shopkeeper and Child
 - **in-game**: `site/src/assets/media/harbour-kai.jpg` — Kai on the harbour quay
 - **in-game**: `evidence/r13-weather-daynight-20261217/run-r13b/daynight-user/Saved/Screenshots/MacEditor/HighresScreenshot00000.png` — Trail arch at rose-gold dawn, 05:55; 17 Dec r13 (editor-game capture)
 - **in-game**: `evidence/r13-weather-daynight-20261217/run-r13b/daynight-user/Saved/Screenshots/MacEditor/HighresScreenshot00001.png` — Havenwood Gate Veranda at sunset; 17 Dec r13 (editor-game capture)
@@ -138,7 +141,7 @@ Base: `project/fresh-game/concepts/2026-12-17-world-map/candidates/WM-A1-world-b
 
 ## The Salt Road (`salt-road`)
 
-5 concept / 2 in-game. partial; canon.
+5 concept / 3 in-game. partial; canon.
 
 - **concept**: `project/canon/salt-road/art/salt-road-v3.png` — salt road v3, concept painting
 - **concept**: `project/canon/salt-road/art/04-the-salt-road.png` — 04 the salt road, concept painting
@@ -147,10 +150,11 @@ Base: `project/fresh-game/concepts/2026-12-17-world-map/candidates/WM-A1-world-b
 - **concept**: `project/fresh-game/concepts/2026-11-04-round-1-desert/candidates/C3-salt-road-walkup.png` — Salt Road walkup C3, concept candidate
 - **in-game**: `site/src/assets/media/salt-road-cp2-spurs.jpg` — Salt Road trail with buried hull spurs
 - **in-game**: `evidence/r15-world-pop-20261217/run-r15d/visual-user/Saved/Screenshots/MacEditor/HighresScreenshot00004.png` — Silent Guard on the salt flats; 17 Dec r15d editor-game capture
+- **in-game**: `site/src/assets/media/r96-kesler-pi-salt-road-approach.png` — End of the Salt Road, facing the Kesler Pi hull and its entrance; 30 Dec r96 internal editor-game checkpoint
 
 ## Kesler Pi (`kesler-pi`)
 
-11 concept / 4 in-game. partial; canon.
+11 concept / 3 in-game. partial; canon.
 
 - **concept**: `project/fresh-game/concepts/2026-11-04-round-1-desert/candidates/A12-city-exterior.png` — Kesler Pi, A12 city exterior; Nic’s pick, 5 Nov
 - **concept**: `project/fresh-game/concepts/2026-11-04-round-1-desert/candidates/A1-city-exterior.png` — A1 city exterior, concept candidate
@@ -163,10 +167,9 @@ Base: `project/fresh-game/concepts/2026-12-17-world-map/candidates/WM-A1-world-b
 - **concept**: `project/fresh-game/concepts/2026-12-08-round-6-art/kesler-pi/KP-I2-bilge-descent.png` — KP-I2-bilge-descent, interior concept candidate
 - **concept**: `project/fresh-game/concepts/2026-12-11-round-6-art/cities/DPC-01.png` — DPC-01, city concept candidate
 - **concept**: `project/fresh-game/concepts/2026-12-11-round-6-art/cities/DPC-02.png` — DPC-02, city concept candidate
-- **in-game**: `evidence/kesler-pi-20261211/run-r2/shots-user/Saved/Screenshots/MacEditor/HighresScreenshot00001.png` — Kai facing Kesler Pi; 11 Dec full-size capture; development overlay retained
-- **in-game**: `evidence/r11-polish-20261214/run-final-r11/world-user/Saved/Screenshots/MacEditor/HighresScreenshot00003.png` — Kesler Pi looking toward the shrouded Colossus; 14 Dec (editor-game capture)
-- **in-game**: `evidence/m2ws-citizens-20261211/run-r8/shots-user/Saved/Screenshots/MacEditor/HighresScreenshot00007.png` — Bazaar Deck interior; 11 Dec internal capture
-- **in-game**: `evidence/r11-polish-20261214/run-final-r11/world-user/Saved/Screenshots/MacEditor/HighresScreenshot00002.png` — Kesler Pi hull ribs and sails; 14 Dec wide horizon view (editor-game capture)
+- **in-game**: `site/src/assets/media/r96-kesler-pi-dark-hulk.png` — Kesler Pi, a dark mechanical hulk half buried in dunes; 30 Dec r96 internal editor-game checkpoint
+- **in-game**: `site/src/assets/media/r96-kesler-pi-salt-road-approach.png` — End of the Salt Road, facing the Kesler Pi hull and its entrance; 30 Dec r96 internal editor-game checkpoint
+- **in-game**: `site/src/assets/media/r96-kesler-pi-direct-entry.png` — Kesler Pi entrance, opening directly into the hull; 30 Dec r96 internal editor-game checkpoint
 
 ## Zephyr (`zephyr`)
 
@@ -176,8 +179,9 @@ Base: `project/fresh-game/concepts/2026-12-17-world-map/candidates/WM-A1-world-b
 
 ## Aethelburg (`aethelburg`)
 
-9 concept / 5 in-game. partial; canon.
+10 concept / 4 in-game. partial; canon.
 
+- **concept**: `project/art/aethelburg-v2/AB-V01-grand-skyline.png` — Aethelburg grand skyline, AB-V01 painting
 - **concept**: `project/fresh-game/art/aethelburg-harbor-v1/AB-V09-harborfront-shipyards.png` — Harborfront Shipyards; 20 Dec concept study
 - **concept**: `project/fresh-game/art/aethelburg-harbor-v1/AB-V10-sea-wall-promenade-arches.png` — Sea Wall Promenade and arches; 20 Dec concept study
 - **concept**: `project/fresh-game/art/aethelburg-harbor-v1/AB-V11-customs-archway-fishmarket.png` — Customs archway and fishmarket; 20 Dec concept study
@@ -187,11 +191,10 @@ Base: `project/fresh-game/concepts/2026-12-17-world-map/candidates/WM-A1-world-b
 - **concept**: `project/fresh-game/concepts/2026-12-11-round-6-art/cities/AB-01.png` — AB-01, city concept candidate
 - **concept**: `project/fresh-game/concepts/2026-12-11-round-6-art/cities/AB-02.png` — AB-02, city concept candidate
 - **concept**: `project/fresh-game/concepts/2026-12-11-round-6-art/cities/AB-SQUARE-01.png` — AB-SQUARE-01, city concept candidate
+- **in-game**: `site/src/assets/media/r96-aethelburg-south-overlook.png` — Aethelburg from the south overlook, with the citadel and western aqueduct; 30 Dec r96 internal editor-game checkpoint
+- **in-game**: `site/src/assets/media/r96-aethelburg-market-plaza.png` — Aethelburg morning market plaza beneath the citadel; 30 Dec r96 internal editor-game checkpoint
 - **in-game**: `evidence/r35-ab10-hw03-kc01-20261220/warm-verify-user/Saved/Screenshots/MacEditor/HighresScreenshot00000.png` — Aethelburg Harborfront Shipyards; 20 Dec r35 internal editor-game checkpoint, not final art or play acceptance
 - **in-game**: `evidence/r35-ab10-hw03-kc01-20261220/warm-verify-user/Saved/Screenshots/MacEditor/HighresScreenshot00005.png` — Kai on the Sea Wall Promenade; 20 Dec r35 internal editor-game checkpoint, not final art or play acceptance
-- **in-game**: `evidence/kesler-pi-20261211/run-r2/shots-user/Saved/Screenshots/MacEditor/HighresScreenshot00005.png` — Aethelburg valley approach, full-size hero; 11 Dec editor-game capture
-- **in-game**: `evidence/kesler-pi-20261211/run-r2/shots-user/Saved/Screenshots/MacEditor/HighresScreenshot00004.png` — Morning tables, full-size capture; 11 Dec editor-game capture
-- **in-game**: `evidence/r11-polish-20261214/run-final-r11/world-user/Saved/Screenshots/MacEditor/HighresScreenshot00000.png` — Veranda arch toward Aethelburg; 14 Dec editor-game capture
 
 ## Osnis (`osnis`)
 

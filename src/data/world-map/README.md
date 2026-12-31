@@ -73,3 +73,7 @@ node tools/prep-world-map.mjs --regions havenwood,cove,aethelburg,neo-veridia,ru
 ```
 
 The old radar-chart placement remains undecided. Rustwater stays on Ferrus Magna. Whisperwind and the locked base painting are untouched. The approval covers this reviewed site set only, not future art or a new game package.
+
+## 30 December local r96 refresh
+
+Prepared for Nic’s review on a separate local branch; not approved for publication. Havenwood, Aethelburg and Kesler Pi lead their Concept vs. in-game comparisons with the r96 target paintings and matching r96 game captures. Kesler Pi now describes the dark, self-contained, half-buried hulk with direct entry. The Salt Road gains the approach to that entrance. The standalone r96 region captures were no longer available; clean crops from the lossless board are stored under `src/assets/media/r96-*.png` and also supply the linked place records. See [ASSETS.md](./ASSETS.md). Many older original sources are no longer on the external drive, so this refresh generated only the new web images and preserved existing ones.

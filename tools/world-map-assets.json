@@ -10,6 +10,14 @@
       "region": "havenwood",
       "kind": "concept",
       "root": "project",
+      "source": "canon/havenwood-town/art/havenwood-town-v3.png",
+      "caption": "Havenwood, v3 painting",
+      "approved": true
+    },
+    {
+      "region": "havenwood",
+      "kind": "concept",
+      "root": "project",
       "source": "fresh-game/art/havenwood-deep-v1/HW-V01-artisan-lane-workshops.png",
       "caption": "Artisan Lane and workshops; 20 Dec concept study",
       "approved": true
@@ -36,14 +44,6 @@
       "root": "project",
       "source": "fresh-game/art/havenwood-deep-v1/HW-V04-golden-hour-mill-stream-bridge.png",
       "caption": "Mill stream bridge at golden hour; 20 Dec concept study",
-      "approved": true
-    },
-    {
-      "region": "havenwood",
-      "kind": "concept",
-      "root": "project",
-      "source": "canon/havenwood-town/art/havenwood-town-v3.png",
-      "caption": "Havenwood, v3 painting",
       "approved": true
     },
     {
@@ -89,6 +89,46 @@
     {
       "region": "havenwood",
       "kind": "in-game",
+      "root": "site",
+      "source": "src/assets/media/r96-havenwood-square-well.png",
+      "caption": "Havenwood square well and marigold flowerbeds; 30 Dec r96 internal editor-game checkpoint",
+      "approved": true,
+      "boardSource": {
+        "root": "evidence",
+        "source": "r96-painting-match-20261230/BOARD-R96.png",
+        "sha256": "77f9a4cf926600a176f2f67a54d50f432a54fd401984294816ba9484bc0c96f4",
+        "view": "hw-04-f8-arrival",
+        "crop": [
+          1932,
+          204,
+          924,
+          520
+        ]
+      }
+    },
+    {
+      "region": "havenwood",
+      "kind": "in-game",
+      "root": "site",
+      "source": "src/assets/media/r96-havenwood-square-overview.png",
+      "caption": "Havenwood square above the bay and harbour market; 30 Dec r96 internal editor-game checkpoint",
+      "approved": true,
+      "boardSource": {
+        "root": "evidence",
+        "source": "r96-painting-match-20261230/BOARD-R96.png",
+        "sha256": "77f9a4cf926600a176f2f67a54d50f432a54fd401984294816ba9484bc0c96f4",
+        "view": "hw-02-square-west-high",
+        "crop": [
+          2880,
+          204,
+          924,
+          520
+        ]
+      }
+    },
+    {
+      "region": "havenwood",
+      "kind": "in-game",
       "root": "evidence",
       "source": "r35-ab10-hw03-kc01-20261220/warm-verify-user/Saved/Screenshots/MacEditor/HighresScreenshot00006.png",
       "caption": "Havenwood Pack 3, Artisan Lane; 20 Dec r35 internal editor-game checkpoint, not final art or play acceptance",
@@ -116,14 +156,6 @@
       "root": "evidence",
       "source": "r34-harbour-water-market-20261220/warm-verify-user/Saved/Screenshots/MacEditor/HighresScreenshot00002.png",
       "caption": "Trimmed North High Spans above the harbour market; 20 Dec r34 internal editor-game checkpoint, not final art or play acceptance",
-      "approved": true
-    },
-    {
-      "region": "havenwood",
-      "kind": "in-game",
-      "root": "site",
-      "source": "src/assets/media/courtyard-kai-cape.jpg",
-      "caption": "Courtyard with Kai, the Shopkeeper and Child",
       "approved": true
     },
     {
@@ -775,6 +807,26 @@
       "approved": true
     },
     {
+      "region": "salt-road",
+      "kind": "in-game",
+      "root": "site",
+      "source": "src/assets/media/r96-kesler-pi-salt-road-approach.png",
+      "caption": "End of the Salt Road, facing the Kesler Pi hull and its entrance; 30 Dec r96 internal editor-game checkpoint",
+      "approved": true,
+      "boardSource": {
+        "root": "evidence",
+        "source": "r96-painting-match-20261230/BOARD-R96.png",
+        "sha256": "77f9a4cf926600a176f2f67a54d50f432a54fd401984294816ba9484bc0c96f4",
+        "view": "kp-04-salt-road-approach",
+        "crop": [
+          2880,
+          1488,
+          924,
+          520
+        ]
+      }
+    },
+    {
       "region": "kesler-pi",
       "kind": "concept",
       "root": "project",
@@ -865,34 +917,62 @@
     {
       "region": "kesler-pi",
       "kind": "in-game",
-      "root": "evidence",
-      "source": "kesler-pi-20261211/run-r2/shots-user/Saved/Screenshots/MacEditor/HighresScreenshot00001.png",
-      "caption": "Kai facing Kesler Pi; 11 Dec full-size capture; development overlay retained",
-      "approved": true
+      "root": "site",
+      "source": "src/assets/media/r96-kesler-pi-dark-hulk.png",
+      "caption": "Kesler Pi, a dark mechanical hulk half buried in dunes; 30 Dec r96 internal editor-game checkpoint",
+      "approved": true,
+      "boardSource": {
+        "root": "evidence",
+        "source": "r96-painting-match-20261230/BOARD-R96.png",
+        "sha256": "77f9a4cf926600a176f2f67a54d50f432a54fd401984294816ba9484bc0c96f4",
+        "view": "kp-01-side-nw-A12",
+        "crop": [
+          1932,
+          1488,
+          924,
+          520
+        ]
+      }
     },
     {
       "region": "kesler-pi",
       "kind": "in-game",
-      "root": "evidence",
-      "source": "r11-polish-20261214/run-final-r11/world-user/Saved/Screenshots/MacEditor/HighresScreenshot00003.png",
-      "caption": "Kesler Pi looking toward the shrouded Colossus; 14 Dec (editor-game capture)",
-      "approved": true
+      "root": "site",
+      "source": "src/assets/media/r96-kesler-pi-salt-road-approach.png",
+      "caption": "End of the Salt Road, facing the Kesler Pi hull and its entrance; 30 Dec r96 internal editor-game checkpoint",
+      "approved": true,
+      "boardSource": {
+        "root": "evidence",
+        "source": "r96-painting-match-20261230/BOARD-R96.png",
+        "sha256": "77f9a4cf926600a176f2f67a54d50f432a54fd401984294816ba9484bc0c96f4",
+        "view": "kp-04-salt-road-approach",
+        "crop": [
+          2880,
+          1488,
+          924,
+          520
+        ]
+      }
     },
     {
       "region": "kesler-pi",
       "kind": "in-game",
-      "root": "evidence",
-      "source": "m2ws-citizens-20261211/run-r8/shots-user/Saved/Screenshots/MacEditor/HighresScreenshot00007.png",
-      "caption": "Bazaar Deck interior; 11 Dec internal capture",
-      "approved": true
-    },
-    {
-      "region": "kesler-pi",
-      "kind": "in-game",
-      "root": "evidence",
-      "source": "r11-polish-20261214/run-final-r11/world-user/Saved/Screenshots/MacEditor/HighresScreenshot00002.png",
-      "caption": "Kesler Pi hull ribs and sails; 14 Dec wide horizon view (editor-game capture)",
-      "approved": true
+      "root": "site",
+      "source": "src/assets/media/r96-kesler-pi-direct-entry.png",
+      "caption": "Kesler Pi entrance, opening directly into the hull; 30 Dec r96 internal editor-game checkpoint",
+      "approved": true,
+      "boardSource": {
+        "root": "evidence",
+        "source": "r96-painting-match-20261230/BOARD-R96.png",
+        "sha256": "77f9a4cf926600a176f2f67a54d50f432a54fd401984294816ba9484bc0c96f4",
+        "view": "kp-05-portal-close",
+        "crop": [
+          2942,
+          2102,
+          800,
+          450
+        ]
+      }
     },
     {
       "region": "zephyr",
@@ -908,6 +988,14 @@
       "root": "drive",
       "source": "four-regions/crops/four-regions-shifting-wastes-zephyr.png",
       "caption": "Early four-regions panel: Shifting Wastes / Zephyr; shared concept",
+      "approved": true
+    },
+    {
+      "region": "aethelburg",
+      "kind": "concept",
+      "root": "project",
+      "source": "art/aethelburg-v2/AB-V01-grand-skyline.png",
+      "caption": "Aethelburg grand skyline, AB-V01 painting",
       "approved": true
     },
     {
@@ -985,6 +1073,46 @@
     {
       "region": "aethelburg",
       "kind": "in-game",
+      "root": "site",
+      "source": "src/assets/media/r96-aethelburg-south-overlook.png",
+      "caption": "Aethelburg from the south overlook, with the citadel and western aqueduct; 30 Dec r96 internal editor-game checkpoint",
+      "approved": true,
+      "boardSource": {
+        "root": "evidence",
+        "source": "r96-painting-match-20261230/BOARD-R96.png",
+        "sha256": "77f9a4cf926600a176f2f67a54d50f432a54fd401984294816ba9484bc0c96f4",
+        "view": "ab-02-overlook-v01-s",
+        "crop": [
+          2880,
+          846,
+          924,
+          520
+        ]
+      }
+    },
+    {
+      "region": "aethelburg",
+      "kind": "in-game",
+      "root": "site",
+      "source": "src/assets/media/r96-aethelburg-market-plaza.png",
+      "caption": "Aethelburg morning market plaza beneath the citadel; 30 Dec r96 internal editor-game checkpoint",
+      "approved": true,
+      "boardSource": {
+        "root": "evidence",
+        "source": "r96-painting-match-20261230/BOARD-R96.png",
+        "sha256": "77f9a4cf926600a176f2f67a54d50f432a54fd401984294816ba9484bc0c96f4",
+        "view": "ab-04-f8-arrival",
+        "crop": [
+          1046,
+          2102,
+          800,
+          450
+        ]
+      }
+    },
+    {
+      "region": "aethelburg",
+      "kind": "in-game",
       "root": "evidence",
       "source": "r35-ab10-hw03-kc01-20261220/warm-verify-user/Saved/Screenshots/MacEditor/HighresScreenshot00000.png",
       "caption": "Aethelburg Harborfront Shipyards; 20 Dec r35 internal editor-game checkpoint, not final art or play acceptance",
@@ -996,30 +1124,6 @@
       "root": "evidence",
       "source": "r35-ab10-hw03-kc01-20261220/warm-verify-user/Saved/Screenshots/MacEditor/HighresScreenshot00005.png",
       "caption": "Kai on the Sea Wall Promenade; 20 Dec r35 internal editor-game checkpoint, not final art or play acceptance",
-      "approved": true
-    },
-    {
-      "region": "aethelburg",
-      "kind": "in-game",
-      "root": "evidence",
-      "source": "kesler-pi-20261211/run-r2/shots-user/Saved/Screenshots/MacEditor/HighresScreenshot00005.png",
-      "caption": "Aethelburg valley approach, full-size hero; 11 Dec editor-game capture",
-      "approved": true
-    },
-    {
-      "region": "aethelburg",
-      "kind": "in-game",
-      "root": "evidence",
-      "source": "kesler-pi-20261211/run-r2/shots-user/Saved/Screenshots/MacEditor/HighresScreenshot00004.png",
-      "caption": "Morning tables, full-size capture; 11 Dec editor-game capture",
-      "approved": true
-    },
-    {
-      "region": "aethelburg",
-      "kind": "in-game",
-      "root": "evidence",
-      "source": "r11-polish-20261214/run-final-r11/world-user/Saved/Screenshots/MacEditor/HighresScreenshot00000.png",
-      "caption": "Veranda arch toward Aethelburg; 14 Dec editor-game capture",
       "approved": true
     },
     {
@@ -1802,5 +1906,16 @@
       "high-pass",
       "osnis"
     ]
+  },
+  "r96LocalUpdate": {
+    "visibility": "local-review-only",
+    "authority": "Nic approved preparing a world map screenshot refresh on 30 Dec 2026. This local set has not been approved for publication.",
+    "regions": [
+      "havenwood",
+      "aethelburg",
+      "kesler-pi",
+      "salt-road"
+    ],
+    "scope": "30 Dec r96 internal game captures extracted from the retained lossless board because the standalone region captures are no longer available."
   }
 }

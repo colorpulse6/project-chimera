@@ -117,8 +117,8 @@ for (const region of records) for (const art of region.art) {
 }
 const kesler = records.find((r) => r.id === "kesler-pi");
 assert.match(kesler.art[0].src, /A12-city-exterior/);
-assert.equal(kesler.art.find((a) => a.kind === "in-game").sourceWidth, 1280);
-assert.equal(kesler.art.find((a) => a.kind === "in-game").sourceHeight, 720);
+assert.equal(kesler.art.find((a) => a.kind === "in-game").sourceWidth, 924);
+assert.equal(kesler.art.find((a) => a.kind === "in-game").sourceHeight, 520);
 assert.equal(records.find((r) => r.id === "spillway").art.length, 11);
 assert.match(
   records.find((r) => r.id === "spillway").art[0].caption,
@@ -140,13 +140,28 @@ assert.ok(
 const kaiSource = kesler.art.find((a) => a.kind === "in-game");
 assert.match(
   kaiSource.src,
-  /HighresScreenshot00001-b48fd95081/,
-  "Dec11 Kai capture must lead",
+  /r96-kesler-pi-dark-hulk/,
+  "r96 Kesler Pi hulk capture must lead",
 );
-assert.ok(
-  /HighresScreenshot00002-b0a316b8e7/.test(kesler.art.at(-1).src),
-  "Dec14 horizon capture retained at the back",
-);
+const r96Pairs = {
+  havenwood: [/havenwood-town-v3/, /r96-havenwood-square-well/],
+  aethelburg: [/AB-V01-grand-skyline/, /r96-aethelburg-south-overlook/],
+  "kesler-pi": [/A12-city-exterior/, /r96-kesler-pi-dark-hulk/],
+};
+for (const [id, [concept, game]] of Object.entries(r96Pairs)) {
+  const r = records.find((r) => r.id === id);
+  assert.match(r.art.find((a) => a.kind === "concept").src, concept, id);
+  assert.match(r.art.find((a) => a.kind === "in-game").src, game, id);
+  const selected = assetManifest.art.filter((a) => a.region === id);
+  assert.deepEqual(selected.map((a) => [a.kind, a.caption]), r.art.map((a) => [a.kind, a.caption]), id);
+}
+assert.equal(kesler.art.filter((a) => a.kind === "in-game").length, 3);
+assert.ok(!/bazaar|HighresScreenshot/i.test(JSON.stringify({
+  blurb: kesler.blurb, note: kesler.note,
+  game: kesler.art.filter((a) => a.kind === "in-game"),
+})), "Superseded Kesler Pi game views must stay excluded");
+assert.match(kesler.blurb, /dark, self-contained mechanical hulk half buried/);
+
 async function creditClear(page) {
   const credit = page.locator(".creator-credit");
   assert.ok(await credit.isVisible(), "Credit must remain visible");
@@ -382,6 +397,16 @@ try {
     if (["unbuilt", "idea"].includes(r.status))
       assert.ok((await panel.innerText()).includes("not built yet"));
   }
+  for (const [id, [concept, game]] of Object.entries(r96Pairs)) {
+    await page.locator('[data-map-list="' + id + '"]').click();
+    const buttons = panel.locator(".wm-art-button");
+    assert.match(await buttons.nth(0).locator("img").getAttribute("src"), concept, id);
+    assert.match(await buttons.nth(1).locator("img").getAttribute("src"), game, id);
+    await buttons.nth(1).click();
+    assert.match(await page.locator("[data-lightbox-image]").getAttribute("src"), game, id);
+    assert.equal(await page.locator("[data-lightbox-kind]").textContent(), "In-game");
+    await page.keyboard.press("Escape");
+  }
   record(
     "All 24 region panels, art counts, comparisons and build-status notes",
   );
@@ -391,7 +416,7 @@ try {
   const pair = panel.locator(".wm-art-button").nth(1);
   assert.match(
     await pair.locator("img").getAttribute("src"),
-    /HighresScreenshot00001-b48fd95081/,
+    /r96-kesler-pi-dark-hulk/,
   );
   await map.evaluate((n) => n.scrollIntoView({ block: "start" }));
   await pageShot(page, "desktop-kesler.png");
@@ -708,7 +733,7 @@ try {
       .nth(1)
       .locator("img")
       .getAttribute("src"),
-    /HighresScreenshot00001-b48fd95081/,
+    /r96-kesler-pi-dark-hulk/,
   );
   await mobile.locator("[data-map-stage]").scrollIntoViewIfNeeded();
   await pageShot(mobile, "mobile-kesler.png");
@@ -724,7 +749,7 @@ try {
   await pageShot(mobile, "mobile-lightbox.png");
   await mobile.keyboard.press("Escape");
   record(
-    "Credit in page flow; unfiltered mobile world; 4:3 stage above fold; non-overlapping overview labels; Kai hero pair; stacked captions",
+    "Credit in page flow; unfiltered mobile world; 4:3 stage above fold; non-overlapping overview labels; r96 Kesler Pi comparison pair; stacked captions",
   );
   for (const id of ["havenwood", "white-lamps", "sylvandell"]) {
     await mobile.locator(`[data-map-list="${id}"]`).click();
